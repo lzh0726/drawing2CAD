@@ -1,5 +1,11 @@
 # Drawing2CAD 本地工作台
 
+## 2026-12-15 更新 · 无检索八视图重建
+
+只用当前零件的八张有序渲染图生成 CAD。独立 128 件上，联合方案得到 **128/128 个有效单实体**，平均 Norm IoU 从 0.60774 升至 **0.70376**，Raw IoU 从 0.26272 升至 0.26903。固定 test500 的无检索复核仍在进行。下方 0.710531 对应使用训练库检索的历史实验。
+
+[结果与复算方法](reports/CAD-EvoOpt-20261213/no_retrieval/README.md) · [匿名逐题表](reports/CAD-EvoOpt-20261213/no_retrieval/fresh128_pairs.csv) · [离线复算脚本](experiments/cad-evoopt-v1/no_retrieval_verify128.py) · [新零件批次入口](experiments/cad-evoopt-v1/no_retrieval_inbox_job.py)
+
 ## 2026-12-14 更新 · 八视图生成 CAD
 
 给定同一零件的八张有序渲染图，系统生成并执行 CadQuery 程序，再用渲染差异、尺寸优化和训练库检索选择最终实体。固定 500 题上，冻结 Qwen4-35B-A3B 的多候选方案平均 Norm IoU 为 **0.599239**，加入检索、朝向匹配和几何排序后为 **0.710531**。最终 500 题均得到有效单实体，其中 366 题采用训练库程序。原坐标 IoU 为 0.387663，归一化分数不能单独证明位置或绝对尺寸正确。

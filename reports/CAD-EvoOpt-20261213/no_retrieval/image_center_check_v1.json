@@ -1,0 +1,439 @@
+{
+  "arms": {
+    "after": {
+      "iou_paper_normalized": 0.8634924777153437,
+      "iou_raw": 0.28398818168573225,
+      "iou_scale_aligned": 0.8386772748557757,
+      "valid_single": 1
+    },
+    "before": {
+      "iou_paper_normalized": 0.8198597180745396,
+      "iou_raw": 0.2863821104488347,
+      "iou_scale_aligned": 0.7807272827011845,
+      "valid_single": 1
+    }
+  },
+  "cases": [
+    {
+      "C": {
+        "centered": {
+          "center_error": 0.5,
+          "reg": 0.9445363767024131,
+          "score": 0.7930548697541655,
+          "wire": 0.6920671984553337
+        },
+        "original": {
+          "center_error": 0.5,
+          "reg": 0.9445363767024131,
+          "score": 0.7930548697541655,
+          "wire": 0.6920671984553337
+        }
+      },
+      "after": {
+        "iou_paper_normalized": 0.9306954735686638,
+        "iou_raw": 0.5667174315662578,
+        "iou_scale_aligned": 0.9235347966478108,
+        "iou_translation_aligned": 0.5667174315662582,
+        "timeout": false,
+        "valid_single": true
+      },
+      "before": {
+        "iou_paper_normalized": 0.9306954735686638,
+        "iou_raw": 0.5667174315662578,
+        "iou_scale_aligned": 0.9235347966478108,
+        "iou_translation_aligned": 0.5667174315662582,
+        "timeout": false,
+        "valid_single": true
+      },
+      "centered": true,
+      "decision": "union",
+      "group": [
+        "slot_offset",
+        -1
+      ],
+      "union": {
+        "centered": {
+          "center_error": 0.5,
+          "reg": 0.9732265366041026,
+          "score": 0.9083434017667517,
+          "wire": 0.865087978541851
+        },
+        "original": {
+          "center_error": 0.5154925774217105,
+          "reg": 0.9768338799638976,
+          "score": 0.9079568803375335,
+          "wire": 0.8620388805866241
+        }
+      }
+    },
+    {
+      "C": {
+        "centered": {
+          "center_error": 0.25,
+          "reg": 0.9798643889747403,
+          "score": 0.8684401647338209,
+          "wire": 0.7941573485732079
+        },
+        "original": {
+          "center_error": 9.389306714113552,
+          "reg": 0.7699144534014275,
+          "score": 0.5394703583863422,
+          "wire": 0.38584096170961857
+        }
+      },
+      "after": {
+        "iou_paper_normalized": 0.9814671148572561,
+        "iou_raw": 0.36753909891674724,
+        "iou_scale_aligned": 0.7979286598183722,
+        "iou_translation_aligned": 0.34832179626211035,
+        "timeout": false,
+        "valid_single": true
+      },
+      "before": {
+        "iou_paper_normalized": 0.6324050377308239,
+        "iou_raw": 0.3866905290215672,
+        "iou_scale_aligned": 0.3343287225816428,
+        "iou_translation_aligned": 0.20355131626114706,
+        "timeout": false,
+        "valid_single": true
+      },
+      "centered": true,
+      "decision": "C",
+      "group": [
+        "flange_bore",
+        -1
+      ],
+      "union": {
+        "centered": {
+          "center_error": 0.25,
+          "reg": 0.9039078216914436,
+          "score": 0.6499131415750226,
+          "wire": 0.4805833548307419
+        },
+        "original": {
+          "center_error": 3.8074916133426093,
+          "reg": 0.9558835945831662,
+          "score": 0.8622440935594609,
+          "wire": 0.7998177595436573
+        }
+      }
+    },
+    {
+      "C": {
+        "centered": {
+          "center_error": 0.5,
+          "reg": 0.9780755080235572,
+          "score": 0.9140036232750643,
+          "wire": 0.8712890334427357
+        },
+        "original": {
+          "center_error": 10.715694651826357,
+          "reg": 0.708213017676865,
+          "score": 0.5699032041731854,
+          "wire": 0.477696661837399
+        }
+      },
+      "after": {
+        "iou_paper_normalized": 0.8399651068298534,
+        "iou_raw": 0.05418176865937604,
+        "iou_scale_aligned": 0.8399651068298534,
+        "iou_translation_aligned": 0.1029735458199438,
+        "timeout": false,
+        "valid_single": true
+      },
+      "before": {
+        "iou_paper_normalized": 0.8399651068298534,
+        "iou_raw": 0.05418176865937604,
+        "iou_scale_aligned": 0.8399651068298534,
+        "iou_translation_aligned": 0.1029735458199438,
+        "timeout": false,
+        "valid_single": true
+      },
+      "centered": true,
+      "decision": "union",
+      "group": [
+        "upright_side",
+        -1
+      ],
+      "union": {
+        "centered": {
+          "center_error": 0.5,
+          "reg": 0.9780755080235572,
+          "score": 0.9140036232750643,
+          "wire": 0.8712890334427357
+        },
+        "original": {
+          "center_error": 10.715694651826357,
+          "reg": 0.708213017676865,
+          "score": 0.5699032041731854,
+          "wire": 0.477696661837399
+        }
+      }
+    },
+    {
+      "C": {
+        "centered": {
+          "center_error": 0.5,
+          "reg": 0.959316623782958,
+          "score": 0.8400182490848881,
+          "wire": 0.7604859992861748
+        },
+        "original": {
+          "center_error": 0.5,
+          "reg": 0.959316623782958,
+          "score": 0.8400182490848881,
+          "wire": 0.7604859992861748
+        }
+      },
+      "after": {
+        "iou_paper_normalized": 0.888702471186124,
+        "iou_raw": 0.26494971412553475,
+        "iou_scale_aligned": 0.888702471186124,
+        "iou_translation_aligned": 0.746092878824867,
+        "timeout": false,
+        "valid_single": true
+      },
+      "before": {
+        "iou_paper_normalized": 0.888702471186124,
+        "iou_raw": 0.26494971412553475,
+        "iou_scale_aligned": 0.888702471186124,
+        "iou_translation_aligned": 0.746092878824867,
+        "timeout": false,
+        "valid_single": true
+      },
+      "centered": true,
+      "decision": "union",
+      "group": [
+        "pocket_depth",
+        -1
+      ],
+      "union": {
+        "centered": {
+          "center_error": 0.5,
+          "reg": 0.9851219589264069,
+          "score": 0.9239126119912018,
+          "wire": 0.8831063807010651
+        },
+        "original": {
+          "center_error": 0.5,
+          "reg": 0.9851219589264069,
+          "score": 0.9239126119912018,
+          "wire": 0.8831063807010651
+        }
+      }
+    },
+    {
+      "C": {
+        "centered": {
+          "center_error": 0.5,
+          "reg": 0.9706576615160887,
+          "score": 0.8950200356378628,
+          "wire": 0.8445949517190456
+        },
+        "original": {
+          "center_error": 0.5,
+          "reg": 0.9706576615160887,
+          "score": 0.8950200356378628,
+          "wire": 0.8445949517190456
+        }
+      },
+      "after": {
+        "iou_paper_normalized": 0.9337282657891715,
+        "iou_raw": 0.6268681711979116,
+        "iou_scale_aligned": 0.9278693489207226,
+        "iou_translation_aligned": 0.6268681711979116,
+        "timeout": false,
+        "valid_single": true
+      },
+      "before": {
+        "iou_paper_normalized": 0.9337282657891715,
+        "iou_raw": 0.6268681711979116,
+        "iou_scale_aligned": 0.9278693489207226,
+        "iou_translation_aligned": 0.6268681711979116,
+        "timeout": false,
+        "valid_single": true
+      },
+      "centered": true,
+      "decision": "union",
+      "group": [
+        "slot_offset",
+        1
+      ],
+      "union": {
+        "centered": {
+          "center_error": 0.5,
+          "reg": 0.9738205014545807,
+          "score": 0.9090621849449114,
+          "wire": 0.8658899739384651
+        },
+        "original": {
+          "center_error": 0.5541358020681484,
+          "reg": 0.977839075680953,
+          "score": 0.9062364841625618,
+          "wire": 0.858501423150301
+        }
+      }
+    },
+    {
+      "C": {
+        "centered": {
+          "center_error": 0.25,
+          "reg": 0.9750940790031772,
+          "score": 0.8312984783055155,
+          "wire": 0.7354347445070744
+        },
+        "original": {
+          "center_error": 8.097337879187291,
+          "reg": 0.811980478143771,
+          "score": 0.5444237655604202,
+          "wire": 0.36605262383818626
+        }
+      },
+      "after": {
+        "iou_paper_normalized": 0.7213174576050113,
+        "iou_raw": 0.20935735361026597,
+        "iou_scale_aligned": 0.7213174576050113,
+        "iou_translation_aligned": 0.20935735361026597,
+        "timeout": false,
+        "valid_single": true
+      },
+      "before": {
+        "iou_paper_normalized": 0.7213174576050113,
+        "iou_raw": 0.20935735361026597,
+        "iou_scale_aligned": 0.7213174576050113,
+        "iou_translation_aligned": 0.20935735361026597,
+        "timeout": false,
+        "valid_single": true
+      },
+      "centered": true,
+      "decision": "union",
+      "group": [
+        "flange_bore",
+        1
+      ],
+      "union": {
+        "centered": {
+          "center_error": 0.25,
+          "reg": 0.9750940790031772,
+          "score": 0.8312984783055155,
+          "wire": 0.7354347445070744
+        },
+        "original": {
+          "center_error": 8.097337879187291,
+          "reg": 0.811980478143771,
+          "score": 0.5444237655604202,
+          "wire": 0.36605262383818626
+        }
+      }
+    },
+    {
+      "C": {
+        "centered": {
+          "center_error": 0.5,
+          "reg": 0.904128176623106,
+          "score": 0.7255811346683979,
+          "wire": 0.6065497733652592
+        },
+        "original": {
+          "center_error": 9.70760420546668,
+          "reg": 0.701073297395741,
+          "score": 0.525514062160029,
+          "wire": 0.4084745720028877
+        }
+      },
+      "after": {
+        "iou_paper_normalized": 0.8485652388674628,
+        "iou_raw": 0.036153970562005706,
+        "iou_scale_aligned": 0.8485652388674628,
+        "iou_translation_aligned": 0.1687348982908305,
+        "timeout": false,
+        "valid_single": true
+      },
+      "before": {
+        "iou_paper_normalized": 0.8485652388674628,
+        "iou_raw": 0.036153970562005706,
+        "iou_scale_aligned": 0.8485652388674628,
+        "iou_translation_aligned": 0.1687348982908305,
+        "timeout": false,
+        "valid_single": true
+      },
+      "centered": true,
+      "decision": "union",
+      "group": [
+        "upright_side",
+        1
+      ],
+      "union": {
+        "centered": {
+          "center_error": 0.5,
+          "reg": 0.9386132473194433,
+          "score": 0.8031561017808848,
+          "wire": 0.7128513380885124
+        },
+        "original": {
+          "center_error": 11.46189496933865,
+          "reg": 0.7108035462320996,
+          "score": 0.5626995152745109,
+          "wire": 0.4639634946361184
+        }
+      }
+    },
+    {
+      "C": {
+        "centered": {
+          "center_error": 0.5,
+          "reg": 0.9810765074061096,
+          "score": 0.9044061580843425,
+          "wire": 0.8532925918698311
+        },
+        "original": {
+          "center_error": 0.5,
+          "reg": 0.9810765074061096,
+          "score": 0.9044061580843425,
+          "wire": 0.8532925918698311
+        }
+      },
+      "after": {
+        "iou_paper_normalized": 0.7634986930192065,
+        "iou_raw": 0.1461379448477588,
+        "iou_scale_aligned": 0.7615351189708481,
+        "iou_translation_aligned": 0.24958489042343238,
+        "timeout": false,
+        "valid_single": true
+      },
+      "before": {
+        "iou_paper_normalized": 0.7634986930192065,
+        "iou_raw": 0.1461379448477588,
+        "iou_scale_aligned": 0.7615351189708481,
+        "iou_translation_aligned": 0.24958489042343238,
+        "timeout": false,
+        "valid_single": true
+      },
+      "centered": true,
+      "decision": "union",
+      "group": [
+        "pocket_depth",
+        1
+      ],
+      "union": {
+        "centered": {
+          "center_error": 0.5,
+          "reg": 0.9810765074061096,
+          "score": 0.9044061580843425,
+          "wire": 0.8532925918698311
+        },
+        "original": {
+          "center_error": 0.5,
+          "reg": 0.9810765074061096,
+          "score": 0.9044061580843425,
+          "wire": 0.8532925918698311
+        }
+      }
+    }
+  ],
+  "diagnostic_only": true,
+  "n": 8,
+  "reverted": 1,
+  "seal": "54e537960e3609c56ef1b83f25a33b9be74bff21d8be63a71cbeda3050e7ed66",
+  "source": "a0a4e0dd1c72d38426bbead0029cfaa5bd9780cc5ca1721209288066c402eb85"
+}

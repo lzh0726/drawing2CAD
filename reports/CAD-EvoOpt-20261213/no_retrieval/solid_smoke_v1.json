@@ -1,0 +1,143 @@
+{
+  "n": 12,
+  "scripts": {
+    "no_retrieval_carve.py": "aee5c4a429c75fe00e94e61ccc48c856bc76b339199189d227c9c5d2e7e22a8b",
+    "no_retrieval_extrude.py": "945b4d58123bd29efadc2dd939dc1749f8a1ed07f5b06df68d64038505b20370",
+    "no_retrieval_layers.py": "332479aa3c36bb8d69bf418a8b2879c2a82b3bf32196fd2a7477e4b6bbc8a92a",
+    "no_retrieval_solid_check.py": "a774f00ab2f8c5de7ce753692c0e267529187c29154818252edd6f3469d4c2bc"
+  },
+  "tests": [
+    {
+      "axis": 0,
+      "dims": [
+        56,
+        48,
+        40
+      ],
+      "kind": "carve",
+      "ok": true,
+      "volume_error": 0.0008890017292254582
+    },
+    {
+      "axis": 1,
+      "dims": [
+        40,
+        56,
+        48
+      ],
+      "kind": "carve",
+      "ok": true,
+      "volume_error": 0.0008890017292257912
+    },
+    {
+      "axis": 2,
+      "dims": [
+        48,
+        40,
+        56
+      ],
+      "kind": "carve",
+      "ok": true,
+      "volume_error": 0.0008890017292254582
+    },
+    {
+      "axis": 0,
+      "dims": [
+        56,
+        48,
+        40
+      ],
+      "kind": "carve",
+      "ok": true,
+      "volume_error": 0.0006701248181811836
+    },
+    {
+      "axis": 1,
+      "dims": [
+        40,
+        56,
+        48
+      ],
+      "kind": "carve",
+      "ok": true,
+      "volume_error": 0.0006701248181811836
+    },
+    {
+      "axis": 2,
+      "dims": [
+        48,
+        40,
+        56
+      ],
+      "kind": "carve",
+      "ok": true,
+      "volume_error": 0.0006701248181809616
+    },
+    {
+      "axis": 0,
+      "dims": [
+        15,
+        26,
+        24
+      ],
+      "kind": "layers",
+      "ok": true,
+      "volume_error": 0.00013394352155282618
+    },
+    {
+      "axis": 1,
+      "dims": [
+        26,
+        15,
+        24
+      ],
+      "kind": "layers",
+      "ok": true,
+      "volume_error": 0.00013394352155282618
+    },
+    {
+      "axis": 2,
+      "dims": [
+        26,
+        24,
+        15
+      ],
+      "kind": "layers",
+      "ok": true,
+      "volume_error": 0.00013394352155282618
+    },
+    {
+      "axis": 0,
+      "dims": [
+        22,
+        26,
+        24
+      ],
+      "kind": "layers",
+      "ok": true,
+      "volume_error": 0.0000637466635480255
+    },
+    {
+      "axis": 1,
+      "dims": [
+        26,
+        22,
+        24
+      ],
+      "kind": "layers",
+      "ok": true,
+      "volume_error": 0.0000637466635480255
+    },
+    {
+      "axis": 2,
+      "dims": [
+        26,
+        24,
+        22
+      ],
+      "kind": "layers",
+      "ok": true,
+      "volume_error": 0.0000637466635480255
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "earlier": {
+    "count": 15,
+    "mean": 0.01929709147409545,
+    "contribution": 0.0005653444767801401,
+    "wins": 6,
+    "losses": 9
+  },
+  "C": {
+    "count": 252,
+    "mean": 1.4780447867745776e-9,
+    "contribution": 7.274751684906124e-10,
+    "wins": 0,
+    "losses": 0
+  },
+  "joint": {
+    "count": 187,
+    "mean": 0.04419936588423075,
+    "contribution": 0.016143127774123335,
+    "wins": 128,
+    "losses": 59
+  },
+  "section": {
+    "count": 58,
+    "mean": 0.17391294742163715,
+    "contribution": 0.01970107607510734,
+    "wins": 53,
+    "losses": 5
+  }
+}

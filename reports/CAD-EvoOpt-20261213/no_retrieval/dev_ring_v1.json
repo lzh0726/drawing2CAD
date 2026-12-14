@@ -1,0 +1,150 @@
+{
+  "analytic_coverage": 0,
+  "arms": {
+    "C": {
+      "ci95": [
+        0,
+        0
+      ],
+      "delta": 0,
+      "gain": 0,
+      "high_hurt": 0,
+      "hurt": 0,
+      "iou_paper_normalized": 0.5497874526667587,
+      "iou_raw": 0.1945108781875099,
+      "iou_scale_aligned": 0.5011816322827323,
+      "iou_translation_aligned": 0.2196798141484178,
+      "n70": 20,
+      "sources": {
+        "C": 60
+      },
+      "timeouts": 0,
+      "valid_single": 1
+    },
+    "anchored": {
+      "ci95": [
+        0.028602696871574365,
+        0.07987805880186187
+      ],
+      "delta": 0.05277739574692515,
+      "gain": 28,
+      "high_hurt": 0,
+      "hurt": 11,
+      "iou_paper_normalized": 0.6025648484136839,
+      "iou_raw": 0.20039981489763353,
+      "iou_scale_aligned": 0.5573333744859823,
+      "iou_translation_aligned": 0.22894017307281356,
+      "n70": 25,
+      "sources": {
+        "anchored": 60
+      },
+      "timeouts": 0,
+      "valid_single": 1
+    },
+    "bore": {
+      "ci95": [
+        0.029106536469801842,
+        0.08151797767431566
+      ],
+      "delta": 0.05382814365603969,
+      "gain": 28,
+      "high_hurt": 0,
+      "hurt": 11,
+      "iou_paper_normalized": 0.6036155963227984,
+      "iou_raw": 0.19964253201406823,
+      "iou_scale_aligned": 0.5583297246862753,
+      "iou_translation_aligned": 0.22807363120835922,
+      "n70": 25,
+      "sources": {
+        "anchored": 57,
+        "bore0": 1,
+        "bore1": 2
+      },
+      "timeouts": 0,
+      "valid_single": 1
+    },
+    "guarded": {
+      "ci95": [
+        0.0289310955091583,
+        0.08144094553206958
+      ],
+      "delta": 0.0537756949843647,
+      "gain": 29,
+      "high_hurt": 0,
+      "hurt": 13,
+      "iou_paper_normalized": 0.6035631476511233,
+      "iou_raw": 0.19959196001489007,
+      "iou_scale_aligned": 0.5582704788550868,
+      "iou_translation_aligned": 0.22809361297248223,
+      "n70": 25,
+      "sources": {
+        "anchored": 54,
+        "bore0": 1,
+        "bore1": 2,
+        "radius0": 1,
+        "radius2": 2
+      },
+      "timeouts": 0,
+      "valid_single": 1
+    },
+    "oracle_diagnostic": {
+      "ci95": [
+        0.03912916816829044,
+        0.0899920974243472
+      ],
+      "delta": 0.06331204017763611,
+      "gain": 32,
+      "high_hurt": 0,
+      "hurt": 0,
+      "iou_paper_normalized": 0.6130994928443947,
+      "iou_raw": 0.2004991096847299,
+      "iou_scale_aligned": 0.5664888012472356,
+      "iou_translation_aligned": 0.23099616520677693,
+      "n70": 25,
+      "sources": {
+        "C": 28,
+        "anchored": 16,
+        "bore1": 5,
+        "bore2": 1,
+        "bore4": 1,
+        "radius0": 8,
+        "radius6": 1
+      },
+      "timeouts": 0,
+      "valid_single": 1
+    },
+    "radius": {
+      "ci95": [
+        0.028455323329713608,
+        0.07974166825570383
+      ],
+      "delta": 0.052724947075250155,
+      "gain": 29,
+      "high_hurt": 0,
+      "hurt": 13,
+      "iou_paper_normalized": 0.6025123997420089,
+      "iou_raw": 0.20034924289845538,
+      "iou_scale_aligned": 0.5572741286547938,
+      "iou_translation_aligned": 0.22896015483693655,
+      "n70": 25,
+      "sources": {
+        "anchored": 57,
+        "radius0": 1,
+        "radius2": 2
+      },
+      "timeouts": 0,
+      "valid_single": 1
+    }
+  },
+  "n": 60,
+  "primary_pass": true,
+  "programs": 172,
+  "protocol": "6c041251547d4176773b13feff6f4c04bebf865faba8c1c3f8b344aee78b3aec",
+  "results_sha256": "24ca15dfe3ac93bb6286e76fe96c95f3b2db2e967a38117c0179ec8ba4de09fe",
+  "retrieval": false,
+  "scoring": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+  "script": "3f91deb82d5743183aa1685ddaf9fa1f412aba3d17523a0a20c0995a302fbf04",
+  "seal": "a931761d0560f56db8d5f03c9b97523cbd98c42bef4b7f63ea12b5acb5098542",
+  "split": "Dev-Evolve",
+  "status": "complete"
+}

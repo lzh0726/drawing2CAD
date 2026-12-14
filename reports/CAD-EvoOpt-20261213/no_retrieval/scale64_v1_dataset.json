@@ -1,0 +1,24 @@
+{
+  "check": 382,
+  "excluded_previous_queries": 2000,
+  "expanded": 16923,
+  "extra": 7915,
+  "hashes": {
+    "fields": "ff69354b64b3f9bef8437fa8faa0d8c2ddf8bd8a52d78718c871cb12f76daea5",
+    "images": "daad4ae5fe40ea7a8e3998f50e2d862e8737fd55f1f857ef8f9acaccb417a7b8"
+  },
+  "indices": "fbaf12775d758e22f791b39eaa881fb7d0ffbf2b830dc54796bd18a16c4e7630",
+  "original": 9008,
+  "overlap_ids": 0,
+  "overlap_with_check_by_shape": 0,
+  "protocol": "5af3636f6ce373d4ef670dc544212eeea0ef93dc25588ba3b7df14b6439eb0be",
+  "rejected_extra": {
+    "duplicate": 9,
+    "invalid_registration": 90,
+    "near_check": 178
+  },
+  "removed_original": {
+    "shape": 215
+  },
+  "seconds": 383.693811416626
+}

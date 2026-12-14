@@ -1,0 +1,20 @@
+{
+  "batch": 24,
+  "check": 382,
+  "dataset": "0cb0e9dd821c8d1afa0a4528a68846c7b190dba6dc459e9c1376963de35e62ae",
+  "design": "same initialization, examples, camera order and optimizer budget. All checkpoints locked before looking at 382 check items.",
+  "epochs": 8,
+  "interpretation": "auxiliary field validation only. Changes to CAD must pass separate OCCT assessment. Frozen fresh128 untouched.",
+  "loss": "control=original, thickness adds symmetric log mass and 3 axial thickness losses, adaptive also weights detached log mass error and low overlap per mini-batch",
+  "max_lr": 0.00035,
+  "modes": [
+    "continued",
+    "thickness",
+    "adaptive"
+  ],
+  "original": "9fc4639ae8937a765160dfd37677e4caedb0886a021434feda10f7de5fe6c033",
+  "primary": "adaptive vs continued: mean soft overlap gain >=.003, paired lower CI95>0, fewer >1.5x mass excesses and no extra <2/3x shortages. Also compare both to unchanged prior.",
+  "script": "dbcdff3b9ddc8f0e729e956bc62f6c80eca78ab202c260683ebbfa99dc2e2765",
+  "seed": 20261215,
+  "train": 9223
+}

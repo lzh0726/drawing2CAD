@@ -1,0 +1,10 @@
+{
+  "n": 60,
+  "low_n": 23,
+  "low_more_than_1p5": 16,
+  "low_less_than_2over3": 1,
+  "low_stable": 20,
+  "n_stable": 51,
+  "low_stable_more_than_1p5": 14,
+  "cases": "0592472d701c566712def6575c49038f0c228688da0d0d51ccc2c95f8dc7fb95"
+}

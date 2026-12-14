@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "017147fe",
+    "name": {
+      "all": "p64_extrude1",
+      "common": "p64_extrude1",
+      "expanded": "p64_extrude1",
+      "fine": "p64_extrude1",
+      "inner": "p64_extrude1",
+      "new_best": "p64_extrude1",
+      "old_best": "p64_extrude1",
+      "thin_only": "p64_extrude1",
+      "union": "p64_extrude1"
+    },
+    "norm": {
+      "all": 0.9320324896922803,
+      "common": 0.9320324896922803,
+      "expanded": 0.9320324896922803,
+      "fine": 0.9320324896922803,
+      "inner": 0.9320324896922803,
+      "new_best": 0.9320324896922803,
+      "old_best": 0.9320324896922803,
+      "thin_only": 0.9320324896922803,
+      "union": 0.9320324896922803
+    }
+  },
+  {
+    "id": "031d9741",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "extra_layers1",
+      "old_best": "extra_layers1",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.8875559457489793,
+      "common": 0.8875559457489793,
+      "expanded": 0.8875559457489793,
+      "fine": 0.8875559457489793,
+      "inner": 0.8875559457489793,
+      "new_best": 0.8968117080857233,
+      "old_best": 0.8968117080857233,
+      "thin_only": 0.8875559457489793,
+      "union": 0.8875559457489793
+    }
+  },
+  {
+    "id": "07f0814c",
+    "name": {
+      "all": "sections0",
+      "common": "p64_extrude0",
+      "expanded": "sections0",
+      "fine": "p64_extrude0",
+      "inner": "p64_extrude0",
+      "new_best": "sections0",
+      "old_best": "p64_extrude0",
+      "thin_only": "sections0",
+      "union": "p64_extrude0"
+    },
+    "norm": {
+      "all": 0.9214014696368115,
+      "common": 0.9182378102698073,
+      "expanded": 0.9214014696368115,
+      "fine": 0.9182378102698073,
+      "inner": 0.9182378102698073,
+      "new_best": 0.9214014696368115,
+      "old_best": 0.9182378102698073,
+      "thin_only": 0.9214014696368115,
+      "union": 0.9182378102698073
+    }
+  },
+  {
+    "id": "127320d8",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "anchor",
+      "old_best": "anchor",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.9516494354368611,
+      "common": 0.9516494354368611,
+      "expanded": 0.9516494354368611,
+      "fine": 0.9516494354368611,
+      "inner": 0.9516494354368611,
+      "new_best": 0.9516494354368611,
+      "old_best": 0.9516494354368611,
+      "thin_only": 0.9516494354368611,
+      "union": 0.9516494354368611
+    }
+  },
+  {
+    "id": "198dd5c0",
+    "name": {
+      "all": "sections0",
+      "common": "p64_extrude0",
+      "expanded": "sections1",
+      "fine": "p64_extrude0",
+      "inner": "p64_extrude0",
+      "new_best": "sections1",
+      "old_best": "p64_extrude2",
+      "thin_only": "sections1",
+      "union": "p64_extrude0"
+    },
+    "norm": {
+      "all": 0.7377698019834206,
+      "common": 0.8261616275987026,
+      "expanded": 0.846296090859813,
+      "fine": 0.8261616275987026,
+      "inner": 0.8261616275987026,
+      "new_best": 0.846296090859813,
+      "old_best": 0.8269205393997016,
+      "thin_only": 0.846296090859813,
+      "union": 0.8261616275987026
+    }
+  },
+  {
+    "id": "1c4083c1",
+    "name": {
+      "all": "p64_extrude0",
+      "common": "p64_extrude0",
+      "expanded": "p64_extrude0",
+      "fine": "p64_extrude0",
+      "inner": "p64_extrude0",
+      "new_best": "p64_extrude0",
+      "old_best": "p64_extrude0",
+      "thin_only": "p64_extrude0",
+      "union": "p64_extrude0"
+    },
+    "norm": {
+      "all": 0.8782136028463543,
+      "common": 0.8782136028463543,
+      "expanded": 0.8782136028463543,
+      "fine": 0.8782136028463543,
+      "inner": 0.8782136028463543,
+      "new_best": 0.8782136028463543,
+      "old_best": 0.8782136028463543,
+      "thin_only": 0.8782136028463543,
+      "union": 0.8782136028463543
+    }
+  },
+  {
+    "id": "203a1f35",
+    "name": {
+      "all": "extra_carve0",
+      "common": "extra_carve0",
+      "expanded": "extra_carve0",
+      "fine": "extra_carve0",
+      "inner": "extra_carve0",
+      "new_best": "p32_extrude0",
+      "old_best": "p32_extrude0",
+      "thin_only": "extra_carve0",
+      "union": "extra_carve0"
+    },
+    "norm": {
+      "all": 0.7742182432623934,
+      "common": 0.7742182432623934,
+      "expanded": 0.7742182432623934,
+      "fine": 0.7742182432623934,
+      "inner": 0.7742182432623934,
+      "new_best": 0.809837765183466,
+      "old_best": 0.809837765183466,
+      "thin_only": 0.7742182432623934,
+      "union": 0.7742182432623934
+    }
+  },
+  {
+    "id": "20c61110",
+    "name": {
+      "all": "p64_extrude2",
+      "common": "p64_extrude0",
+      "expanded": "p64_extrude0",
+      "fine": "p64_extrude0",
+      "inner": "p64_extrude2",
+      "new_best": "p64_extrude2",
+      "old_best": "p64_extrude2",
+      "thin_only": "p64_extrude0",
+      "union": "p64_extrude0"
+    },
+    "norm": {
+      "all": 0.9135435928920452,
+      "common": 0.8140199161151016,
+      "expanded": 0.8140199161151016,
+      "fine": 0.8140199161151016,
+      "inner": 0.9135435928920452,
+      "new_best": 0.9135435928920452,
+      "old_best": 0.9135435928920452,
+      "thin_only": 0.8140199161151016,
+      "union": 0.8140199161151016
+    }
+  },
+  {
+    "id": "2249a9d5",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "anchor",
+      "old_best": "anchor",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.8894797488841224,
+      "common": 0.8894797488841224,
+      "expanded": 0.8894797488841224,
+      "fine": 0.8894797488841224,
+      "inner": 0.8894797488841224,
+      "new_best": 0.8894797488841224,
+      "old_best": 0.8894797488841224,
+      "thin_only": 0.8894797488841224,
+      "union": 0.8894797488841224
+    }
+  },
+  {
+    "id": "22984441",
+    "name": {
+      "all": "extra_carve0",
+      "common": "extra_carve0",
+      "expanded": "extra_carve0",
+      "fine": "extra_carve0",
+      "inner": "extra_carve0",
+      "new_best": "extra_carve0",
+      "old_best": "extra_carve0",
+      "thin_only": "extra_carve0",
+      "union": "extra_carve0"
+    },
+    "norm": {
+      "all": 0.9034975847818677,
+      "common": 0.9034975847818677,
+      "expanded": 0.9034975847818677,
+      "fine": 0.9034975847818677,
+      "inner": 0.9034975847818677,
+      "new_best": 0.9034975847818677,
+      "old_best": 0.9034975847818677,
+      "thin_only": 0.9034975847818677,
+      "union": 0.9034975847818677
+    }
+  },
+  {
+    "id": "2556b0f0",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "sections0",
+      "old_best": "extra_layers0",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.5540883427298555,
+      "common": 0.5540883427298555,
+      "expanded": 0.5540883427298555,
+      "fine": 0.5540883427298555,
+      "inner": 0.5540883427298555,
+      "new_best": 0.8014809189324202,
+      "old_best": 0.7329898254193777,
+      "thin_only": 0.5540883427298555,
+      "union": 0.5540883427298555
+    }
+  },
+  {
+    "id": "25f2db52",
+    "name": {
+      "all": "p64_extrude0",
+      "common": "p32_extrude0",
+      "expanded": "p32_extrude0",
+      "fine": "p32_extrude0",
+      "inner": "p64_extrude0",
+      "new_best": "anchor",
+      "old_best": "anchor",
+      "thin_only": "p32_extrude0",
+      "union": "p64_extrude0"
+    },
+    "norm": {
+      "all": 0.7352036096970616,
+      "common": 0.5918200406017546,
+      "expanded": 0.5918200406017546,
+      "fine": 0.5918200406017546,
+      "inner": 0.7352036096970616,
+      "new_best": 0.7465643260839625,
+      "old_best": 0.7465643260839625,
+      "thin_only": 0.5918200406017546,
+      "union": 0.7352036096970616
+    }
+  },
+  {
+    "id": "2b7f46cf",
+    "name": {
+      "all": "p64_spin0",
+      "common": "p64_spin0",
+      "expanded": "p64_spin0",
+      "fine": "p64_spin0",
+      "inner": "p64_spin0",
+      "new_best": "p64_extrude0",
+      "old_best": "p64_extrude0",
+      "thin_only": "p64_spin0",
+      "union": "p64_spin0"
+    },
+    "norm": {
+      "all": 0.22290179243487265,
+      "common": 0.22290179243487265,
+      "expanded": 0.22290179243487265,
+      "fine": 0.22290179243487265,
+      "inner": 0.22290179243487265,
+      "new_best": 0.29887374980137105,
+      "old_best": 0.29887374980137105,
+      "thin_only": 0.22290179243487265,
+      "union": 0.22290179243487265
+    }
+  },
+  {
+    "id": "2be0a1b2",
+    "name": {
+      "all": "p32_extrude0",
+      "common": "p32_extrude0",
+      "expanded": "p32_extrude0",
+      "fine": "p32_extrude0",
+      "inner": "p32_extrude0",
+      "new_best": "p32_extrude0",
+      "old_best": "p32_extrude0",
+      "thin_only": "p32_extrude0",
+      "union": "p32_extrude0"
+    },
+    "norm": {
+      "all": 0.1833972957479377,
+      "common": 0.1833972957479377,
+      "expanded": 0.1833972957479377,
+      "fine": 0.1833972957479377,
+      "inner": 0.1833972957479377,
+      "new_best": 0.1833972957479377,
+      "old_best": 0.1833972957479377,
+      "thin_only": 0.1833972957479377,
+      "union": 0.1833972957479377
+    }
+  },
+  {
+    "id": "304ef21c",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "extra_carve1",
+      "old_best": "extra_carve1",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.3563220555923178,
+      "common": 0.3563220555923178,
+      "expanded": 0.3563220555923178,
+      "fine": 0.3563220555923178,
+      "inner": 0.3563220555923178,
+      "new_best": 0.35913892218134047,
+      "old_best": 0.35913892218134047,
+      "thin_only": 0.3563220555923178,
+      "union": 0.3563220555923178
+    }
+  },
+  {
+    "id": "3a5c9d93",
+    "name": {
+      "all": "p64_extrude0",
+      "common": "p64_extrude0",
+      "expanded": "p64_extrude0",
+      "fine": "p64_extrude0",
+      "inner": "p64_extrude0",
+      "new_best": "sections1",
+      "old_best": "anchor",
+      "thin_only": "p64_extrude0",
+      "union": "p64_extrude0"
+    },
+    "norm": {
+      "all": 0.44203943462697076,
+      "common": 0.44203943462697076,
+      "expanded": 0.44203943462697076,
+      "fine": 0.44203943462697076,
+      "inner": 0.44203943462697076,
+      "new_best": 0.4561144981434329,
+      "old_best": 0.4504975115193907,
+      "thin_only": 0.44203943462697076,
+      "union": 0.44203943462697076
+    }
+  },
+  {
+    "id": "3b7ce6a0",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "p64_extrude0",
+      "old_best": "p64_extrude0",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.680073889321125,
+      "common": 0.680073889321125,
+      "expanded": 0.680073889321125,
+      "fine": 0.680073889321125,
+      "inner": 0.680073889321125,
+      "new_best": 0.7442325406553746,
+      "old_best": 0.7442325406553746,
+      "thin_only": 0.680073889321125,
+      "union": 0.680073889321125
+    }
+  },
+  {
+    "id": "3f7d09b8",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "sections1",
+      "old_best": "extra_layers0",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.5809243336748436,
+      "common": 0.5809243336748436,
+      "expanded": 0.5809243336748436,
+      "fine": 0.5809243336748436,
+      "inner": 0.5809243336748436,
+      "new_best": 0.9180733452920816,
+      "old_best": 0.9138342204447301,
+      "thin_only": 0.5809243336748436,
+      "union": 0.5809243336748436
+    }
+  },
+  {
+    "id": "44bb80b3",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "anchor",
+      "old_best": "anchor",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.9901890477533895,
+      "common": 0.9901890477533895,
+      "expanded": 0.9901890477533895,
+      "fine": 0.9901890477533895,
+      "inner": 0.9901890477533895,
+      "new_best": 0.9901890477533895,
+      "old_best": 0.9901890477533895,
+      "thin_only": 0.9901890477533895,
+      "union": 0.9901890477533895
+    }
+  },
+  {
+    "id": "52e6c762",
+    "name": {
+      "all": "sections0",
+      "common": "p64_extrude0",
+      "expanded": "p64_extrude0",
+      "fine": "p64_extrude0",
+      "inner": "p64_extrude0",
+      "new_best": "sections0",
+      "old_best": "anchor",
+      "thin_only": "p64_extrude0",
+      "union": "p64_extrude0"
+    },
+    "norm": {
+      "all": 0.8867728134811761,
+      "common": 0.8803837025241867,
+      "expanded": 0.8803837025241867,
+      "fine": 0.8803837025241867,
+      "inner": 0.8803837025241867,
+      "new_best": 0.8867728134811761,
+      "old_best": 0.8845944212315967,
+      "thin_only": 0.8803837025241867,
+      "union": 0.8803837025241867
+    }
+  },
+  {
+    "id": "5f304d58",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "sections0",
+      "old_best": "anchor",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.6767773776773456,
+      "common": 0.6767773776773456,
+      "expanded": 0.6767773776773456,
+      "fine": 0.6767773776773456,
+      "inner": 0.6767773776773456,
+      "new_best": 0.7517249883870749,
+      "old_best": 0.6767773776773456,
+      "thin_only": 0.6767773776773456,
+      "union": 0.6767773776773456
+    }
+  },
+  {
+    "id": "6122a671",
+    "name": {
+      "all": "p64_extrude2",
+      "common": "p64_extrude2",
+      "expanded": "p64_extrude2",
+      "fine": "p64_extrude2",
+      "inner": "p64_extrude2",
+      "new_best": "p64_extrude1",
+      "old_best": "p64_extrude1",
+      "thin_only": "p64_extrude2",
+      "union": "p64_extrude2"
+    },
+    "norm": {
+      "all": 0.6890544685766118,
+      "common": 0.6890544685766118,
+      "expanded": 0.6890544685766118,
+      "fine": 0.6890544685766118,
+      "inner": 0.6890544685766118,
+      "new_best": 0.7683969831445215,
+      "old_best": 0.7683969831445215,
+      "thin_only": 0.6890544685766118,
+      "union": 0.6890544685766118
+    }
+  },
+  {
+    "id": "628da2be",
+    "name": {
+      "all": "p64_extrude0",
+      "common": "p64_extrude0",
+      "expanded": "p64_extrude0",
+      "fine": "p64_extrude0",
+      "inner": "p64_extrude0",
+      "new_best": "extra_layers0",
+      "old_best": "extra_layers0",
+      "thin_only": "p64_extrude0",
+      "union": "p64_extrude0"
+    },
+    "norm": {
+      "all": 0.9293167064326471,
+      "common": 0.9293167064326471,
+      "expanded": 0.9293167064326471,
+      "fine": 0.9293167064326471,
+      "inner": 0.9293167064326471,
+      "new_best": 0.9340482462372326,
+      "old_best": 0.9340482462372326,
+      "thin_only": 0.9293167064326471,
+      "union": 0.9293167064326471
+    }
+  },
+  {
+    "id": "63500587",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "anchor",
+      "old_best": "anchor",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.9063934650945109,
+      "common": 0.9063934650945109,
+      "expanded": 0.9063934650945109,
+      "fine": 0.9063934650945109,
+      "inner": 0.9063934650945109,
+      "new_best": 0.9063934650945109,
+      "old_best": 0.9063934650945109,
+      "thin_only": 0.9063934650945109,
+      "union": 0.9063934650945109
+    }
+  },
+  {
+    "id": "6cd2e338",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "anchor",
+      "old_best": "anchor",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.4445804004937634,
+      "common": 0.4445804004937634,
+      "expanded": 0.4445804004937634,
+      "fine": 0.4445804004937634,
+      "inner": 0.4445804004937634,
+      "new_best": 0.4445804004937634,
+      "old_best": 0.4445804004937634,
+      "thin_only": 0.4445804004937634,
+      "union": 0.4445804004937634
+    }
+  },
+  {
+    "id": "6e75283c",
+    "name": {
+      "all": "p64_spin1",
+      "common": "p64_spin1",
+      "expanded": "p64_spin1",
+      "fine": "p64_spin1",
+      "inner": "p64_spin1",
+      "new_best": "p64_spin1",
+      "old_best": "p64_spin1",
+      "thin_only": "p64_spin1",
+      "union": "p64_spin1"
+    },
+    "norm": {
+      "all": 0.8457511767974815,
+      "common": 0.8457511767974815,
+      "expanded": 0.8457511767974815,
+      "fine": 0.8457511767974815,
+      "inner": 0.8457511767974815,
+      "new_best": 0.8457511767974815,
+      "old_best": 0.8457511767974815,
+      "thin_only": 0.8457511767974815,
+      "union": 0.8457511767974815
+    }
+  },
+  {
+    "id": "715ff406",
+    "name": {
+      "all": "p64_extrude0",
+      "common": "p64_extrude0",
+      "expanded": "p64_extrude0",
+      "fine": "p64_extrude0",
+      "inner": "p64_extrude0",
+      "new_best": "p64_extrude0",
+      "old_best": "p64_extrude0",
+      "thin_only": "p64_extrude0",
+      "union": "p64_extrude0"
+    },
+    "norm": {
+      "all": 0.8824220325039059,
+      "common": 0.8824220325039059,
+      "expanded": 0.8824220325039059,
+      "fine": 0.8824220325039059,
+      "inner": 0.8824220325039059,
+      "new_best": 0.8824220325039059,
+      "old_best": 0.8824220325039059,
+      "thin_only": 0.8824220325039059,
+      "union": 0.8824220325039059
+    }
+  },
+  {
+    "id": "731f879a",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "anchor",
+      "old_best": "anchor",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.14933999939120526,
+      "common": 0.14933999939120526,
+      "expanded": 0.14933999939120526,
+      "fine": 0.14933999939120526,
+      "inner": 0.14933999939120526,
+      "new_best": 0.14933999939120526,
+      "old_best": 0.14933999939120526,
+      "thin_only": 0.14933999939120526,
+      "union": 0.14933999939120526
+    }
+  },
+  {
+    "id": "745ad3fc",
+    "name": {
+      "all": "p64_spin0",
+      "common": "p64_spin1",
+      "expanded": "p64_spin1",
+      "fine": "p64_spin1",
+      "inner": "p64_spin0",
+      "new_best": "p64_spin0",
+      "old_best": "p64_spin0",
+      "thin_only": "p64_spin1",
+      "union": "p64_spin1"
+    },
+    "norm": {
+      "all": 0.8968960118195259,
+      "common": 0.8639070224174287,
+      "expanded": 0.8639070224174287,
+      "fine": 0.8639070224174287,
+      "inner": 0.8968960118195259,
+      "new_best": 0.8968960118195259,
+      "old_best": 0.8968960118195259,
+      "thin_only": 0.8639070224174287,
+      "union": 0.8639070224174287
+    }
+  },
+  {
+    "id": "78b84d3f",
+    "name": {
+      "all": "extra_carve0",
+      "common": "extra_carve0",
+      "expanded": "extra_carve0",
+      "fine": "extra_carve0",
+      "inner": "extra_carve0",
+      "new_best": "p64_extrude1",
+      "old_best": "p64_extrude1",
+      "thin_only": "extra_carve0",
+      "union": "extra_carve0"
+    },
+    "norm": {
+      "all": 0.18335163799989865,
+      "common": 0.18335163799989865,
+      "expanded": 0.18335163799989865,
+      "fine": 0.18335163799989865,
+      "inner": 0.18335163799989865,
+      "new_best": 0.18439447981910212,
+      "old_best": 0.18439447981910212,
+      "thin_only": 0.18335163799989865,
+      "union": 0.18335163799989865
+    }
+  },
+  {
+    "id": "8011c0fe",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "anchor",
+      "old_best": "anchor",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.8998436798138899,
+      "common": 0.8998436798138899,
+      "expanded": 0.8998436798138899,
+      "fine": 0.8998436798138899,
+      "inner": 0.8998436798138899,
+      "new_best": 0.8998436798138899,
+      "old_best": 0.8998436798138899,
+      "thin_only": 0.8998436798138899,
+      "union": 0.8998436798138899
+    }
+  },
+  {
+    "id": "8903649c",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "sections0",
+      "old_best": "p64_extrude1",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.7827630508672603,
+      "common": 0.7827630508672603,
+      "expanded": 0.7827630508672603,
+      "fine": 0.7827630508672603,
+      "inner": 0.7827630508672603,
+      "new_best": 0.8241774406556972,
+      "old_best": 0.8237920878836693,
+      "thin_only": 0.7827630508672603,
+      "union": 0.7827630508672603
+    }
+  },
+  {
+    "id": "897c92f1",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "p64_spin0",
+      "old_best": "p64_spin0",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.8665787540898655,
+      "common": 0.8665787540898655,
+      "expanded": 0.8665787540898655,
+      "fine": 0.8665787540898655,
+      "inner": 0.8665787540898655,
+      "new_best": 0.9023270981106922,
+      "old_best": 0.9023270981106922,
+      "thin_only": 0.8665787540898655,
+      "union": 0.8665787540898655
+    }
+  },
+  {
+    "id": "8a597c4a",
+    "name": {
+      "all": "extra_carve1",
+      "common": "extra_carve1",
+      "expanded": "extra_carve1",
+      "fine": "extra_carve1",
+      "inner": "extra_carve1",
+      "new_best": "extra_carve1",
+      "old_best": "extra_carve1",
+      "thin_only": "extra_carve1",
+      "union": "extra_carve1"
+    },
+    "norm": {
+      "all": 0.9292671367981175,
+      "common": 0.9292671367981175,
+      "expanded": 0.9292671367981175,
+      "fine": 0.9292671367981175,
+      "inner": 0.9292671367981175,
+      "new_best": 0.9292671367981175,
+      "old_best": 0.9292671367981175,
+      "thin_only": 0.9292671367981175,
+      "union": 0.9292671367981175
+    }
+  },
+  {
+    "id": "8d27d2a2",
+    "name": {
+      "all": "p64_extrude0",
+      "common": "p64_extrude0",
+      "expanded": "p64_extrude0",
+      "fine": "p64_extrude0",
+      "inner": "p64_extrude0",
+      "new_best": "p64_spin0",
+      "old_best": "p64_spin0",
+      "thin_only": "p64_extrude0",
+      "union": "p64_extrude0"
+    },
+    "norm": {
+      "all": 0.82533646066111,
+      "common": 0.82533646066111,
+      "expanded": 0.82533646066111,
+      "fine": 0.82533646066111,
+      "inner": 0.82533646066111,
+      "new_best": 0.9605948545522415,
+      "old_best": 0.9605948545522415,
+      "thin_only": 0.82533646066111,
+      "union": 0.82533646066111
+    }
+  },
+  {
+    "id": "8d3decf5",
+    "name": {
+      "all": "p64_spin1",
+      "common": "p64_spin1",
+      "expanded": "p64_spin1",
+      "fine": "p64_spin1",
+      "inner": "p64_spin1",
+      "new_best": "extra_layers0",
+      "old_best": "extra_layers0",
+      "thin_only": "p64_spin1",
+      "union": "p64_spin1"
+    },
+    "norm": {
+      "all": 0.7428365975127643,
+      "common": 0.7428365975127643,
+      "expanded": 0.7428365975127643,
+      "fine": 0.7428365975127643,
+      "inner": 0.7428365975127643,
+      "new_best": 0.8352693162571511,
+      "old_best": 0.8352693162571511,
+      "thin_only": 0.7428365975127643,
+      "union": 0.7428365975127643
+    }
+  },
+  {
+    "id": "910a03dd",
+    "name": {
+      "all": "extra_layers0",
+      "common": "extra_layers0",
+      "expanded": "extra_layers0",
+      "fine": "extra_layers0",
+      "inner": "extra_layers0",
+      "new_best": "extra_layers0",
+      "old_best": "extra_layers0",
+      "thin_only": "extra_layers0",
+      "union": "extra_layers0"
+    },
+    "norm": {
+      "all": 0.45737306480350803,
+      "common": 0.45737306480350803,
+      "expanded": 0.45737306480350803,
+      "fine": 0.45737306480350803,
+      "inner": 0.45737306480350803,
+      "new_best": 0.45737306480350803,
+      "old_best": 0.45737306480350803,
+      "thin_only": 0.45737306480350803,
+      "union": 0.45737306480350803
+    }
+  },
+  {
+    "id": "99419dfb",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "p32_extrude0",
+      "old_best": "p32_extrude0",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.4273793592417885,
+      "common": 0.4273793592417885,
+      "expanded": 0.4273793592417885,
+      "fine": 0.4273793592417885,
+      "inner": 0.4273793592417885,
+      "new_best": 0.5830444742743908,
+      "old_best": 0.5830444742743908,
+      "thin_only": 0.4273793592417885,
+      "union": 0.4273793592417885
+    }
+  },
+  {
+    "id": "9d92e846",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "anchor",
+      "old_best": "anchor",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.981963706660209,
+      "common": 0.981963706660209,
+      "expanded": 0.981963706660209,
+      "fine": 0.981963706660209,
+      "inner": 0.981963706660209,
+      "new_best": 0.981963706660209,
+      "old_best": 0.981963706660209,
+      "thin_only": 0.981963706660209,
+      "union": 0.981963706660209
+    }
+  },
+  {
+    "id": "a0b711b5",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "p64_extrude1",
+      "old_best": "p64_extrude1",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.7156613228092741,
+      "common": 0.7156613228092741,
+      "expanded": 0.7156613228092741,
+      "fine": 0.7156613228092741,
+      "inner": 0.7156613228092741,
+      "new_best": 0.7879715746368712,
+      "old_best": 0.7879715746368712,
+      "thin_only": 0.7156613228092741,
+      "union": 0.7156613228092741
+    }
+  },
+  {
+    "id": "a3774146",
+    "name": {
+      "all": "p64_spin1",
+      "common": "p64_spin1",
+      "expanded": "p64_spin1",
+      "fine": "p64_spin1",
+      "inner": "p64_spin1",
+      "new_best": "p32_spin0",
+      "old_best": "p32_spin0",
+      "thin_only": "p64_spin1",
+      "union": "p64_spin1"
+    },
+    "norm": {
+      "all": 0.4441392221316668,
+      "common": 0.4441392221316668,
+      "expanded": 0.4441392221316668,
+      "fine": 0.4441392221316668,
+      "inner": 0.4441392221316668,
+      "new_best": 0.5027011195687964,
+      "old_best": 0.5027011195687964,
+      "thin_only": 0.4441392221316668,
+      "union": 0.4441392221316668
+    }
+  },
+  {
+    "id": "a49f3c0d",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "p64_spin1",
+      "old_best": "p64_spin1",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.23899806691736505,
+      "common": 0.23899806691736505,
+      "expanded": 0.23899806691736505,
+      "fine": 0.23899806691736505,
+      "inner": 0.23899806691736505,
+      "new_best": 0.302092698720346,
+      "old_best": 0.302092698720346,
+      "thin_only": 0.23899806691736505,
+      "union": 0.23899806691736505
+    }
+  },
+  {
+    "id": "ad64bf8f",
+    "name": {
+      "all": "extra_layers0",
+      "common": "extra_layers0",
+      "expanded": "p64_spin1",
+      "fine": "p64_spin1",
+      "inner": "extra_layers0",
+      "new_best": "extra_layers0",
+      "old_best": "extra_layers0",
+      "thin_only": "extra_layers0",
+      "union": "extra_layers0"
+    },
+    "norm": {
+      "all": 0.9034798314059899,
+      "common": 0.9034798314059899,
+      "expanded": 0.8763889902577011,
+      "fine": 0.8763889902577011,
+      "inner": 0.9034798314059899,
+      "new_best": 0.9034798314059899,
+      "old_best": 0.9034798314059899,
+      "thin_only": 0.9034798314059899,
+      "union": 0.9034798314059899
+    }
+  },
+  {
+    "id": "b1bdf6be",
+    "name": {
+      "all": "p64_extrude0",
+      "common": "p64_extrude0",
+      "expanded": "p64_extrude0",
+      "fine": "p64_extrude0",
+      "inner": "p64_extrude0",
+      "new_best": "p64_extrude0",
+      "old_best": "p64_extrude0",
+      "thin_only": "p64_extrude0",
+      "union": "p64_extrude0"
+    },
+    "norm": {
+      "all": 0.7995566244442595,
+      "common": 0.7995566244442595,
+      "expanded": 0.7995566244442595,
+      "fine": 0.7995566244442595,
+      "inner": 0.7995566244442595,
+      "new_best": 0.7995566244442595,
+      "old_best": 0.7995566244442595,
+      "thin_only": 0.7995566244442595,
+      "union": 0.7995566244442595
+    }
+  },
+  {
+    "id": "b3401b24",
+    "name": {
+      "all": "p64_spin1",
+      "common": "p64_spin1",
+      "expanded": "p64_spin1",
+      "fine": "p64_spin1",
+      "inner": "p64_spin1",
+      "new_best": "anchor",
+      "old_best": "anchor",
+      "thin_only": "p64_spin1",
+      "union": "p64_spin1"
+    },
+    "norm": {
+      "all": 0.7578341969718211,
+      "common": 0.7578341969718211,
+      "expanded": 0.7578341969718211,
+      "fine": 0.7578341969718211,
+      "inner": 0.7578341969718211,
+      "new_best": 0.8983948148150338,
+      "old_best": 0.8983948148150338,
+      "thin_only": 0.7578341969718211,
+      "union": 0.7578341969718211
+    }
+  },
+  {
+    "id": "b92f33f3",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "anchor",
+      "old_best": "anchor",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.37629925763352745,
+      "common": 0.37629925763352745,
+      "expanded": 0.37629925763352745,
+      "fine": 0.37629925763352745,
+      "inner": 0.37629925763352745,
+      "new_best": 0.37629925763352745,
+      "old_best": 0.37629925763352745,
+      "thin_only": 0.37629925763352745,
+      "union": 0.37629925763352745
+    }
+  },
+  {
+    "id": "c50416de",
+    "name": {
+      "all": "p64_extrude0",
+      "common": "p64_extrude0",
+      "expanded": "p64_extrude0",
+      "fine": "p64_extrude0",
+      "inner": "p64_extrude0",
+      "new_best": "p64_extrude0",
+      "old_best": "p64_extrude0",
+      "thin_only": "p64_extrude0",
+      "union": "p64_extrude0"
+    },
+    "norm": {
+      "all": 0.8649592976347695,
+      "common": 0.8649592976347695,
+      "expanded": 0.8649592976347695,
+      "fine": 0.8649592976347695,
+      "inner": 0.8649592976347695,
+      "new_best": 0.8649592976347695,
+      "old_best": 0.8649592976347695,
+      "thin_only": 0.8649592976347695,
+      "union": 0.8649592976347695
+    }
+  },
+  {
+    "id": "c7cc19bb",
+    "name": {
+      "all": "p64_extrude1",
+      "common": "p64_extrude1",
+      "expanded": "p64_extrude1",
+      "fine": "p64_extrude1",
+      "inner": "p64_extrude1",
+      "new_best": "p64_extrude0",
+      "old_best": "p64_extrude0",
+      "thin_only": "p64_extrude1",
+      "union": "p64_extrude1"
+    },
+    "norm": {
+      "all": 0.8987058327853445,
+      "common": 0.8987058327853445,
+      "expanded": 0.8987058327853445,
+      "fine": 0.8987058327853445,
+      "inner": 0.8987058327853445,
+      "new_best": 0.921958216523911,
+      "old_best": 0.921958216523911,
+      "thin_only": 0.8987058327853445,
+      "union": 0.8987058327853445
+    }
+  },
+  {
+    "id": "d381b17f",
+    "name": {
+      "all": "extra_layers0",
+      "common": "extra_layers0",
+      "expanded": "extra_layers0",
+      "fine": "extra_layers0",
+      "inner": "extra_layers0",
+      "new_best": "extra_layers0",
+      "old_best": "extra_layers0",
+      "thin_only": "extra_layers0",
+      "union": "extra_layers0"
+    },
+    "norm": {
+      "all": 0.9258144431345582,
+      "common": 0.9258144431345582,
+      "expanded": 0.9258144431345582,
+      "fine": 0.9258144431345582,
+      "inner": 0.9258144431345582,
+      "new_best": 0.9258144431345582,
+      "old_best": 0.9258144431345582,
+      "thin_only": 0.9258144431345582,
+      "union": 0.9258144431345582
+    }
+  },
+  {
+    "id": "d5b4b173",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "p64_extrude0",
+      "old_best": "p64_extrude0",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.12218209077938871,
+      "common": 0.12218209077938871,
+      "expanded": 0.12218209077938871,
+      "fine": 0.12218209077938871,
+      "inner": 0.12218209077938871,
+      "new_best": 0.12250304467497908,
+      "old_best": 0.12250304467497908,
+      "thin_only": 0.12218209077938871,
+      "union": 0.12218209077938871
+    }
+  },
+  {
+    "id": "d66c5ef3",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "extra_layers0",
+      "old_best": "extra_layers0",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.4310161982231728,
+      "common": 0.4310161982231728,
+      "expanded": 0.4310161982231728,
+      "fine": 0.4310161982231728,
+      "inner": 0.4310161982231728,
+      "new_best": 0.5201759725715338,
+      "old_best": 0.5201759725715338,
+      "thin_only": 0.4310161982231728,
+      "union": 0.4310161982231728
+    }
+  },
+  {
+    "id": "d6968646",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "anchor",
+      "old_best": "anchor",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.9238528607314103,
+      "common": 0.9238528607314103,
+      "expanded": 0.9238528607314103,
+      "fine": 0.9238528607314103,
+      "inner": 0.9238528607314103,
+      "new_best": 0.9238528607314103,
+      "old_best": 0.9238528607314103,
+      "thin_only": 0.9238528607314103,
+      "union": 0.9238528607314103
+    }
+  },
+  {
+    "id": "e1ae817c",
+    "name": {
+      "all": "extra_carve0",
+      "common": "extra_carve0",
+      "expanded": "extra_carve0",
+      "fine": "extra_carve0",
+      "inner": "extra_carve0",
+      "new_best": "extra_carve1",
+      "old_best": "extra_carve1",
+      "thin_only": "extra_carve0",
+      "union": "extra_carve0"
+    },
+    "norm": {
+      "all": 0.9294460517116786,
+      "common": 0.9294460517116786,
+      "expanded": 0.9294460517116786,
+      "fine": 0.9294460517116786,
+      "inner": 0.9294460517116786,
+      "new_best": 0.9440498878950734,
+      "old_best": 0.9440498878950734,
+      "thin_only": 0.9294460517116786,
+      "union": 0.9294460517116786
+    }
+  },
+  {
+    "id": "e2551146",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "anchor",
+      "old_best": "anchor",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.9708828003469726,
+      "common": 0.9708828003469726,
+      "expanded": 0.9708828003469726,
+      "fine": 0.9708828003469726,
+      "inner": 0.9708828003469726,
+      "new_best": 0.9708828003469726,
+      "old_best": 0.9708828003469726,
+      "thin_only": 0.9708828003469726,
+      "union": 0.9708828003469726
+    }
+  },
+  {
+    "id": "e4e75996",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "extra_carve0",
+      "old_best": "extra_carve0",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.6093635834708714,
+      "common": 0.6093635834708714,
+      "expanded": 0.6093635834708714,
+      "fine": 0.6093635834708714,
+      "inner": 0.6093635834708714,
+      "new_best": 0.8312574022202265,
+      "old_best": 0.8312574022202265,
+      "thin_only": 0.6093635834708714,
+      "union": 0.6093635834708714
+    }
+  },
+  {
+    "id": "e66ce745",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "anchor",
+      "old_best": "anchor",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.9393020410827154,
+      "common": 0.9393020410827154,
+      "expanded": 0.9393020410827154,
+      "fine": 0.9393020410827154,
+      "inner": 0.9393020410827154,
+      "new_best": 0.9393020410827154,
+      "old_best": 0.9393020410827154,
+      "thin_only": 0.9393020410827154,
+      "union": 0.9393020410827154
+    }
+  },
+  {
+    "id": "ece63f2b",
+    "name": {
+      "all": "anchor",
+      "common": "anchor",
+      "expanded": "anchor",
+      "fine": "anchor",
+      "inner": "anchor",
+      "new_best": "anchor",
+      "old_best": "anchor",
+      "thin_only": "anchor",
+      "union": "anchor"
+    },
+    "norm": {
+      "all": 0.7402615114542963,
+      "common": 0.7402615114542963,
+      "expanded": 0.7402615114542963,
+      "fine": 0.7402615114542963,
+      "inner": 0.7402615114542963,
+      "new_best": 0.7402615114542963,
+      "old_best": 0.7402615114542963,
+      "thin_only": 0.7402615114542963,
+      "union": 0.7402615114542963
+    }
+  },
+  {
+    "id": "f2312a5e",
+    "name": {
+      "all": "extra_layers0",
+      "common": "extra_layers0",
+      "expanded": "extra_layers0",
+      "fine": "extra_layers0",
+      "inner": "extra_layers0",
+      "new_best": "p64_extrude0",
+      "old_best": "p64_extrude0",
+      "thin_only": "extra_layers0",
+      "union": "extra_layers0"
+    },
+    "norm": {
+      "all": 0.3067653611732125,
+      "common": 0.3067653611732125,
+      "expanded": 0.3067653611732125,
+      "fine": 0.3067653611732125,
+      "inner": 0.3067653611732125,
+      "new_best": 0.3145820340836182,
+      "old_best": 0.3145820340836182,
+      "thin_only": 0.3067653611732125,
+      "union": 0.3067653611732125
+    }
+  },
+  {
+    "id": "fb4319c2",
+    "name": {
+      "all": "p64_extrude1",
+      "common": "p64_extrude1",
+      "expanded": "p64_extrude1",
+      "fine": "p64_extrude1",
+      "inner": "p64_extrude1",
+      "new_best": "p64_extrude1",
+      "old_best": "p64_extrude1",
+      "thin_only": "p64_extrude1",
+      "union": "p64_extrude1"
+    },
+    "norm": {
+      "all": 0.9330837623601967,
+      "common": 0.9330837623601967,
+      "expanded": 0.9330837623601967,
+      "fine": 0.9330837623601967,
+      "inner": 0.9330837623601967,
+      "new_best": 0.9330837623601967,
+      "old_best": 0.9330837623601967,
+      "thin_only": 0.9330837623601967,
+      "union": 0.9330837623601967
+    }
+  },
+  {
+    "id": "fcdd283b",
+    "name": {
+      "all": "p32_extrude1",
+      "common": "p32_extrude1",
+      "expanded": "p32_extrude1",
+      "fine": "p32_extrude1",
+      "inner": "p32_extrude1",
+      "new_best": "p64_extrude1",
+      "old_best": "p64_extrude1",
+      "thin_only": "p32_extrude1",
+      "union": "p32_extrude1"
+    },
+    "norm": {
+      "all": 0.7103744650485732,
+      "common": 0.7103744650485732,
+      "expanded": 0.7103744650485732,
+      "fine": 0.7103744650485732,
+      "inner": 0.7103744650485732,
+      "new_best": 0.741705816374716,
+      "old_best": 0.741705816374716,
+      "thin_only": 0.7103744650485732,
+      "union": 0.7103744650485732
+    }
+  }
+]

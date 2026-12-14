@@ -1,0 +1,89 @@
+{
+  "n": 12,
+  "tests": [
+    {
+      "axis": 0,
+      "extent": 32,
+      "kind": "spin",
+      "ok": true,
+      "volume_error": 2.220446049250313e-16
+    },
+    {
+      "axis": 0,
+      "extent": 32,
+      "kind": "spin",
+      "ok": true,
+      "volume_error": 9.992007221626409e-16
+    },
+    {
+      "axis": 0,
+      "extent": 16,
+      "kind": "step",
+      "ok": true,
+      "volume_error": 1.1102230246251565e-16
+    },
+    {
+      "axis": 0,
+      "extent": 4,
+      "kind": "plate",
+      "ok": true,
+      "volume_error": 0.003655271481977973
+    },
+    {
+      "axis": 1,
+      "extent": 32,
+      "kind": "spin",
+      "ok": true,
+      "volume_error": 2.220446049250313e-16
+    },
+    {
+      "axis": 1,
+      "extent": 32,
+      "kind": "spin",
+      "ok": true,
+      "volume_error": 9.992007221626409e-16
+    },
+    {
+      "axis": 1,
+      "extent": 16,
+      "kind": "step",
+      "ok": true,
+      "volume_error": 1.1102230246251565e-16
+    },
+    {
+      "axis": 1,
+      "extent": 4,
+      "kind": "plate",
+      "ok": true,
+      "volume_error": 0.003655271481978084
+    },
+    {
+      "axis": 2,
+      "extent": 32,
+      "kind": "spin",
+      "ok": true,
+      "volume_error": 2.220446049250313e-16
+    },
+    {
+      "axis": 2,
+      "extent": 32,
+      "kind": "spin",
+      "ok": true,
+      "volume_error": 9.992007221626409e-16
+    },
+    {
+      "axis": 2,
+      "extent": 16,
+      "kind": "step",
+      "ok": true,
+      "volume_error": 0
+    },
+    {
+      "axis": 2,
+      "extent": 4,
+      "kind": "plate",
+      "ok": true,
+      "volume_error": 0.003655271481977973
+    }
+  ]
+}

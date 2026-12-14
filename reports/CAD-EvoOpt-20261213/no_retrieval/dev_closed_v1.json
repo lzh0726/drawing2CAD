@@ -1,0 +1,53 @@
+{
+  "cases": [
+    {
+      "changed_pixels": 0,
+      "different_views": 0,
+      "id": "3a5c9d93",
+      "max_channel_change": 0,
+      "shells": 2,
+      "total_pixels": 524288,
+      "void_ratio": 0.4330500642935394
+    },
+    {
+      "changed_pixels": 0,
+      "different_views": 0,
+      "id": "745ad3fc",
+      "max_channel_change": 0,
+      "shells": 3,
+      "total_pixels": 524288,
+      "void_ratio": 0.0002277485142094804
+    },
+    {
+      "changed_pixels": 0,
+      "different_views": 0,
+      "id": "78b84d3f",
+      "max_channel_change": 0,
+      "shells": 2,
+      "total_pixels": 524288,
+      "void_ratio": 0.6851620361477478
+    },
+    {
+      "changed_pixels": 0,
+      "different_views": 0,
+      "id": "910a03dd",
+      "max_channel_change": 0,
+      "shells": 2,
+      "total_pixels": 524288,
+      "void_ratio": 0.6789887292943948
+    },
+    {
+      "changed_pixels": 0,
+      "different_views": 0,
+      "id": "d5b4b173",
+      "max_channel_change": 0,
+      "shells": 2,
+      "total_pixels": 524288,
+      "void_ratio": 0.8185970276168445
+    }
+  ],
+  "dev": 60,
+  "experiment": "solid and filled outer shell re-rendered using identical cameras",
+  "script": "368a3e899c0362304f7a94b3c789df86e9a6706bcfe1cc49ffab09864bb277c5",
+  "worker": "9b7a72ef84bf6a564201fbd0f072275fd1104d12d8d8ef7a0ea6a91ec02806f8"
+}

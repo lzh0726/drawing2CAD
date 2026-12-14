@@ -1,0 +1,85 @@
+{
+  "analysis": {
+    "original": {
+      "after": {
+        "iou_paper_normalized": 0.7071134138137235,
+        "iou_raw": 0.21273000925998678,
+        "iou_scale_aligned": 0.6768377161211524,
+        "iou_translation_aligned": 0.29125017199145037,
+        "selected_C": 0,
+        "timeouts": 0,
+        "valid_single": 1
+      },
+      "before": {
+        "iou_paper_normalized": 0.7021864556783547,
+        "iou_raw": 0.21061120473833966,
+        "iou_scale_aligned": 0.6719107579857836,
+        "iou_translation_aligned": 0.28984882206518436,
+        "selected_C": 1,
+        "timeouts": 0,
+        "valid_single": 1
+      },
+      "delta": 0.0049269581353688086,
+      "n": 60,
+      "switches": 1
+    },
+    "shifted": {
+      "after": {
+        "iou_paper_normalized": 0.7071134138137235,
+        "iou_raw": 0.21273000925998678,
+        "iou_scale_aligned": 0.6768377161211524,
+        "iou_translation_aligned": 0.29125017199145037,
+        "selected_C": 0,
+        "timeouts": 0,
+        "valid_single": 1
+      },
+      "before": {
+        "iou_paper_normalized": 0.7021864556783547,
+        "iou_raw": 0.21061120473833966,
+        "iou_scale_aligned": 0.6719107579857836,
+        "iou_translation_aligned": 0.28984882206518436,
+        "selected_C": 1,
+        "timeouts": 0,
+        "valid_single": 1
+      },
+      "delta": 0.0049269581353688086,
+      "n": 60,
+      "switches": 1
+    },
+    "synthetic": {
+      "after": {
+        "iou_paper_normalized": 0.8634924777153437,
+        "iou_raw": 0.28398818168573225,
+        "iou_scale_aligned": 0.8386772748557757,
+        "iou_translation_aligned": 0.3773313707494525,
+        "selected_C": 1,
+        "timeouts": 0,
+        "valid_single": 1
+      },
+      "before": {
+        "iou_paper_normalized": 0.8634924777153437,
+        "iou_raw": 0.28398818168573225,
+        "iou_scale_aligned": 0.8386772748557757,
+        "iou_translation_aligned": 0.3773313707494525,
+        "selected_C": 1,
+        "timeouts": 0,
+        "valid_single": 1
+      },
+      "delta": 0,
+      "n": 8,
+      "switches": 0
+    }
+  },
+  "exploratory": true,
+  "protocol": {
+    "dev": "d605040c134887c6de5d3388ab853cada5012dfb1cc6ab52fb2f982b9b1013d2",
+    "images": [
+      "20f31d34d8020efa2cb72e6962a12efbc637c0a8bbc8cd707acd72f62fe90921",
+      "6c95fd8360146cb7f452319fb59674572933fe8630899ca84515855423ade796"
+    ],
+    "new": "54e537960e3609c56ef1b83f25a33b9be74bff21d8be63a71cbeda3050e7ed66",
+    "script": "61624253e79a38142360db73368bf13320b7f24ff6035a9d7db72df41458853e",
+    "study": "Post-hoc; keep union unless centered silhouette advantage exceeds a one-pixel inner boundary fraction and visual gain exceeds .015."
+  },
+  "seal": "dcbe8d92f1b29ba9ba60f040c1298bd575d117c834991d66103b8a18ab0f32dd"
+}

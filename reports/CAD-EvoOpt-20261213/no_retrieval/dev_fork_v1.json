@@ -1,0 +1,177 @@
+{
+  "analytic_coverage": 10,
+  "arms": {
+    "C": {
+      "ci95": [
+        0,
+        0
+      ],
+      "delta": 0,
+      "gain": 0,
+      "high_hurt": 0,
+      "hurt": 0,
+      "iou_paper_normalized": 0.5497874526667587,
+      "iou_raw": 0.1945108781875099,
+      "iou_scale_aligned": 0.5011816322827323,
+      "iou_translation_aligned": 0.2196798141484178,
+      "n70": 20,
+      "sources": {
+        "C": 60
+      },
+      "timeouts": 0,
+      "valid_single": 1
+    },
+    "combined": {
+      "ci95": [
+        0.029346722495437565,
+        0.08016719728521035
+      ],
+      "delta": 0.05320079934649198,
+      "gain": 30,
+      "high_hurt": 0,
+      "hurt": 9,
+      "iou_paper_normalized": 0.6029882520132507,
+      "iou_raw": 0.18688340236595205,
+      "iou_scale_aligned": 0.5573333748721919,
+      "iou_translation_aligned": 0.21371772271565528,
+      "n70": 25,
+      "sources": {
+        "A": 2,
+        "C": 21,
+        "joint_A": 5,
+        "joint_B": 24,
+        "section_1": 1,
+        "section_2": 7
+      },
+      "timeouts": 0,
+      "valid_single": 1
+    },
+    "fork": {
+      "ci95": [
+        0.014952615249899654,
+        0.04553175343985297
+      ],
+      "delta": 0.029227904506022636,
+      "gain": 25,
+      "high_hurt": 0,
+      "hurt": 9,
+      "iou_paper_normalized": 0.5790153571727814,
+      "iou_raw": 0.18667873134218865,
+      "iou_scale_aligned": 0.532028956412711,
+      "iou_translation_aligned": 0.2125903525288946,
+      "n70": 22,
+      "sources": {
+        "A": 2,
+        "C": 26,
+        "joint_A": 6,
+        "joint_B": 26
+      },
+      "timeouts": 0,
+      "valid_single": 1
+    },
+    "guarded": {
+      "ci95": [
+        0.029346722495437565,
+        0.08016719728521035
+      ],
+      "delta": 0.05320079934649198,
+      "gain": 30,
+      "high_hurt": 0,
+      "hurt": 9,
+      "iou_paper_normalized": 0.6029882520132507,
+      "iou_raw": 0.18688340236595205,
+      "iou_scale_aligned": 0.5573333748721919,
+      "iou_translation_aligned": 0.21371772271565528,
+      "n70": 25,
+      "sources": {
+        "A": 2,
+        "C": 21,
+        "joint_A": 5,
+        "joint_B": 24,
+        "section_1": 1,
+        "section_2": 7
+      },
+      "timeouts": 0,
+      "valid_single": 1
+    },
+    "joint_B": {
+      "ci95": [
+        0.010766196919364628,
+        0.040527043303610503
+      ],
+      "delta": 0.024737566876521268,
+      "gain": 22,
+      "high_hurt": 0,
+      "hurt": 8,
+      "iou_paper_normalized": 0.57452501954328,
+      "iou_raw": 0.19725884093578114,
+      "iou_scale_aligned": 0.5287833146740462,
+      "iou_translation_aligned": 0.21879856579073043,
+      "n70": 22,
+      "sources": {
+        "C": 30,
+        "joint_B": 30
+      },
+      "timeouts": 0,
+      "valid_single": 1
+    },
+    "oracle_diagnostic": {
+      "ci95": [
+        0.05650632743387941,
+        0.10777901775649464
+      ],
+      "delta": 0.08100234991994872,
+      "gain": 44,
+      "high_hurt": 0,
+      "hurt": 0,
+      "iou_paper_normalized": 0.6307898025867076,
+      "iou_raw": 0.19242162869101243,
+      "iou_scale_aligned": 0.5646485552994209,
+      "iou_translation_aligned": 0.22032131965083496,
+      "n70": 30,
+      "sources": {
+        "A": 16,
+        "B": 6,
+        "C": 10,
+        "joint_A": 18,
+        "joint_B": 3,
+        "section_2": 7
+      },
+      "timeouts": 0,
+      "valid_single": 1
+    },
+    "section_only": {
+      "ci95": [
+        0.008379444269549867,
+        0.054613519098726776
+      ],
+      "delta": 0.029583910360743978,
+      "gain": 8,
+      "high_hurt": 0,
+      "hurt": 1,
+      "iou_paper_normalized": 0.5793713630275027,
+      "iou_raw": 0.19237096286209693,
+      "iou_scale_aligned": 0.5325093920888742,
+      "iou_translation_aligned": 0.2210424439293615,
+      "n70": 23,
+      "sources": {
+        "C": 51,
+        "section_1": 1,
+        "section_2": 8
+      },
+      "timeouts": 0,
+      "valid_single": 1
+    }
+  },
+  "n": 60,
+  "primary_pass": false,
+  "programs": 223,
+  "protocol": "70b00e01a9685dffd62cc0b6bb31a7e62de2e61caacfd701648b535ef89c2db5",
+  "results_sha256": "6beb893a4e7ef9616703ee749d06efbe01846eb39afb09072b3fd3428ade85dc",
+  "retrieval": false,
+  "scoring": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+  "script": "3f91deb82d5743183aa1685ddaf9fa1f412aba3d17523a0a20c0995a302fbf04",
+  "seal": "0f5ef97d5994ceab5d571ae3775d7bfa603dc3e0ad289dcb4372af99ce2ed0ad",
+  "split": "Dev-Evolve",
+  "status": "complete"
+}

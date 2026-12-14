@@ -1,0 +1,18 @@
+{
+  "exclusions": "Two invalid original verification items never reused. Exclude cached 32px matches to held photos. Separate fresh validation required after scale-up.",
+  "index": "405f7bac415024a83448e6cafe4588622371fb746a6a8d22a354e5f630da1011",
+  "old": "0cb0e9dd821c8d1afa0a4528a68846c7b190dba6dc459e9c1376963de35e62ae",
+  "receipt": "183b4a68d1e5e027feae5dfb9845589fac39555e513242931d07f8c9c0df65f8",
+  "scripts": {
+    "iter5_pairs.py": "1d64e89c26defd00aadd2bfd97ceb594fe2501dbb8d862b85a16985e43c86a0a",
+    "iter5_voxel.py": "ea847b824b9548c948d54d17f398c8bf846e0ac57ca107ffb038cf132c56eb6d",
+    "no_retrieval_data64.py": "cd1bc866e161ed34053a4394870bb17cfa2e685097bbd82eb1bfcc2bfdeafd6f",
+    "no_retrieval_fresh.py": "513874b44312361d01c171e8a0b39048c60d65e025b591d2748951bb6657e976",
+    "no_retrieval_scale_data.py": "4b88b5a717153a0d0c93d98d45320bb7449ad4ef5dca7f9da7e67045bd021f7d"
+  },
+  "seed": 42,
+  "source": "Previously verified training pool, population() train[40:8232]. Exclude all 2000 held indices and 9640 prior rows. No neighboring pairs, scores or retrieval labels.",
+  "split": "3244c2818c01e429c34d1ca72a2b126f2955e6973609d926f5c0a54336aae8ed",
+  "split_rule": "Check set unchanged. Remove exact input, STL, grid duplicates and >=.97 soft IoU at 16^3 under 48 signed axis permutations against 382 auxiliary check cases from BOTH arms. Keep first accepted item per exact new duplicate.",
+  "train_candidates": 8192
+}

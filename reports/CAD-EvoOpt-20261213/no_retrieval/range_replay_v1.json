@@ -1,0 +1,36 @@
+{
+  "aligned_vs_r4": {
+    "different_at": [
+      "2",
+      "5",
+      "16",
+      "32",
+      "64"
+    ],
+    "max_abs": 3.5390257835388184e-7
+  },
+  "grid": "grid_sample backward flagged nondeterministic by torch",
+  "initial_equal": true,
+  "matching_orders": true,
+  "protocol": "12d644160d537608382390462bb9eadd819426c1fe28b56d6724ae087bafc35a",
+  "r4_repeat": {
+    "different_at": [
+      "2",
+      "5",
+      "16",
+      "32",
+      "64"
+    ],
+    "max_abs": 0.0000022761523723602295
+  },
+  "replay": {
+    "aligned": {
+      "mae": 0,
+      "max_abs": 0
+    },
+    "r4": {
+      "mae": 0,
+      "max_abs": 0
+    }
+  }
+}

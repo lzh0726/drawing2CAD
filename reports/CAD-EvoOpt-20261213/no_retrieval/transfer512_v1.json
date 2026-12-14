@@ -1,0 +1,93 @@
+{
+  "above_target": false,
+  "arms": {
+    "C": {
+      "ci95": [
+        0,
+        0
+      ],
+      "delta": 0,
+      "gain": 0,
+      "high_hurt": 0,
+      "hurt": 0,
+      "iou_paper_normalized": 0.5998601708942677,
+      "iou_raw": 0.22153855789353954,
+      "iou_scale_aligned": 0.5701749273318066,
+      "iou_translation_aligned": 0.2592385277580424,
+      "n70": 208,
+      "timeouts": 0,
+      "valid_single": 1
+    },
+    "anchored": {
+      "ci95": [
+        0.027665527615951275,
+        0.04567057817859821
+      ],
+      "delta": 0.036409549053485986,
+      "gain": 187,
+      "high_hurt": 5,
+      "hurt": 73,
+      "iou_paper_normalized": 0.6362697199477536,
+      "iou_raw": 0.2254404119555475,
+      "iou_scale_aligned": 0.6121768403304777,
+      "iou_translation_aligned": 0.26814746253945326,
+      "n70": 243,
+      "timeouts": 0,
+      "valid_single": 1
+    },
+    "fork": {
+      "ci95": [
+        0.011358136547907714,
+        0.024811592416811228
+      ],
+      "delta": 0.01775150652279192,
+      "gain": 152,
+      "high_hurt": 7,
+      "hurt": 73,
+      "iou_paper_normalized": 0.6176116774170597,
+      "iou_raw": 0.220420749300547,
+      "iou_scale_aligned": 0.5911335964968814,
+      "iou_translation_aligned": 0.2590731324276867,
+      "n70": 230,
+      "timeouts": 0,
+      "valid_single": 1
+    },
+    "guarded": {
+      "ci95": [
+        0.0277647737508805,
+        0.045824514667187226
+      ],
+      "delta": 0.03657650796462011,
+      "gain": 188,
+      "high_hurt": 5,
+      "hurt": 72,
+      "iou_paper_normalized": 0.6364366788588878,
+      "iou_raw": 0.2246581812340117,
+      "iou_scale_aligned": 0.612176839914556,
+      "iou_translation_aligned": 0.264323638342647,
+      "n70": 242,
+      "timeouts": 0,
+      "valid_single": 1
+    }
+  },
+  "choice_counts": {
+    "A": 9,
+    "B": 6,
+    "C": 252,
+    "joint_A": 48,
+    "joint_B": 139,
+    "section_0": 1,
+    "section_1": 5,
+    "section_2": 52
+  },
+  "datum_failed": 0,
+  "n": 512,
+  "primary_pass": true,
+  "protocol": "91238494af95851e227659a7e8e91d2cffdbb4349e3730ed766abd462e534ec5",
+  "retrieval": false,
+  "scores": "da01f2ffb2b162399da9550bc76b5d9769b8606fea16e232a67ac53a6c47a6b5",
+  "scoring": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+  "seal": "4ab2f6e091934d558bf5478e4d05283cd25fe11b5905d45e1d181f9c0d240199",
+  "split": "retrospective512",
+  "unavailable": 0
+}

@@ -1,0 +1,29 @@
+{
+  "batch": 24,
+  "check": 382,
+  "design": "shape: field only. coarse: 64px at 32^3 centers. aligned: 64px at 64^3 centers. detail: 128px at those same 64^3 centers. Four yaws on evaluation.",
+  "epochs": 8,
+  "invariant": "Prior in eval mode with no parameter or statistic update. Same initial residual head, labels, optimizer schedule, examples and order. Train with IoU/Dice only.",
+  "lr": 0.0015,
+  "main": "detail vs aligned mean soft overlap >= +.003, paired lower CI95>0, and detail vs unchanged >=+.005. No increase in combined excess or shortage vs unchanged. Fewer than 3 prior-good cases dropping by .08+. No change to sealed evaluation jobs.",
+  "micro": 6,
+  "modes": [
+    "shape",
+    "coarse",
+    "aligned",
+    "detail"
+  ],
+  "scripts": {
+    "iter32_lift.py": "11ed90143f4127ce1179474dfd8465ba23ca13d20b78942356734ba222d6fdd8",
+    "iter44_loss.py": "22ff4c0319ca70888c00508f8bb7318321e607ea439b91c659f6a8562f6b2665",
+    "no_retrieval_detail_data.py": "f230253b3d324f45edc606d66feec705ce532154bdea9b12f461488dc6a09ea6",
+    "no_retrieval_detail_net.py": "ee5c8ac231ca61b3ae146ddf2f7a506e1ba1e27c425cf4bbdeafcf4a1c499f97",
+    "no_retrieval_detail_train.py": "5cfff44da309b86b442bf711eb95813917f59a22b74aad4213241b2f84c491cd",
+    "no_retrieval_fit64.py": "c4104c75b7dc2dfc62f9c65e907ceb2b5526143019c8f69a205ff630c48b5e88"
+  },
+  "secondary": "Test exact sample positions vs 32-grid broadcast and bound where evidence helps. No inference labels or CAD lookup.",
+  "seed": 20261215,
+  "source": "c6cd28ebe3d2d7b84f63244721f13df7473e09dad377b702ed4bf021051c622a",
+  "teacher": "9fc4639ae8937a765160dfd37677e4caedb0886a021434feda10f7de5fe6c033",
+  "train": 9223
+}

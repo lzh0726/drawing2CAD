@@ -1,0 +1,27 @@
+{
+  "n": 60,
+  "timeouts": 0,
+  "seal": "90a9c9931b22b493affd7e82b6912c7c1fe25d8c9bc156631b3db067d8178d34",
+  "repeat": {
+    "valid": 96,
+    "syntax_unchanged": 49,
+    "score_unchanged": 51,
+    "mean_if_valid": 0.5926765006449118,
+    "improvement_over_01": 3,
+    "drop_over_01": 16,
+    "best_with_incumbent": 0.6094500455404612,
+    "cases_with_01_gain": 3,
+    "max_oracle_gain": 0.25306653341128515
+  },
+  "hull": {
+    "valid": 113,
+    "syntax_unchanged": 68,
+    "score_unchanged": 69,
+    "mean_if_valid": 0.5927387316431532,
+    "improvement_over_01": 7,
+    "drop_over_01": 15,
+    "best_with_incumbent": 0.6073031292134781,
+    "cases_with_01_gain": 6,
+    "max_oracle_gain": 0.11191080278594367
+  }
+}

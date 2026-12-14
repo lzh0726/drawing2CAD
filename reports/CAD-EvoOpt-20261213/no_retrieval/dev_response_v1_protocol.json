@@ -1,0 +1,53 @@
+{
+  "analysis": "All 60 paired, 10000 resamples, seed 42. No result changes the current independent 128 protocol.",
+  "compare": "Only per-case outputs from the original pipeline, no access to other designs. Replace p64 and extra branches only. Lock before OCCT.",
+  "controls": "Rescore existing geometry only at first. Then compare independently regenerated p64+extra vs fixed. Also compare adaptive vs continued and visibility vs context.",
+  "dataset": "Dev-Evolve 60",
+  "fixed": [
+    "continued",
+    "thickness",
+    "adaptive",
+    "context",
+    "depth_loss",
+    "visibility",
+    "median"
+  ],
+  "manifest": "20f31d34d8020efa2cb72e6962a12efbc637c0a8bbc8cd707acd72f62fe90921",
+  "median": "coordinate-wise median of original, adaptive and visibility 64 fields. Original frozen p32 retained.",
+  "n": 60,
+  "parents": "c60585c5872cfe1f8f8aae4f478d1943e39e02f255539822d285b366634f8a56",
+  "primary": "Reconstruct median vs original union. Norm gain >=.005, no decrease in Scale, Raw or valid_single, zero scoring timeouts and no loss >.08 where old >=.78.",
+  "regenerate": [
+    "median",
+    "visibility",
+    "context",
+    "adaptive",
+    "continued"
+  ],
+  "retrieval": false,
+  "scripts": {
+    "center_probe": "35b5bd501f46b7f3e8863f31d3d093df04f1c2aa164046ec6c207f4d13fa9a6e",
+    "geometry_sandbox/cad_worker_a6000": "73f48fe87b0eb1b0c08aa5bf6a2024381aec3b0208850d6a3da248aae5932113",
+    "geometry_sandbox/cad_worker_bridge": "5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac551617681",
+    "iter2_rank": "668df5815f5a660c16f717f8f7ad830a3aa4384e11cc3e7ac914b7d670854dbb",
+    "iter2_wire": "3ab98079f1fc435169432848ed03a54b9bdb01702da7656b1815b7e41820a232",
+    "no_retrieval_carve": "aee5c4a429c75fe00e94e61ccc48c856bc76b339199189d227c9c5d2e7e22a8b",
+    "no_retrieval_complex": "bc1721eaae9a638488670a0794812a4c9a6b397d8b1fef7d26b52b8b39631aae",
+    "no_retrieval_datum": "487e4e3502db76440663822cc70cb954d9f5a002f562f82ea49953cb9cbcd5b4",
+    "no_retrieval_depth_data": "127a0776e9eafefd3f538de968647f41808bba53136bd48f56d122b10a41beff",
+    "no_retrieval_depth_net": "bec2950e6dd71cd0e8d59d15c93516ab3be7fd7f492d1a83c12833fa584cb1b4",
+    "no_retrieval_extrude": "945b4d58123bd29efadc2dd939dc1749f8a1ed07f5b06df68d64038505b20370",
+    "no_retrieval_fit64": "c4104c75b7dc2dfc62f9c65e907ceb2b5526143019c8f69a205ff630c48b5e88",
+    "no_retrieval_fork": "d3970be2ec8d82f5720d1468581e91ac792df4ea8c85beb5b0ef0a959e8cab94",
+    "no_retrieval_layers": "332479aa3c36bb8d69bf418a8b2879c2a82b3bf32196fd2a7477e4b6bbc8a92a",
+    "no_retrieval_mass": "0ecb310bd49725d6565e3efc0b9219b5ccaf26aa9a47bf4abca1f76ae09020b2",
+    "no_retrieval_programs": "e4b4dac605741ed04575cf7942672bc7e1e6e8f7ef6eb25139aae8665701fc74",
+    "no_retrieval_response": "e5d4956d8ef5266e2f0a40aabd48675897be793b41e77d4ff2c787ca56edb054",
+    "no_retrieval_revolve": "1283075feef7042591b8e9f69a0926ed879f5c78ec1944a851433aea93356f84",
+    "no_retrieval_union": "f6350247462b42caf2687ef231e30a439ddbc9ed089b57cfd4083031e846e564"
+  },
+  "training": [
+    "9d4a964a61d0beddf4d008a2f8a3a5725722129cddd11374290df9ade96fea6b",
+    "94c1911d1d54cffad293290d8c34b44f02d69311777404b0e4a7057ed1f364a6"
+  ]
+}

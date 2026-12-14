@@ -1,0 +1,22 @@
+{
+  "batch": 24,
+  "dataset": "0cb0e9dd821c8d1afa0a4528a68846c7b190dba6dc459e9c1376963de35e62ae",
+  "evaluation": "Auxiliary 382; all prediction hashes must be sealed before scoring. Not an independent CAD benchmark.",
+  "modes": [
+    "original",
+    "continued",
+    "adaptive",
+    "visibility"
+  ],
+  "n": 960,
+  "primary": "Visibility recalibrated vs same weights: soft overlap +.003 with positive paired CI lower, no increase in shortfalls and no increase in excess. Compare to original and all controls.",
+  "recipe": "960 training-only rows. Four yaw passes. Re-estimate cumulative BN moments only. Fixed frozen weights. Counterfactual original and continued swap running stats.",
+  "seed": 4262,
+  "source": "387d62f7dee2e09adbf305ee831921e2ef101853a1215ab298d1483bbfd9710c",
+  "weights": {
+    "adaptive": "deaaccd13d02499eac7b2314eb1fafe0d9fec549d14ad3f3aa27754f64946d8e",
+    "continued": "8429c0c54f82571ddf51c3858ab0784d8281668bf7908df7b9437837d1277cc0",
+    "original": "9fc4639ae8937a765160dfd37677e4caedb0886a021434feda10f7de5fe6c033",
+    "visibility": "f9efcf92648e6e3fdd15ffba7bb4c367095c019c28b3802276649b735ca4cd29"
+  }
+}

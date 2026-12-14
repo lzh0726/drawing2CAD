@@ -1,0 +1,42 @@
+{
+  "arms": {
+    "expanded_42": [
+      "expanded",
+      42
+    ],
+    "expanded_731": [
+      "expanded",
+      731
+    ],
+    "original_42": [
+      "original",
+      42
+    ],
+    "original_731": [
+      "original",
+      731
+    ]
+  },
+  "batch": 24,
+  "check": 382,
+  "code": {
+    "camera_symmetry.py": "04f95aafada1aba998f8e8aaa44323d70d1c8ca021ec3b8f293597b5e57feef3",
+    "iter44_loss.py": "22ff4c0319ca70888c00508f8bb7318321e607ea439b91c659f6a8562f6b2665",
+    "no_retrieval_fit64.py": "c4104c75b7dc2dfc62f9c65e907ceb2b5526143019c8f69a205ff630c48b5e88",
+    "no_retrieval_ordered.py": "272f8fbc42a86a34f9e83113e8f5758469dee1f04eb4b40dbf11a3dc7a8f3852",
+    "no_retrieval_scale_train.py": "7490ff7e427fce77d7def476c1eedf050f5c822013e8a26926f5627e56eea365"
+  },
+  "dataset": "b197c6678e2c4ca487177bdeff53f9e37537292d4c96a301d9464dab56adc579",
+  "expanded": 16923,
+  "lr": 0.002,
+  "method": "Train from scratch, same weights and camera augmentation schedule within each seed. Equal updates, 24 samples per full batch. Shuffle complete passes, carry tails over. Original+new samples only in larger arm.",
+  "original": 9008,
+  "primary": "Paired comparison of mean soft score across two seeds per case. Both seeds positive, mean improvement >= .005, paired CI lower > 0, no increase in mean count of over/underfilled cases. No promotion without CAD validation.",
+  "secondary": "Mean of predictions before scoring vs same two-way ensemble, older 9223 model as descriptive baseline. Keep all 382. No reuse of a test-specific program or lookup.",
+  "seeds": [
+    42,
+    731
+  ],
+  "source_weights": "9fc4639ae8937a765160dfd37677e4caedb0886a021434feda10f7de5fe6c033",
+  "steps": 7700
+}

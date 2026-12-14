@@ -1,0 +1,213 @@
+{
+  "n": 382,
+  "groups": {
+    "adaptive": {
+      "drop_gt08": [
+        2,
+        8,
+        30,
+        46,
+        59,
+        60,
+        105,
+        109,
+        133,
+        134,
+        136,
+        140,
+        141,
+        143,
+        162,
+        173,
+        182,
+        185,
+        186,
+        198,
+        212,
+        221,
+        230,
+        262,
+        298,
+        309,
+        328,
+        354,
+        357
+      ],
+      "gain_gt08": [
+        3,
+        6,
+        88,
+        113,
+        120,
+        172,
+        225,
+        233,
+        272,
+        274,
+        297,
+        314,
+        323,
+        331,
+        355
+      ],
+      "drop_mean": -0.1840140120736484,
+      "improved": 131,
+      "volume_declined_on_loss": 29
+    },
+    "continued": {
+      "drop_gt08": [
+        30,
+        59,
+        105,
+        109,
+        133,
+        134,
+        141,
+        162,
+        173,
+        328,
+        357
+      ],
+      "gain_gt08": [
+        297,
+        314,
+        323
+      ],
+      "drop_mean": -0.15923436121507126,
+      "improved": 267,
+      "volume_declined_on_loss": 11
+    },
+    "thickness": {
+      "drop_gt08": [
+        30,
+        46,
+        59,
+        60,
+        105,
+        109,
+        133,
+        134,
+        141,
+        162,
+        173,
+        328,
+        357
+      ],
+      "gain_gt08": [
+        88,
+        274,
+        297,
+        314,
+        323,
+        331
+      ],
+      "drop_mean": -0.16749668809083793,
+      "improved": 210,
+      "volume_declined_on_loss": 13
+    },
+    "context": {
+      "drop_gt08": [
+        30,
+        59,
+        105,
+        109,
+        133,
+        134,
+        141,
+        162,
+        173,
+        328,
+        357
+      ],
+      "gain_gt08": [
+        297,
+        314,
+        323
+      ],
+      "drop_mean": -0.16137225248596884,
+      "improved": 267,
+      "volume_declined_on_loss": 11
+    },
+    "depth_loss": {
+      "drop_gt08": [
+        30,
+        59,
+        105,
+        109,
+        133,
+        134,
+        162,
+        173,
+        328,
+        357
+      ],
+      "gain_gt08": [
+        297,
+        314,
+        323
+      ],
+      "drop_mean": -0.16708731949329375,
+      "improved": 267,
+      "volume_declined_on_loss": 10
+    },
+    "visibility": {
+      "drop_gt08": [
+        30,
+        59,
+        105,
+        133,
+        134,
+        141,
+        162,
+        173,
+        328,
+        357
+      ],
+      "gain_gt08": [
+        297,
+        314,
+        323
+      ],
+      "drop_mean": -0.17142072916030884,
+      "improved": 280,
+      "volume_declined_on_loss": 10
+    }
+  },
+  "from_original": "d20e45954b18848977b74603849ca3e80b5067cada1d4068579f5cbfd4b66e6a",
+  "from_depth": "8aadd7f580a2c6a710b6e093189a0c7203b43f2cb27ea9a8cc6bd9606dda9711",
+  "visibility_loss_overlap": {
+    "adaptive": 10,
+    "continued": 10,
+    "thickness": 10,
+    "context": 10,
+    "depth_loss": 9,
+    "visibility": 10
+  },
+  "fixed_reselect_counts": {
+    "adaptive": 4,
+    "context": 3,
+    "continued": 3,
+    "depth_loss": 3,
+    "median": 3,
+    "original": 0,
+    "thickness": 3,
+    "visibility": 3
+  },
+  "fixed_seal": "4bd6124e8b43a27372246fb0013073b75cba048086eb5429f9468fb969e8e597",
+  "examples": [
+    {
+      "aux_index": 59,
+      "soft_orig": 0.783292293548584,
+      "soft_vis": 0.4357715845108032,
+      "ratio_orig": 0.9281575679779053,
+      "ratio_vis": 0.5053220987319946
+    },
+    {
+      "aux_index": 297,
+      "soft_orig": 0.4123700261116028,
+      "soft_vis": 0.6360957622528076,
+      "ratio_orig": 2.310145139694214,
+      "ratio_vis": 1.4616656303405762
+    }
+  ]
+}

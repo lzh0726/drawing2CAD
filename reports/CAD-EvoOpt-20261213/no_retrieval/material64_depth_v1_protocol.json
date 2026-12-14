@@ -1,0 +1,29 @@
+{
+  "batch": 24,
+  "check": 382,
+  "contrasts": "context = no depth; depth_loss = depth labels with loss weight .06; visibility = depth loss and cumulative visibility feedback in place of two learned channels.",
+  "control": "same pretrained 64 model. All branches include two-dimensional multiscale encoder with residual. Use same optimizer steps, augmentations and order. Additional supervision only on training split.",
+  "data_policy": "88736f4c3f596399b73d91294fd947f66fb5b52f6577d33e70ac927b067455e2",
+  "epochs": 8,
+  "guards": "One job per idle A6000 after official inference release, 50 percent PyTorch cap, no writes to existing runs, no test or reference features in inference.",
+  "head_rate": 0.002,
+  "modes": [
+    "context",
+    "depth_loss",
+    "visibility"
+  ],
+  "original_protocol": "9d4a964a61d0beddf4d008a2f8a3a5725722129cddd11374290df9ade96fea6b",
+  "prior": "9fc4639ae8937a765160dfd37677e4caedb0886a021434feda10f7de5fe6c033",
+  "rate": 0.00035,
+  "scripts": {
+    "no_retrieval_depth_data.py": "127a0776e9eafefd3f538de968647f41808bba53136bd48f56d122b10a41beff",
+    "no_retrieval_depth_net.py": "bec2950e6dd71cd0e8d59d15c93516ab3be7fd7f492d1a83c12833fa584cb1b4",
+    "no_retrieval_depth_start.py": "9d9d77c5be840ef0d1adea82f165783da58c2e84f4970ef490380ee217e0eaf6",
+    "no_retrieval_depth_train.py": "7aa4192b4b833986f935309f25da3fa2fa463103ea443b3f540816ba7ccf58e5"
+  },
+  "seed": 20261215,
+  "source": "0cb0e9dd821c8d1afa0a4528a68846c7b190dba6dc459e9c1376963de35e62ae",
+  "steps": 3080,
+  "test": "All arms frozen before validation. Primary visibility vs context gain >=.003 soft volume IoU, paired 95% lower >0, fewer mass ratios above 1.5, no more below 2/3, also improve on original model. CAD assessment separate.",
+  "train": 9223
+}

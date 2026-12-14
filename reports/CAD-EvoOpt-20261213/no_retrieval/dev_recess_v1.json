@@ -1,0 +1,103 @@
+{
+  "accepted": 6,
+  "arms": {
+    "guarded": {
+      "ci95": [
+        0.00026557115317943266,
+        0.010636048960073814
+      ],
+      "delta": 0.004159703866680827,
+      "high_hurt": 0,
+      "iou_paper_normalized": 0.7112731176804044,
+      "iou_raw": 0.21223158486087626,
+      "iou_scale_aligned": 0.680854379018152,
+      "iou_translation_aligned": 0.28999113920915376,
+      "losses": 0,
+      "timeouts": 0,
+      "valid_single": 1,
+      "wins": 6
+    },
+    "prior": {
+      "ci95": [
+        0,
+        0
+      ],
+      "delta": 0,
+      "high_hurt": 0,
+      "iou_paper_normalized": 0.7071134138137236,
+      "iou_raw": 0.21273000925998678,
+      "iou_scale_aligned": 0.6768377161211525,
+      "iou_translation_aligned": 0.29125017199145037,
+      "losses": 0,
+      "timeouts": 0,
+      "valid_single": 1,
+      "wins": 0
+    },
+    "raw_cut": {
+      "ci95": [
+        0.00026557115317943266,
+        0.010636048960073814
+      ],
+      "delta": 0.004159703866680827,
+      "high_hurt": 0,
+      "iou_paper_normalized": 0.7112731176804044,
+      "iou_raw": 0.21223158486087626,
+      "iou_scale_aligned": 0.680854379018152,
+      "iou_translation_aligned": 0.28999113920915376,
+      "losses": 0,
+      "timeouts": 0,
+      "valid_single": 1,
+      "wins": 6
+    }
+  },
+  "controls": {
+    "errors": 9,
+    "groups": {
+      "closed": {
+        "correct_direction": 0,
+        "detected": 0,
+        "n": 6
+      },
+      "narrow": {
+        "correct_direction": 0,
+        "detected": 0,
+        "n": 3
+      },
+      "occluded": {
+        "correct_direction": 0,
+        "detected": 0,
+        "n": 6
+      },
+      "open_side": {
+        "correct_direction": 0,
+        "detected": 0,
+        "n": 6
+      },
+      "shallow": {
+        "correct_direction": 6,
+        "detected": 6,
+        "n": 6
+      },
+      "through": {
+        "correct_direction": 0,
+        "detected": 0,
+        "n": 6
+      },
+      "wide": {
+        "correct_direction": 3,
+        "detected": 3,
+        "n": 3
+      }
+    },
+    "mae": 0.3695557350668817,
+    "max_error": 0.6387879078889469,
+    "n": 36,
+    "seal": "57045336c212af509b82624c42abe658e98a9a85da7a44f4e8a5f69821304fde"
+  },
+  "cut": 6,
+  "detected": 7,
+  "n": 60,
+  "paired": "6884ddfc9233fbc9d2ae2bf76579d4a700a197da308943f4699d2d7a1b802d89",
+  "passed": false,
+  "seal": "56c9aa00fcdb7991a25d516d8620752bf2b46ecc9dc497857a7580258165eb01"
+}

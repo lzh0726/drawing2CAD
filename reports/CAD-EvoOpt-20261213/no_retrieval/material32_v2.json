@@ -1,0 +1,18 @@
+{
+  "ci95": [
+    0.11301073950065378,
+    0.13909207577016786
+  ],
+  "delta": 0.12619504228738757,
+  "gain": 357,
+  "hurt": 27,
+  "metric": "soft grid intersection over union, not OCCT",
+  "n": 384,
+  "new": 0.7878883028558145,
+  "old": 0.6616932605684269,
+  "passed": true,
+  "permuted": 0.22898329097455417,
+  "protocol": "252b86b76ae4ce57bab81d41713947c0c107883087ba85182664e931d7b29cbc",
+  "split": "training-only auxiliary holdout",
+  "weights": "2cc396c5ae5a31715a7669b9c6cced9c006d912418dfa1a18b535433f29962c3"
+}

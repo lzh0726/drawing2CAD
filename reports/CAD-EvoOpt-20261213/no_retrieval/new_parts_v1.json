@@ -1,0 +1,220 @@
+{
+  "arms": {
+    "C": {
+      "iou_paper_normalized": 0.8068069343644027,
+      "iou_raw": 0.2700228573447918,
+      "iou_scale_aligned": 0.7807252096005277,
+      "iou_translation_aligned": 0.37007215775301083,
+      "timeout": 0,
+      "valid_single": 1
+    },
+    "union": {
+      "iou_paper_normalized": 0.8198597180745396,
+      "iou_raw": 0.2863821104488347,
+      "iou_scale_aligned": 0.7807272827011845,
+      "iou_translation_aligned": 0.3592350607493321,
+      "timeout": 0,
+      "valid_single": 1
+    }
+  },
+  "cases": [
+    {
+      "C": {
+        "iou_paper_normalized": 0.7628116124914954,
+        "iou_raw": 0.4808439944937512,
+        "iou_scale_aligned": 0.760678400115982,
+        "iou_translation_aligned": 0.4808439944937512,
+        "timeout": false,
+        "valid_single": true
+      },
+      "choice": [
+        "extra",
+        "carve0"
+      ],
+      "group": "slot_offset",
+      "side": -1,
+      "union": {
+        "iou_paper_normalized": 0.9306954735686638,
+        "iou_raw": 0.5667174315662578,
+        "iou_scale_aligned": 0.9235347966478108,
+        "iou_translation_aligned": 0.5667174315662582,
+        "timeout": false,
+        "valid_single": true
+      }
+    },
+    {
+      "C": {
+        "iou_paper_normalized": 0.9814671148572561,
+        "iou_raw": 0.36753909891674724,
+        "iou_scale_aligned": 0.7979286598183722,
+        "iou_translation_aligned": 0.34832179626211035,
+        "timeout": false,
+        "valid_single": true
+      },
+      "choice": [
+        "p64",
+        "extrude0"
+      ],
+      "group": "flange_bore",
+      "side": -1,
+      "union": {
+        "iou_paper_normalized": 0.6324050377308239,
+        "iou_raw": 0.3866905290215672,
+        "iou_scale_aligned": 0.3343287225816428,
+        "iou_translation_aligned": 0.20355131626114706,
+        "timeout": false,
+        "valid_single": true
+      }
+    },
+    {
+      "C": {
+        "iou_paper_normalized": 0.8399651068298534,
+        "iou_raw": 0.05418176865937604,
+        "iou_scale_aligned": 0.8399651068298534,
+        "iou_translation_aligned": 0.1029735458199438,
+        "timeout": false,
+        "valid_single": true
+      },
+      "choice": [
+        "p32",
+        "anchored"
+      ],
+      "group": "upright_side",
+      "side": -1,
+      "union": {
+        "iou_paper_normalized": 0.8399651068298534,
+        "iou_raw": 0.05418176865937604,
+        "iou_scale_aligned": 0.8399651068298534,
+        "iou_translation_aligned": 0.1029735458199438,
+        "timeout": false,
+        "valid_single": true
+      }
+    },
+    {
+      "C": {
+        "iou_paper_normalized": 0.8265956509121591,
+        "iou_raw": 0.2807898549469831,
+        "iou_scale_aligned": 0.8238559724007181,
+        "iou_translation_aligned": 0.7804783130258252,
+        "timeout": false,
+        "valid_single": true
+      },
+      "choice": [
+        "p32",
+        "anchored"
+      ],
+      "group": "pocket_depth",
+      "side": -1,
+      "union": {
+        "iou_paper_normalized": 0.888702471186124,
+        "iou_raw": 0.26494971412553475,
+        "iou_scale_aligned": 0.888702471186124,
+        "iou_translation_aligned": 0.746092878824867,
+        "timeout": false,
+        "valid_single": true
+      }
+    },
+    {
+      "C": {
+        "iou_paper_normalized": 0.8569646313719474,
+        "iou_raw": 0.5876112194488078,
+        "iou_scale_aligned": 0.8566795451193582,
+        "iou_translation_aligned": 0.5876112194488078,
+        "timeout": false,
+        "valid_single": true
+      },
+      "choice": [
+        "extra",
+        "carve0"
+      ],
+      "group": "slot_offset",
+      "side": 1,
+      "union": {
+        "iou_paper_normalized": 0.9337282657891715,
+        "iou_raw": 0.6268681711979116,
+        "iou_scale_aligned": 0.9278693489207226,
+        "iou_translation_aligned": 0.6268681711979116,
+        "timeout": false,
+        "valid_single": true
+      }
+    },
+    {
+      "C": {
+        "iou_paper_normalized": 0.7213174576050113,
+        "iou_raw": 0.20935735361026597,
+        "iou_scale_aligned": 0.7213174576050113,
+        "iou_translation_aligned": 0.20935735361026597,
+        "timeout": false,
+        "valid_single": true
+      },
+      "choice": [
+        "p32",
+        "anchored"
+      ],
+      "group": "flange_bore",
+      "side": 1,
+      "union": {
+        "iou_paper_normalized": 0.7213174576050113,
+        "iou_raw": 0.20935735361026597,
+        "iou_scale_aligned": 0.7213174576050113,
+        "iou_translation_aligned": 0.20935735361026597,
+        "timeout": false,
+        "valid_single": true
+      }
+    },
+    {
+      "C": {
+        "iou_paper_normalized": 0.7018352078282917,
+        "iou_raw": 0.033721623834644214,
+        "iou_scale_aligned": 0.683841415944079,
+        "iou_translation_aligned": 0.20140614893994996,
+        "timeout": false,
+        "valid_single": true
+      },
+      "choice": [
+        "p32",
+        "anchored"
+      ],
+      "group": "upright_side",
+      "side": 1,
+      "union": {
+        "iou_paper_normalized": 0.8485652388674628,
+        "iou_raw": 0.036153970562005706,
+        "iou_scale_aligned": 0.8485652388674628,
+        "iou_translation_aligned": 0.1687348982908305,
+        "timeout": false,
+        "valid_single": true
+      }
+    },
+    {
+      "C": {
+        "iou_paper_normalized": 0.7634986930192065,
+        "iou_raw": 0.1461379448477588,
+        "iou_scale_aligned": 0.7615351189708481,
+        "iou_translation_aligned": 0.24958489042343238,
+        "timeout": false,
+        "valid_single": true
+      },
+      "choice": [
+        "p32",
+        "anchored"
+      ],
+      "group": "pocket_depth",
+      "side": 1,
+      "union": {
+        "iou_paper_normalized": 0.7634986930192065,
+        "iou_raw": 0.1461379448477588,
+        "iou_scale_aligned": 0.7615351189708481,
+        "iou_translation_aligned": 0.24958489042343238,
+        "timeout": false,
+        "valid_single": true
+      }
+    }
+  ],
+  "n": 8,
+  "protocol": "ded42eddcf83740f4424a6e27dd849692b61728cfc0ae954fa42614e6e857172",
+  "report": "39d0b206b7964e27ceb5f2ee21c82bf8191b53cf30a45ba86cb635f125c1f891",
+  "scoring": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+  "synthetic": true,
+  "valid_reimport": 8
+}

@@ -1,0 +1,35 @@
+{
+  "arms": {
+    "r16": [
+      16,
+      false
+    ],
+    "r16_bce": [
+      16,
+      true
+    ],
+    "r4": [
+      4,
+      false
+    ],
+    "r4_bce": [
+      4,
+      true
+    ]
+  },
+  "batch": 24,
+  "bce": 0.05,
+  "check": 382,
+  "data": "0cb0e9dd821c8d1afa0a4528a68846c7b190dba6dc459e9c1376963de35e62ae",
+  "detail": "dc95cc0a09f0106fef47db014f5703f9edef7072425dc486ecf4dea0994da4fd",
+  "epochs": 8,
+  "lr": 0.0015,
+  "method": "Aligned 64px. Prior and BN frozen. Add r*tanh(h/r). Optional sum BCEWithLogits per object divided by target mass (floor 1). Four yaws.",
+  "micro": 6,
+  "primary": "r16_bce vs r4: +.002 soft with positive paired lower95, +.02 on initial excess, no more combined mass outliers. <3 initial good (>=.78) dropping >.08. Verify aligned replay within .0002 mean.",
+  "script": "ca6181594a855372441a0f6e0611ed8ebd3c529250a669d48991526c380ff260",
+  "seed": 20261215,
+  "subsets": "Fixed on unchanged prior: predicted/truth mass >1.5 or <2/3, soft <.50. Paired bootstrap seed 42, 10000 draws.",
+  "teacher": "9fc4639ae8937a765160dfd37677e4caedb0886a021434feda10f7de5fe6c033",
+  "train": 9223
+}

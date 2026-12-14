@@ -1,0 +1,23 @@
+{
+  "ci95": [
+    0.18573511501003778,
+    0.2148643878147162
+  ],
+  "delta": 0.20020720998498157,
+  "gain": 365,
+  "hurt": 17,
+  "metric": "soft volume overlap, not CAD score",
+  "n": 382,
+  "new": 0.8097292195361946,
+  "new_at32": 0.831112270111813,
+  "old_at32": 0.7915500687210971,
+  "old_linear": 0.5629558320600949,
+  "old_nearest": 0.6082227682958099,
+  "old_oracle": 0.609522009551213,
+  "passed": true,
+  "protocol": "5d7f1c932d75ddae9242e9d3ce648b0958cbd0c4c0fc6b73cb46788484bd8187",
+  "split": "auxiliary training split only",
+  "weights": "9fc4639ae8937a765160dfd37677e4caedb0886a021434feda10f7de5fe6c033",
+  "without_tta": 0.8025266413055165,
+  "wrong_camera": 0.26638615947672883
+}

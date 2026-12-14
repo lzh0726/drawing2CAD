@@ -1,0 +1,79 @@
+{
+  "n": 60,
+  "stages": {
+    "B0": {
+      "valid_single": 0.85,
+      "iou_paper_normalized": 0.46084956379544106,
+      "iou_scale_aligned": 0.37986624964209165,
+      "iou_translation_aligned": 0.18669216109342412,
+      "iou_raw": 0.191936419574315,
+      "valid_n": 51,
+      "seal": "02a5298bed89009f26cbcd8ff012f4ac615b3f8985c187ecba9578608b8f8739"
+    },
+    "A": {
+      "valid_single": 1,
+      "iou_paper_normalized": 0.5374671035815312,
+      "iou_scale_aligned": 0.4715991956457985,
+      "iou_translation_aligned": 0.21353204220812783,
+      "iou_raw": 0.17813343010859042,
+      "valid_n": 60,
+      "seal": "a4675a176aa07b01ed54e0cb3d82ecaf06fd30efd243caa0b12b1d37ac995382"
+    },
+    "B": {
+      "valid_single": 1,
+      "iou_paper_normalized": 0.5303579484566192,
+      "iou_scale_aligned": 0.4734397945552907,
+      "iou_translation_aligned": 0.2187417181897072,
+      "iou_raw": 0.1874953773897628,
+      "valid_n": 60,
+      "seal": "317d13c55a4d115921a58473fd4364021acf3c118e355cff784548bfe99a744b"
+    },
+    "C": {
+      "valid_single": 1,
+      "iou_paper_normalized": 0.5497874526667589,
+      "iou_scale_aligned": 0.5011816322827323,
+      "iou_translation_aligned": 0.21967981414841778,
+      "iou_raw": 0.1945108781875099,
+      "valid_n": 60,
+      "seal": "4463d5d51c3fdcfcdccf9f2815a5eb39e2e78fd47cb90e021bcfe789023c0bab"
+    }
+  },
+  "groups": {
+    "section": {
+      "n": 8,
+      "mean_gain": 0.20096702327646435,
+      "contribution": 0.026795603103528583
+    },
+    "all_other": {
+      "n": 52,
+      "mean_gain": 0.03046753412649623,
+      "contribution": 0.0264051962429634
+    }
+  },
+  "best_below_050": 19,
+  "best_below_070": 30,
+  "high_sil_low_norm": 4,
+  "raw_after_datum": {
+    "gain": 11,
+    "hurt": 16,
+    "tie": 33,
+    "max_gain": 0.4632013419840009,
+    "max_drop": -0.12225463181344282
+  },
+  "norm_after_datum": {
+    "gain": 2,
+    "hurt": 3,
+    "tie": 55,
+    "max_gain": 0.036937131810780066,
+    "max_drop": -0.027670552662388215
+  },
+  "primary_untreated": {
+    "gain": 30,
+    "hurt": 9,
+    "tie": 21,
+    "max_gain": 0.4225851379061499,
+    "max_drop": -0.04775355302372197
+  },
+  "dev_seal": "0f5ef97d5994ceab5d571ae3775d7bfa603dc3e0ad289dcb4372af99ce2ed0ad",
+  "datum_seal": "7532bb23e74a1dca69f695d515dc8dbbda7f5d2efcf25e3644a46a1dfd7ab95f"
+}

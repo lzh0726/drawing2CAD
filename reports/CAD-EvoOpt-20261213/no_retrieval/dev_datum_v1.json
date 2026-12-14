@@ -1,0 +1,187 @@
+{
+  "analytic_coverage": 8,
+  "arms": {
+    "C": {
+      "ci95": [
+        0,
+        0
+      ],
+      "delta": 0,
+      "gain": 0,
+      "high_hurt": 0,
+      "hurt": 0,
+      "iou_paper_normalized": 0.5497874526667587,
+      "iou_raw": 0.1945108781875099,
+      "iou_scale_aligned": 0.5011816322827323,
+      "iou_translation_aligned": 0.2196798141484178,
+      "n70": 20,
+      "sources": {
+        "C": 60
+      },
+      "timeouts": 0,
+      "valid_single": 1
+    },
+    "anchor_span": {
+      "ci95": [
+        0.028602696871574365,
+        0.07987805880186187
+      ],
+      "delta": 0.05277739574692515,
+      "gain": 28,
+      "high_hurt": 0,
+      "hurt": 11,
+      "iou_paper_normalized": 0.6025648484136839,
+      "iou_raw": 0.20039981489763353,
+      "iou_scale_aligned": 0.5573333744859823,
+      "iou_translation_aligned": 0.22894017307281356,
+      "n70": 25,
+      "sources": {
+        "C": 20,
+        "anchor_span": 28,
+        "center_span": 4,
+        "joint_B": 2,
+        "section_1": 1,
+        "section_2": 3,
+        "span_only": 2
+      },
+      "timeouts": 0,
+      "valid_single": 1
+    },
+    "center_span": {
+      "ci95": [
+        0.02860255159914402,
+        0.07987801638719365
+      ],
+      "delta": 0.05277735313398549,
+      "gain": 28,
+      "high_hurt": 0,
+      "hurt": 11,
+      "iou_paper_normalized": 0.6025648058007441,
+      "iou_raw": 0.18668979586763468,
+      "iou_scale_aligned": 0.5573333744961165,
+      "iou_translation_aligned": 0.22894017307281359,
+      "n70": 25,
+      "sources": {
+        "C": 21,
+        "center_span": 36,
+        "span_only": 3
+      },
+      "timeouts": 0,
+      "valid_single": 1
+    },
+    "guarded": {
+      "ci95": [
+        0.028602696871574365,
+        0.07987805880186187
+      ],
+      "delta": 0.05277739574692515,
+      "gain": 28,
+      "high_hurt": 0,
+      "hurt": 11,
+      "iou_paper_normalized": 0.6025648484136839,
+      "iou_raw": 0.20039981489763353,
+      "iou_scale_aligned": 0.5573333744859823,
+      "iou_translation_aligned": 0.22894017307281356,
+      "n70": 25,
+      "sources": {
+        "C": 20,
+        "anchor_span": 28,
+        "center_span": 4,
+        "joint_B": 2,
+        "section_1": 1,
+        "section_2": 3,
+        "span_only": 2
+      },
+      "timeouts": 0,
+      "valid_single": 1
+    },
+    "oracle_diagnostic": {
+      "ci95": [
+        0.03486576745500056,
+        0.08408788693885144
+      ],
+      "delta": 0.057890614329456046,
+      "gain": 30,
+      "high_hurt": 0,
+      "hurt": 0,
+      "iou_paper_normalized": 0.6076780669962147,
+      "iou_raw": 0.19459758268898747,
+      "iou_scale_aligned": 0.5604538854940128,
+      "iou_translation_aligned": 0.22593757734364006,
+      "n70": 25,
+      "sources": {
+        "A": 1,
+        "C": 30,
+        "anchor_span": 7,
+        "center_span": 9,
+        "joint_A": 1,
+        "joint_B": 5,
+        "section_1": 1,
+        "section_2": 3,
+        "span_only": 3
+      },
+      "timeouts": 0,
+      "valid_single": 1
+    },
+    "span_only": {
+      "ci95": [
+        0.028602572540777044,
+        0.07987801629820156
+      ],
+      "delta": 0.052777353143827054,
+      "gain": 28,
+      "high_hurt": 0,
+      "hurt": 11,
+      "iou_paper_normalized": 0.6025648058105858,
+      "iou_raw": 0.1903284502387765,
+      "iou_scale_aligned": 0.5573333744961158,
+      "iou_translation_aligned": 0.22894017307281353,
+      "n70": 25,
+      "sources": {
+        "C": 21,
+        "joint_B": 4,
+        "section_1": 1,
+        "section_2": 3,
+        "span_only": 31
+      },
+      "timeouts": 0,
+      "valid_single": 1
+    },
+    "untreated": {
+      "ci95": [
+        0.029346722495437565,
+        0.08016719728521035
+      ],
+      "delta": 0.05320079934649198,
+      "gain": 30,
+      "high_hurt": 0,
+      "hurt": 9,
+      "iou_paper_normalized": 0.6029882520132507,
+      "iou_raw": 0.18688340236595205,
+      "iou_scale_aligned": 0.5573333748721919,
+      "iou_translation_aligned": 0.21371772271565528,
+      "n70": 25,
+      "sources": {
+        "A": 2,
+        "C": 21,
+        "joint_A": 5,
+        "joint_B": 24,
+        "section_1": 1,
+        "section_2": 7
+      },
+      "timeouts": 0,
+      "valid_single": 1
+    }
+  },
+  "n": 60,
+  "primary_pass": true,
+  "programs": 194,
+  "protocol": "5d0397f7fdc814eb97191ff1d4f6e5036e6e8da103a894669b23a5799e8d8ff1",
+  "results_sha256": "d20ba07f35edeabb590b7db34fffcba6fe1a465a4f7d9dcbf666a7986f8dc407",
+  "retrieval": false,
+  "scoring": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+  "script": "3f91deb82d5743183aa1685ddaf9fa1f412aba3d17523a0a20c0995a302fbf04",
+  "seal": "7532bb23e74a1dca69f695d515dc8dbbda7f5d2efcf25e3644a46a1dfd7ab95f",
+  "split": "Dev-Evolve",
+  "status": "complete"
+}

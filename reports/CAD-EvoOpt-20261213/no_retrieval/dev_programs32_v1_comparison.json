@@ -1,0 +1,140 @@
+{
+  "arms": {
+    "C": {
+      "changes": 60,
+      "ci95": [
+        -0.07987805880186188,
+        -0.028602696871574376
+      ],
+      "delta": -0.05277739574692515,
+      "high_hurt": 11,
+      "iou_paper_normalized": 0.5497874526667587,
+      "iou_raw": 0.1945108781875099,
+      "iou_scale_aligned": 0.5011816322827323,
+      "iou_translation_aligned": 0.2196798141484178,
+      "losses": 28,
+      "timeout": 0,
+      "valid_single": 1,
+      "wins": 11
+    },
+    "anchored": {
+      "changes": 0,
+      "ci95": [
+        0,
+        0
+      ],
+      "delta": 0,
+      "high_hurt": 0,
+      "iou_paper_normalized": 0.6025648484136839,
+      "iou_raw": 0.20039981489763353,
+      "iou_scale_aligned": 0.5573333744859823,
+      "iou_translation_aligned": 0.22894017307281356,
+      "losses": 0,
+      "timeout": 0,
+      "valid_single": 1,
+      "wins": 0
+    },
+    "extrude": {
+      "changes": 16,
+      "ci95": [
+        0.004630548530323595,
+        0.08206824662052878
+      ],
+      "delta": 0.04184775542180807,
+      "high_hurt": 1,
+      "iou_paper_normalized": 0.644412603835492,
+      "iou_raw": 0.2106344612195113,
+      "iou_scale_aligned": 0.6201402145536392,
+      "iou_translation_aligned": 0.27750603389138395,
+      "losses": 5,
+      "timeout": 0,
+      "valid_single": 1,
+      "wins": 11
+    },
+    "guarded": {
+      "changes": 17,
+      "ci95": [
+        0.008572021253361397,
+        0.08760563686444589
+      ],
+      "delta": 0.04648374363248499,
+      "high_hurt": 1,
+      "iou_paper_normalized": 0.6490485920461689,
+      "iou_raw": 0.21295808930665208,
+      "iou_scale_aligned": 0.6247762027643161,
+      "iou_translation_aligned": 0.2795392051953253,
+      "losses": 5,
+      "timeout": 0,
+      "valid_single": 1,
+      "wins": 12
+    },
+    "material": {
+      "changes": 22,
+      "ci95": [
+        0.004367382329923464,
+        0.09067900352244423
+      ],
+      "delta": 0.04628049220064986,
+      "high_hurt": 2,
+      "iou_paper_normalized": 0.6488453406143339,
+      "iou_raw": 0.2113526950810743,
+      "iou_scale_aligned": 0.6252821722220748,
+      "iou_translation_aligned": 0.2810168778788196,
+      "losses": 7,
+      "timeout": 0,
+      "valid_single": 1,
+      "wins": 15
+    },
+    "spin": {
+      "changes": 4,
+      "ci95": [
+        -0.000043760121155876165,
+        0.027069147015527754
+      ],
+      "delta": 0.010533180391542784,
+      "high_hurt": 0,
+      "iou_paper_normalized": 0.6130980288052267,
+      "iou_raw": 0.2027726630960103,
+      "iou_scale_aligned": 0.5696406212218095,
+      "iou_translation_aligned": 0.23246782689845605,
+      "losses": 1,
+      "timeout": 0,
+      "valid_single": 1,
+      "wins": 3
+    },
+    "visual": {
+      "changes": 17,
+      "ci95": [
+        0.008697457946661758,
+        0.0870560787764479
+      ],
+      "delta": 0.04632613142226435,
+      "high_hurt": 1,
+      "iou_paper_normalized": 0.6488909798359483,
+      "iou_raw": 0.2109979808006905,
+      "iou_scale_aligned": 0.6246185905540955,
+      "iou_translation_aligned": 0.27802689092096616,
+      "losses": 5,
+      "timeout": 0,
+      "valid_single": 1,
+      "wins": 12
+    }
+  },
+  "coverage": 50,
+  "n": 60,
+  "oracle_mean": 0.6886927113164175,
+  "paired": "42b6517b553b439a0e470329566c5dc97444dd4cb1871315136de04ac504fba3",
+  "primary_pass": true,
+  "seal": "a59354f84da8ad1d5d07514514157c4ee1217343efcc5044138ab7762aa1d062",
+  "trials": {
+    "extrude": [
+      126,
+      126
+    ],
+    "spin": [
+      26,
+      26
+    ]
+  },
+  "upper_gain_05": 19
+}

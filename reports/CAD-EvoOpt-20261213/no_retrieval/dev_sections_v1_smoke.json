@@ -1,0 +1,216 @@
+{
+  "n": 30,
+  "passed": 30,
+  "trials": [
+    {
+      "j": 0,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 0
+    },
+    {
+      "j": 1,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 0
+    },
+    {
+      "j": 2,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 4.440892098500626e-16
+    },
+    {
+      "j": 3,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 0.002649009201256436
+    },
+    {
+      "j": 4,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 0.002649009201256436
+    },
+    {
+      "j": 5,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 0.002649009201255992
+    },
+    {
+      "j": 6,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 6.661338147750939e-16
+    },
+    {
+      "j": 7,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 4.440892098500626e-16
+    },
+    {
+      "j": 8,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 0
+    },
+    {
+      "j": 9,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 3.3306690738754696e-16
+    },
+    {
+      "j": 10,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 3.3306690738754696e-16
+    },
+    {
+      "j": 11,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 3.3306690738754696e-16
+    },
+    {
+      "j": 12,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 8.881784197001252e-16
+    },
+    {
+      "j": 13,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 3.3306690738754696e-16
+    },
+    {
+      "j": 14,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 1.4432899320127035e-15
+    },
+    {
+      "j": 15,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 2.220446049250313e-16
+    },
+    {
+      "j": 16,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 2.220446049250313e-16
+    },
+    {
+      "j": 17,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 4.440892098500626e-16
+    },
+    {
+      "j": 18,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 0.0018965370223484879
+    },
+    {
+      "j": 19,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 0.0018965370223484879
+    },
+    {
+      "j": 20,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 0.00189653702234871
+    },
+    {
+      "j": 21,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 0
+    },
+    {
+      "j": 22,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 0
+    },
+    {
+      "j": 23,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 2.220446049250313e-16
+    },
+    {
+      "j": 24,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 6.661338147750939e-16
+    },
+    {
+      "j": 25,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 4.440892098500626e-16
+    },
+    {
+      "j": 26,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 0
+    },
+    {
+      "j": 27,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 0
+    },
+    {
+      "j": 28,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 1.1102230246251565e-16
+    },
+    {
+      "j": 29,
+      "max_dim_error": 0,
+      "passed": true,
+      "valid": true,
+      "volume_error": 0
+    }
+  ]
+}

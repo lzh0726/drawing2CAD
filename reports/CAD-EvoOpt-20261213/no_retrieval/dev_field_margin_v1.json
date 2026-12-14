@@ -1,0 +1,40 @@
+{
+  "details": "a03c3ab327a614ac703fb2314ad56ceb562e67a95967587dd01aa07ef1fc1f4b",
+  "measurement": {
+    "all": {
+      "cavities": 5,
+      "field_vs_cad": 0.8112822932712103,
+      "n": 59,
+      "network_dense": 14,
+      "norm": 0.7165672004988509,
+      "too_dense": 13,
+      "truth_vs_cad": 0.7349489240323083,
+      "truth_vs_field": 0.7537379168857963,
+      "visible_gap": 7
+    },
+    "higher": {
+      "cavities": 1,
+      "field_vs_cad": 0.8252094778749678,
+      "n": 45,
+      "network_dense": 1,
+      "norm": 0.8364604353696178,
+      "too_dense": 0,
+      "truth_vs_cad": 0.8352011998494466,
+      "truth_vs_field": 0.8489564922120836,
+      "visible_gap": 4
+    },
+    "low": {
+      "cavities": 4,
+      "field_vs_cad": 0.7665163427591324,
+      "n": 14,
+      "network_dense": 13,
+      "norm": 0.33119608841424214,
+      "too_dense": 13,
+      "truth_vs_cad": 0.4127094660486494,
+      "truth_vs_field": 0.44767821047987255,
+      "visible_gap": 3
+    }
+  },
+  "n": 60,
+  "protocol": "344adeb86b32ef9d1f46f83b5acf6844821fc33e8af6f0d3a884ed17dc8994d0"
+}

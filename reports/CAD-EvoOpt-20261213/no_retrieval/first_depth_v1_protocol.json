@@ -1,0 +1,8 @@
+{
+  "code": "127a0776e9eafefd3f538de968647f41808bba53136bd48f56d122b10a41beff",
+  "grid": "8 cameras, 64x64 pixels, 64 signed front bins width 8, plus zero for no intersection",
+  "n": 9223,
+  "source": "0cb0e9dd821c8d1afa0a4528a68846c7b190dba6dc459e9c1376963de35e62ae",
+  "split": "material64 training only; no check depth labels",
+  "tests": "analytic offset box and all 16 augmentation correspondences. Require mean raster mask IoU > .97, 1st percentile > .90."
+}

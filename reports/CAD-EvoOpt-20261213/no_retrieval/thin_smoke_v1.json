@@ -1,0 +1,94 @@
+{
+  "files": {
+    "no_retrieval_slabs.py": "f89f3f77e28ce982b74d494653fa6c31a01eebb4232357ef9996d5eddbbedd7b",
+    "no_retrieval_spin_subvoxel.py": "1a08317a1e48c4001f30f8b0eb984d9797368dcb31f2f80826ffc54a2403cb73",
+    "no_retrieval_thin_smoke.py": "1235943173ab9a0b3118bea55c71d82e62e77b2dac568cd457074884817a2683"
+  },
+  "n": 12,
+  "trials": [
+    {
+      "abs_dim": 0,
+      "axis": 0,
+      "name": "spin",
+      "ok": true,
+      "rel_vol": 0
+    },
+    {
+      "abs_dim": 0.003234339999998781,
+      "axis": 0,
+      "name": "spin",
+      "ok": true,
+      "rel_vol": 0.002408131016872428
+    },
+    {
+      "abs_dim": 0,
+      "axis": 0,
+      "name": "slab",
+      "ok": true,
+      "rel_vol": 0.0009021948687875092
+    },
+    {
+      "abs_dim": 0,
+      "axis": 0,
+      "name": "slab",
+      "ok": true,
+      "rel_vol": 0.0009021948687877313
+    },
+    {
+      "abs_dim": 0,
+      "axis": 1,
+      "name": "spin",
+      "ok": true,
+      "rel_vol": 0
+    },
+    {
+      "abs_dim": 0.003234339999998781,
+      "axis": 1,
+      "name": "spin",
+      "ok": true,
+      "rel_vol": 0.002408131016872428
+    },
+    {
+      "abs_dim": 0,
+      "axis": 1,
+      "name": "slab",
+      "ok": true,
+      "rel_vol": 0.0009021948687875092
+    },
+    {
+      "abs_dim": 0,
+      "axis": 1,
+      "name": "slab",
+      "ok": true,
+      "rel_vol": 0.0009021948687877313
+    },
+    {
+      "abs_dim": 0,
+      "axis": 2,
+      "name": "spin",
+      "ok": true,
+      "rel_vol": 0
+    },
+    {
+      "abs_dim": 0.003234339999998781,
+      "axis": 2,
+      "name": "spin",
+      "ok": true,
+      "rel_vol": 0.002408131016872428
+    },
+    {
+      "abs_dim": 0,
+      "axis": 2,
+      "name": "slab",
+      "ok": true,
+      "rel_vol": 0.0009021948687875092
+    },
+    {
+      "abs_dim": 0,
+      "axis": 2,
+      "name": "slab",
+      "ok": true,
+      "rel_vol": 0.0009021948687877313
+    }
+  ]
+}

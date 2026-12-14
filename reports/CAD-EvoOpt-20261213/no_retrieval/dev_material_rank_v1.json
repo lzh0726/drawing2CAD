@@ -1,0 +1,96 @@
+{
+  "arms": {
+    "guard_shuffled": {
+      "changed": 1,
+      "ci95": [
+        0,
+        0.00581435606592014
+      ],
+      "delta": 0.0019381186886400466,
+      "gain": 1,
+      "high_hurt": 0,
+      "hurt": 0,
+      "iou_paper_normalized": 0.6049263707018907,
+      "iou_raw": 0.18688340236595205,
+      "iou_scale_aligned": 0.5592714935608321,
+      "iou_translation_aligned": 0.21371772271565528,
+      "timeouts": 0,
+      "valid_single": 1
+    },
+    "guarded": {
+      "changed": 2,
+      "ci95": [
+        -0.000020972765852542152,
+        0.00581435606592014
+      ],
+      "delta": 0.0019311277666891993,
+      "gain": 1,
+      "high_hurt": 0,
+      "hurt": 1,
+      "iou_paper_normalized": 0.6049193797799398,
+      "iou_raw": 0.1870901095338734,
+      "iou_scale_aligned": 0.5591608271239983,
+      "iou_translation_aligned": 0.21415793736092964,
+      "timeouts": 0,
+      "valid_single": 1
+    },
+    "incumbent": {
+      "changed": 0,
+      "ci95": [
+        0,
+        0
+      ],
+      "delta": 0,
+      "gain": 0,
+      "high_hurt": 0,
+      "hurt": 0,
+      "iou_paper_normalized": 0.6029882520132507,
+      "iou_raw": 0.18688340236595205,
+      "iou_scale_aligned": 0.5573333748721919,
+      "iou_translation_aligned": 0.21371772271565528,
+      "timeouts": 0,
+      "valid_single": 1
+    },
+    "material": {
+      "changed": 17,
+      "ci95": [
+        -0.0138388266315344,
+        0.012168920095832678
+      ],
+      "delta": -0.00031590814552077685,
+      "gain": 6,
+      "high_hurt": 1,
+      "hurt": 11,
+      "iou_paper_normalized": 0.6026723438677298,
+      "iou_raw": 0.18586091646333844,
+      "iou_scale_aligned": 0.5557637196571132,
+      "iou_translation_aligned": 0.2159983453138813,
+      "timeouts": 0,
+      "valid_single": 1
+    },
+    "shuffled": {
+      "changed": 35,
+      "ci95": [
+        -0.067531278444548,
+        -0.009264796458490225
+      ],
+      "delta": -0.03645733667997867,
+      "gain": 14,
+      "high_hurt": 7,
+      "hurt": 21,
+      "iou_paper_normalized": 0.566530915333272,
+      "iou_raw": 0.18692214426149448,
+      "iou_scale_aligned": 0.5154558864111487,
+      "iou_translation_aligned": 0.20818860231408082,
+      "timeouts": 0,
+      "valid_single": 1
+    }
+  },
+  "candidates": 310,
+  "measured": 310,
+  "n": 60,
+  "oracle_diagnostic": 0.6307898025867076,
+  "parent_scores": "6beb893a4e7ef9616703ee749d06efbe01846eb39afb09072b3fd3428ade85dc",
+  "primary_pass": false,
+  "seal": "0627eed5c31ee712424caff3870b370b8be6a1a31910cac5e0951d4c479f565b"
+}

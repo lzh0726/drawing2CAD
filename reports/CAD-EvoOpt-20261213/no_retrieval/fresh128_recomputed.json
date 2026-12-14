@@ -1,0 +1,83 @@
+{
+  "per_source": {
+    "anchored": {
+      "contribution": 0.026031719667223584,
+      "down": 7,
+      "mean": 0.046278612741730805,
+      "n": 72,
+      "up": 29
+    },
+    "carve": {
+      "contribution": 0.013795709720984156,
+      "down": 3,
+      "mean": 0.14715423702383099,
+      "n": 12,
+      "up": 9
+    },
+    "extrude": {
+      "contribution": 0.0436879985138614,
+      "down": 1,
+      "mean": 0.19282978654393992,
+      "n": 29,
+      "up": 28
+    },
+    "layers": {
+      "contribution": 0.00495514473794728,
+      "down": 3,
+      "mean": 0.09060836092246456,
+      "n": 7,
+      "up": 4
+    },
+    "spin": {
+      "contribution": 0.007553062553037898,
+      "down": 2,
+      "mean": 0.12084900084860636,
+      "n": 8,
+      "up": 6
+    }
+  },
+  "protocol": "1adeafa4e738512a1ce5c99a9e1b4901609e75335c55f11eee678cf200857b8a",
+  "recomputed": {
+    "arms": {
+      "C": {
+        "ci95": [
+          0.56057047865718,
+          0.6526410982352391
+        ],
+        "count70": 64,
+        "iou_paper_normalized": 0.6077364527511948,
+        "iou_raw": 0.2627198146194816,
+        "iou_scale_aligned": 0.5667914417143834,
+        "iou_translation_aligned": 0.3037276550279533,
+        "single": 128,
+        "timeouts": 0,
+        "valid_single": 1
+      },
+      "union": {
+        "ci95": [
+          0.6562516348833317,
+          0.7481064110444476
+        ],
+        "count70": 83,
+        "iou_paper_normalized": 0.7037600879442492,
+        "iou_raw": 0.2690346735284955,
+        "iou_scale_aligned": 0.6875468090906729,
+        "iou_translation_aligned": 0.3322105202578478,
+        "single": 128,
+        "timeouts": 0,
+        "valid_single": 1
+      }
+    },
+    "ci95": [
+      0.07148513555857743,
+      0.12145362066612554
+    ],
+    "delta": 0.09602363519305432,
+    "gain": 76,
+    "high_hurt": 2,
+    "hurt": 16,
+    "n": 128,
+    "observed_above_target": true
+  },
+  "source": "8bd9763ff345cf5da28f2c12c72053f5527de9dec9487aa0afd70263a44dcf47"
+}

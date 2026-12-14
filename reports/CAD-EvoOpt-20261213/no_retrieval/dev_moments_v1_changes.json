@@ -1,0 +1,359 @@
+[
+  {
+    "id": "127320d8",
+    "keys": {
+      "box": "sections0",
+      "center": "sections0",
+      "consensus": "sections0",
+      "radius": "sections0",
+      "union": "anchor"
+    },
+    "norm": {
+      "box": 0.06344954427940896,
+      "center": 0.06344954427940896,
+      "consensus": 0.06344954427940896,
+      "radius": 0.06344954427940896,
+      "union": 0.9516494354368611
+    }
+  },
+  {
+    "id": "20c61110",
+    "keys": {
+      "box": "slab0",
+      "center": "slab0",
+      "consensus": "slab0",
+      "radius": "slab0",
+      "union": "p64_extrude0"
+    },
+    "norm": {
+      "box": 0.9330234299588006,
+      "center": 0.9330234299588006,
+      "consensus": 0.9330234299588006,
+      "radius": 0.9330234299588006,
+      "union": 0.8140199161151016
+    }
+  },
+  {
+    "id": "2249a9d5",
+    "keys": {
+      "box": "sections0",
+      "center": "sections1",
+      "consensus": "sections0",
+      "radius": "sections1",
+      "union": "anchor"
+    },
+    "norm": {
+      "box": 0.40714780006426954,
+      "center": 0.44538043779305,
+      "consensus": 0.40714780006426954,
+      "radius": 0.44538043779305,
+      "union": 0.8894797488841224
+    }
+  },
+  {
+    "id": "2556b0f0",
+    "keys": {
+      "box": "sections0",
+      "center": "anchor",
+      "consensus": "sections0",
+      "radius": "sections0",
+      "union": "anchor"
+    },
+    "norm": {
+      "box": 0.8014809189324202,
+      "center": 0.5540883427298555,
+      "consensus": 0.8014809189324202,
+      "radius": 0.8014809189324202,
+      "union": 0.5540883427298555
+    }
+  },
+  {
+    "id": "25f2db52",
+    "keys": {
+      "box": "p64_extrude0",
+      "center": "sections1",
+      "consensus": "p64_extrude0",
+      "radius": "extra_layers0",
+      "union": "p64_extrude0"
+    },
+    "norm": {
+      "box": 0.7352036096970616,
+      "center": 0.705369770937567,
+      "consensus": 0.7352036096970616,
+      "radius": 0.7160420451755841,
+      "union": 0.7352036096970616
+    }
+  },
+  {
+    "id": "3b7ce6a0",
+    "keys": {
+      "box": "anchor",
+      "center": "anchor",
+      "consensus": "anchor",
+      "radius": "p64_extrude0",
+      "union": "anchor"
+    },
+    "norm": {
+      "box": 0.680073889321125,
+      "center": 0.680073889321125,
+      "consensus": 0.680073889321125,
+      "radius": 0.7442325406553746,
+      "union": 0.680073889321125
+    }
+  },
+  {
+    "id": "3f7d09b8",
+    "keys": {
+      "box": "anchor",
+      "center": "extra_carve0",
+      "consensus": "anchor",
+      "radius": "extra_carve0",
+      "union": "anchor"
+    },
+    "norm": {
+      "box": 0.5809243336748436,
+      "center": 0.8926799580718596,
+      "consensus": 0.5809243336748436,
+      "radius": 0.8926799580718596,
+      "union": 0.5809243336748436
+    }
+  },
+  {
+    "id": "5f304d58",
+    "keys": {
+      "box": "sections0",
+      "center": "sections0",
+      "consensus": "sections0",
+      "radius": "sections0",
+      "union": "anchor"
+    },
+    "norm": {
+      "box": 0.7517249883870749,
+      "center": 0.7517249883870749,
+      "consensus": 0.7517249883870749,
+      "radius": 0.7517249883870749,
+      "union": 0.6767773776773456
+    }
+  },
+  {
+    "id": "8903649c",
+    "keys": {
+      "box": "sections0",
+      "center": "sections0",
+      "consensus": "sections0",
+      "radius": "sections0",
+      "union": "anchor"
+    },
+    "norm": {
+      "box": 0.8241774406556972,
+      "center": 0.8241774406556972,
+      "consensus": 0.8241774406556972,
+      "radius": 0.8241774406556972,
+      "union": 0.7827630508672603
+    }
+  },
+  {
+    "id": "897c92f1",
+    "keys": {
+      "box": "anchor",
+      "center": "p64_spin0",
+      "consensus": "anchor",
+      "radius": "sections0",
+      "union": "anchor"
+    },
+    "norm": {
+      "box": 0.8665787540898655,
+      "center": 0.9023270981106922,
+      "consensus": 0.8665787540898655,
+      "radius": 0.8314636515361291,
+      "union": 0.8665787540898655
+    }
+  },
+  {
+    "id": "8d27d2a2",
+    "keys": {
+      "box": "p64_extrude0",
+      "center": "p64_extrude0",
+      "consensus": "p64_extrude0",
+      "radius": "extra_carve1",
+      "union": "p64_extrude0"
+    },
+    "norm": {
+      "box": 0.82533646066111,
+      "center": 0.82533646066111,
+      "consensus": 0.82533646066111,
+      "radius": 0.851082641728191,
+      "union": 0.82533646066111
+    }
+  },
+  {
+    "id": "99419dfb",
+    "keys": {
+      "box": "anchor",
+      "center": "anchor",
+      "consensus": "anchor",
+      "radius": "spin0",
+      "union": "anchor"
+    },
+    "norm": {
+      "box": 0.4273793592417885,
+      "center": 0.4273793592417885,
+      "consensus": 0.4273793592417885,
+      "radius": 0.46297959023549673,
+      "union": 0.4273793592417885
+    }
+  },
+  {
+    "id": "a0b711b5",
+    "keys": {
+      "box": "anchor",
+      "center": "sections0",
+      "consensus": "sections0",
+      "radius": "sections0",
+      "union": "anchor"
+    },
+    "norm": {
+      "box": 0.7156613228092741,
+      "center": 0.7539640798826109,
+      "consensus": 0.7539640798826109,
+      "radius": 0.7539640798826109,
+      "union": 0.7156613228092741
+    }
+  },
+  {
+    "id": "a49f3c0d",
+    "keys": {
+      "box": "anchor",
+      "center": "sections0",
+      "consensus": "anchor",
+      "radius": "sections0",
+      "union": "anchor"
+    },
+    "norm": {
+      "box": 0.23899806691736505,
+      "center": 0.2976650003811521,
+      "consensus": 0.23899806691736505,
+      "radius": 0.2976650003811521,
+      "union": 0.23899806691736505
+    }
+  },
+  {
+    "id": "b92f33f3",
+    "keys": {
+      "box": "spin1",
+      "center": "spin1",
+      "consensus": "spin1",
+      "radius": "spin1",
+      "union": "anchor"
+    },
+    "norm": {
+      "box": 0.3404667347519708,
+      "center": 0.3404667347519708,
+      "consensus": 0.3404667347519708,
+      "radius": 0.3404667347519708,
+      "union": 0.37629925763352745
+    }
+  },
+  {
+    "id": "c7cc19bb",
+    "keys": {
+      "box": "p64_extrude1",
+      "center": "p64_extrude1",
+      "consensus": "slab1",
+      "radius": "slab1",
+      "union": "p64_extrude1"
+    },
+    "norm": {
+      "box": 0.8987058327853445,
+      "center": 0.8987058327853445,
+      "consensus": 0.9566325116405384,
+      "radius": 0.9566325116405384,
+      "union": 0.8987058327853445
+    }
+  },
+  {
+    "id": "e2551146",
+    "keys": {
+      "box": "p64_spin0",
+      "center": "p64_spin0",
+      "consensus": "spin0",
+      "radius": "spin0",
+      "union": "anchor"
+    },
+    "norm": {
+      "box": 0.8554083401504429,
+      "center": 0.8554083401504429,
+      "consensus": 0.8533451238423011,
+      "radius": 0.8533451238423011,
+      "union": 0.9708828003469726
+    }
+  },
+  {
+    "id": "e4e75996",
+    "keys": {
+      "box": "anchor",
+      "center": "p64_extrude0",
+      "consensus": "p64_extrude0",
+      "radius": "p64_extrude0",
+      "union": "anchor"
+    },
+    "norm": {
+      "box": 0.6093635834708714,
+      "center": 0.8051958208945568,
+      "consensus": 0.8051958208945568,
+      "radius": 0.8051958208945568,
+      "union": 0.6093635834708714
+    }
+  },
+  {
+    "id": "e66ce745",
+    "keys": {
+      "box": "anchor",
+      "center": "anchor",
+      "consensus": "anchor",
+      "radius": "slab0",
+      "union": "anchor"
+    },
+    "norm": {
+      "box": 0.9393020410827154,
+      "center": 0.9393020410827154,
+      "consensus": 0.9393020410827154,
+      "radius": 0.8752196278118772,
+      "union": 0.9393020410827154
+    }
+  },
+  {
+    "id": "fb4319c2",
+    "keys": {
+      "box": "p64_extrude1",
+      "center": "extra_carve0",
+      "consensus": "p64_extrude1",
+      "radius": "extra_carve1",
+      "union": "p64_extrude1"
+    },
+    "norm": {
+      "box": 0.9330837623601967,
+      "center": 0.8619553079471872,
+      "consensus": 0.9330837623601967,
+      "radius": 0.8806646139278244,
+      "union": 0.9330837623601967
+    }
+  },
+  {
+    "id": "fcdd283b",
+    "keys": {
+      "box": "p64_extrude1",
+      "center": "extra_carve1",
+      "consensus": "sections0",
+      "radius": "extra_carve0",
+      "union": "p32_extrude1"
+    },
+    "norm": {
+      "box": 0.741705816374716,
+      "center": 0.545904272683388,
+      "consensus": 0.6044531990199259,
+      "radius": 0.6714810389520142,
+      "union": 0.7103744650485732
+    }
+  }
+]

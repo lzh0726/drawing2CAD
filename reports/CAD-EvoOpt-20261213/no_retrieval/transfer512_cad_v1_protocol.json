@@ -1,0 +1,27 @@
+{
+  "arms": [
+    "C",
+    "anchored",
+    "p32",
+    "p64",
+    "high",
+    "union",
+    "protected"
+  ],
+  "bootstrap": 10000,
+  "fallback": "retain C on unavailable replay, all 512 in denominator",
+  "n": 512,
+  "parent": "4ab2f6e091934d558bf5478e4d05283cd25fe11b5905d45e1d181f9c0d240199",
+  "primary": "union vs C, paired mean gain >= .01, CI95 lower > 0, no loss on Raw, Scale or single, zero timeouts",
+  "recipe": "1adeafa4e738512a1ce5c99a9e1b4901609e75335c55f11eee678cf200857b8a",
+  "retrieval": false,
+  "runner": "685a96a9f9018bd051743644d9eff9e25bb1a6caf117e3d91978369fd44dd941",
+  "scoring": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+  "secondary": "union vs anchor, protective veto if <=.005 image gain or silhouette or wire falls >.005",
+  "seed": 42,
+  "source": "retrospective 512, unaugmented same-case ABC predictions only",
+  "weights": [
+    "2cc396c5ae5a31715a7669b9c6cced9c006d912418dfa1a18b535433f29962c3",
+    "9fc4639ae8937a765160dfd37677e4caedb0886a021434feda10f7de5fe6c033"
+  ]
+}

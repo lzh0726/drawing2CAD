@@ -1,0 +1,187 @@
+{
+  "dataset": "Dev-Evolve 60",
+  "excluded_partial": 284,
+  "groups": [
+    {
+      "all_step_coverage": 0.5390625,
+      "cases_with_detection": 39,
+      "center_max_px": 3,
+      "confidence_min": 0.85,
+      "matched": 138,
+      "matched_error_px": {
+        "center3d": {
+          "mae": 0.27692824101197167,
+          "median": 0.23206967897378178,
+          "p95": 0.7870410332194775
+        },
+        "height": {
+          "mae": 0.15863901205334785,
+          "median": 0.10029843626337698,
+          "p95": 0.6486239407000882
+        },
+        "in_plane": {
+          "mae": 0.18655027613787373,
+          "median": 0.14199728243975485,
+          "p95": 0.46134998375808567
+        },
+        "projected_center": {
+          "mae": 0.22611096194860414,
+          "median": 0.18948409941908784,
+          "p95": 0.6426163126735284
+        },
+        "projected_rim": {
+          "mae": 0.3485473316550959,
+          "median": 0.307127304898399,
+          "p95": 0.6941564917570076
+        },
+        "radius": {
+          "mae": 0.2712291370246968,
+          "median": 0.17413564231831824,
+          "p95": 0.6934620693683542
+        }
+      },
+      "precision": 0.8313253012048193,
+      "predicted": 166,
+      "radius_max_px": 2,
+      "step_rims": 256,
+      "unmatched": 28
+    },
+    {
+      "all_step_coverage": 0.5390625,
+      "cases_with_detection": 39,
+      "center_max_px": 2,
+      "confidence_min": 0.85,
+      "matched": 138,
+      "matched_error_px": {
+        "center3d": {
+          "mae": 0.27692824101197167,
+          "median": 0.23206967897378178,
+          "p95": 0.7870410332194775
+        },
+        "height": {
+          "mae": 0.15863901205334785,
+          "median": 0.10029843626337698,
+          "p95": 0.6486239407000882
+        },
+        "in_plane": {
+          "mae": 0.18655027613787373,
+          "median": 0.14199728243975485,
+          "p95": 0.46134998375808567
+        },
+        "projected_center": {
+          "mae": 0.22611096194860414,
+          "median": 0.18948409941908784,
+          "p95": 0.6426163126735284
+        },
+        "projected_rim": {
+          "mae": 0.3485473316550959,
+          "median": 0.307127304898399,
+          "p95": 0.6941564917570076
+        },
+        "radius": {
+          "mae": 0.2712291370246968,
+          "median": 0.17413564231831824,
+          "p95": 0.6934620693683542
+        }
+      },
+      "precision": 0.8313253012048193,
+      "predicted": 166,
+      "radius_max_px": 2,
+      "step_rims": 256,
+      "unmatched": 28
+    },
+    {
+      "all_step_coverage": 0.55859375,
+      "cases_with_detection": 52,
+      "center_max_px": 3,
+      "confidence_min": 0.72,
+      "matched": 143,
+      "matched_error_px": {
+        "center3d": {
+          "mae": 0.28481758813430946,
+          "median": 0.23306122820833336,
+          "p95": 0.797559082390546
+        },
+        "height": {
+          "mae": 0.16295347921362668,
+          "median": 0.10098687366948411,
+          "p95": 0.6396423622507458
+        },
+        "in_plane": {
+          "mae": 0.193582015241571,
+          "median": 0.14233600393133294,
+          "p95": 0.47144152824170343
+        },
+        "projected_center": {
+          "mae": 0.232552586899745,
+          "median": 0.19029369597892068,
+          "p95": 0.6512042638597355
+        },
+        "projected_rim": {
+          "mae": 0.3596735980070355,
+          "median": 0.31154951341650616,
+          "p95": 0.723614349964875
+        },
+        "radius": {
+          "mae": 0.28232542734480537,
+          "median": 0.17617872802127899,
+          "p95": 0.6961200170658657
+        }
+      },
+      "precision": 0.4440993788819876,
+      "predicted": 322,
+      "radius_max_px": 2,
+      "step_rims": 256,
+      "unmatched": 179
+    },
+    {
+      "all_step_coverage": 0.55859375,
+      "cases_with_detection": 52,
+      "center_max_px": 2,
+      "confidence_min": 0.72,
+      "matched": 143,
+      "matched_error_px": {
+        "center3d": {
+          "mae": 0.28481758813430946,
+          "median": 0.23306122820833336,
+          "p95": 0.797559082390546
+        },
+        "height": {
+          "mae": 0.16295347921362668,
+          "median": 0.10098687366948411,
+          "p95": 0.6396423622507458
+        },
+        "in_plane": {
+          "mae": 0.193582015241571,
+          "median": 0.14233600393133294,
+          "p95": 0.47144152824170343
+        },
+        "projected_center": {
+          "mae": 0.232552586899745,
+          "median": 0.19029369597892068,
+          "p95": 0.6512042638597355
+        },
+        "projected_rim": {
+          "mae": 0.3596735980070355,
+          "median": 0.31154951341650616,
+          "p95": 0.723614349964875
+        },
+        "radius": {
+          "mae": 0.28232542734480537,
+          "median": 0.17617872802127899,
+          "p95": 0.6961200170658657
+        }
+      },
+      "precision": 0.4440993788819876,
+      "predicted": 322,
+      "radius_max_px": 2,
+      "step_rims": 256,
+      "unmatched": 179
+    }
+  ],
+  "mean_projection_center_mae_px": 0.10049202588596919,
+  "n": 60,
+  "note": "Reference coverage includes hidden rims. Errors are conditional on matching. No feedback to detection.",
+  "protocol": "e3f0d8a343712027ab2071f2379dfa21a2c2f1e09c33cb588f1790de8db7fac3",
+  "status": "completed"
+}

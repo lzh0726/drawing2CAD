@@ -1,0 +1,69 @@
+{
+  "n": 60,
+  "trials": 81,
+  "active": 26,
+  "retained": 72,
+  "changed": [
+    {
+      "id": "22984441",
+      "n": 2,
+      "passed": 2,
+      "choice": "bore1",
+      "before": 0.6900476218866115,
+      "after": 0.6905107758515808,
+      "raw_before": 0.05415933694451512,
+      "raw_after": 0.05452895113564406
+    },
+    {
+      "id": "2b7f46cf",
+      "n": 5,
+      "passed": 5,
+      "choice": "radius2",
+      "before": 0.15474905888313834,
+      "after": 0.15414567519862551,
+      "raw_before": 0,
+      "raw_after": 0
+    },
+    {
+      "id": "52e6c762",
+      "n": 1,
+      "passed": 1,
+      "choice": "radius0",
+      "before": 0.8845944212315967,
+      "after": 0.8919470396353775,
+      "raw_before": 0.19849592682276482,
+      "raw_after": 0.19183866594038443
+    },
+    {
+      "id": "897c92f1",
+      "n": 1,
+      "passed": 1,
+      "choice": "bore0",
+      "before": 0.8665787540898655,
+      "after": 0.8332117182246288,
+      "raw_before": 0.85031856870303,
+      "raw_after": 0.8045119814979821
+    },
+    {
+      "id": "b1bdf6be",
+      "n": 7,
+      "passed": 5,
+      "choice": "radius2",
+      "before": 0.503939136322137,
+      "after": 0.4940429813023699,
+      "raw_before": 0.24705831435004924,
+      "raw_after": 0.25068125528174096
+    },
+    {
+      "id": "ece63f2b",
+      "n": 3,
+      "passed": 3,
+      "choice": "bore1",
+      "before": 0.7402615114542963,
+      "after": 0.836210267901436,
+      "raw_before": 0,
+      "raw_after": 0
+    }
+  ],
+  "paired": "24ca15dfe3ac93bb6286e76fe96c95f3b2db2e967a38117c0179ec8ba4de09fe"
+}

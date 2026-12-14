@@ -1,0 +1,117 @@
+{
+  "arms": {
+    "adaptive": {
+      "excess": 23,
+      "mean_abs_log_mass": 0.14220045127513672,
+      "overfill_subset": 0.4432265848824472,
+      "short": 20,
+      "soft": 0.7959527145505576,
+      "vs_extended": {
+        "ci95": [
+          -0.016952734906714,
+          -0.008263188577135197
+        ],
+        "delta": -0.012466264761867324,
+        "high_hurt": 13,
+        "losses": 312,
+        "wins": 70
+      },
+      "vs_initial": {
+        "ci95": [
+          -0.02032173424861662,
+          -0.0075045484795932425
+        ],
+        "delta": -0.013776504985637065,
+        "high_hurt": 16,
+        "losses": 251,
+        "wins": 131
+      }
+    },
+    "continued": {
+      "excess": 28,
+      "mean_abs_log_mass": 0.14700070576570107,
+      "overfill_subset": 0.4002534146561767,
+      "short": 14,
+      "soft": 0.8084189793124249,
+      "vs_extended": {
+        "ci95": [
+          0,
+          0
+        ],
+        "delta": 0,
+        "high_hurt": 0,
+        "losses": 0,
+        "wins": 0
+      },
+      "vs_initial": {
+        "ci95": [
+          -0.005078743150486996,
+          0.00209816917289458
+        ],
+        "delta": -0.0013102402237697422,
+        "high_hurt": 2,
+        "losses": 115,
+        "wins": 267
+      }
+    },
+    "original": {
+      "excess": 33,
+      "mean_abs_log_mass": 0.1485562576656272,
+      "overfill_subset": 0.374164004669045,
+      "short": 8,
+      "soft": 0.8097292195361946,
+      "vs_extended": {
+        "ci95": [
+          -0.00209816917289458,
+          0.005078743150486994
+        ],
+        "delta": 0.0013102402237697422,
+        "high_hurt": 0,
+        "losses": 267,
+        "wins": 115
+      },
+      "vs_initial": {
+        "ci95": [
+          0,
+          0
+        ],
+        "delta": 0,
+        "high_hurt": 0,
+        "losses": 0,
+        "wins": 0
+      }
+    },
+    "thickness": {
+      "excess": 27,
+      "mean_abs_log_mass": 0.14102129292754376,
+      "overfill_subset": 0.41122946414080536,
+      "short": 15,
+      "soft": 0.805966484531058,
+      "vs_extended": {
+        "ci95": [
+          -0.0035764147415367096,
+          -0.0013095008394637037
+        ],
+        "delta": -0.0024524947813668175,
+        "high_hurt": 0,
+        "losses": 272,
+        "wins": 110
+      },
+      "vs_initial": {
+        "ci95": [
+          -0.00813362312781093,
+          0.0001945631451787745
+        ],
+        "delta": -0.0037627350051365597,
+        "high_hurt": 2,
+        "losses": 172,
+        "wins": 210
+      }
+    }
+  },
+  "metric": "soft volumetric overlap, auxiliary 382 only",
+  "n": 382,
+  "primary_pass": false,
+  "scores": "d20e45954b18848977b74603849ca3e80b5067cada1d4068579f5cbfd4b66e6a",
+  "seal": "f15ea7c9e34adea737eeb67ce83f70fc0ea2e2840a4b88a734346576c13e42f1"
+}

@@ -1,0 +1,33 @@
+{
+  "check": 382,
+  "excluded_train": 1,
+  "hashes": {
+    "fields": "09a23e23927da3b645ad6c564d7fb1f69a8befd3dddf97d4abdebda5b36d33f8",
+    "images": "2ea6dfc13df85825df415133e5de4153374863b157f91ed7a05c8a030c9db19d"
+  },
+  "indices": "ff9f0feb30edb7c3420dcf10617cdea888de4d78f2f81168ac95c06f51eaa2dd",
+  "invalid_check": 2,
+  "invalid_train": 32,
+  "overlap_image_stl_grid": [
+    0,
+    0,
+    1
+  ],
+  "p50_p95_max_pixel_and_volume": [
+    [
+      0.3724991785096563,
+      0.010774895485886282
+    ],
+    [
+      0.7273150433822336,
+      0.03479915230588688
+    ],
+    [
+      1.2311284968047005,
+      0.04493084681513004
+    ]
+  ],
+  "protocol": "c1fc84f2221b5ce67657c26d1181c6b7e9f29881f239fb508cf59e53e2ae2c34",
+  "seconds": 175.1723279953003,
+  "train": 9223
+}

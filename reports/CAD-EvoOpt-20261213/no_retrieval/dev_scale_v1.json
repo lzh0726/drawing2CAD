@@ -1,0 +1,225 @@
+{
+  "arms": {
+    "expanded_42": {
+      "iou_paper_normalized": 0.7051141106419384,
+      "iou_raw": 0.21240827178288804,
+      "iou_scale_aligned": 0.685263688619063,
+      "iou_translation_aligned": 0.29346133301557126,
+      "timeouts": 0,
+      "valid_single": 1,
+      "vs_prior": {
+        "ci95": [
+          -0.024242814597990308,
+          0.017504586871594695
+        ],
+        "delta": -0.001999303171785027,
+        "high_hurt": 1,
+        "losses": 16,
+        "wins": 18
+      }
+    },
+    "expanded_731": {
+      "iou_paper_normalized": 0.7051153510140832,
+      "iou_raw": 0.2185031677281978,
+      "iou_scale_aligned": 0.6862680947944816,
+      "iou_translation_aligned": 0.2963649630733543,
+      "timeouts": 0,
+      "valid_single": 1,
+      "vs_prior": {
+        "ci95": [
+          -0.01479569562675401,
+          0.010079393904330889
+        ],
+        "delta": -0.001998062799640432,
+        "high_hurt": 2,
+        "losses": 15,
+        "wins": 18
+      }
+    },
+    "large_mean": {
+      "iou_paper_normalized": 0.6974377302223338,
+      "iou_raw": 0.20907993616229067,
+      "iou_scale_aligned": 0.6791143148190515,
+      "iou_translation_aligned": 0.29280750010492695,
+      "timeouts": 0,
+      "valid_single": 1,
+      "vs_prior": {
+        "ci95": [
+          -0.030963764137945715,
+          0.007542573228759028
+        ],
+        "delta": -0.00967568359138962,
+        "high_hurt": 1,
+        "losses": 18,
+        "wins": 17
+      }
+    },
+    "large_mean_protected": {
+      "iou_paper_normalized": 0.7104879589784333,
+      "iou_raw": 0.21375500649748064,
+      "iou_scale_aligned": 0.6801218550872021,
+      "iou_translation_aligned": 0.2912456319600445,
+      "timeouts": 0,
+      "valid_single": 1,
+      "vs_prior": {
+        "ci95": [
+          -0.0025396660871945314,
+          0.01261135270316908
+        ],
+        "delta": 0.003374545164709854,
+        "high_hurt": 0,
+        "losses": 3,
+        "wins": 5
+      }
+    },
+    "original_42": {
+      "iou_paper_normalized": 0.6948964224772841,
+      "iou_raw": 0.21066146695284413,
+      "iou_scale_aligned": 0.6627798277049448,
+      "iou_translation_aligned": 0.2893415831152335,
+      "timeouts": 0,
+      "valid_single": 1,
+      "vs_prior": {
+        "ci95": [
+          -0.032126728828314306,
+          0.0032310881383846436
+        ],
+        "delta": -0.012216991336439203,
+        "high_hurt": 3,
+        "losses": 21,
+        "wins": 15
+      }
+    },
+    "original_731": {
+      "iou_paper_normalized": 0.7061011967321918,
+      "iou_raw": 0.21315712716903953,
+      "iou_scale_aligned": 0.6883603937583737,
+      "iou_translation_aligned": 0.29320380672805474,
+      "timeouts": 0,
+      "valid_single": 1,
+      "vs_prior": {
+        "ci95": [
+          -0.013709048728583634,
+          0.012570725497359023
+        ],
+        "delta": -0.0010122170815315976,
+        "high_hurt": 0,
+        "losses": 17,
+        "wins": 17
+      }
+    },
+    "prior": {
+      "iou_paper_normalized": 0.7071134138137236,
+      "iou_raw": 0.21273000925998678,
+      "iou_scale_aligned": 0.6768377161211525,
+      "iou_translation_aligned": 0.29125017199145037,
+      "timeouts": 0,
+      "valid_single": 1,
+      "vs_prior": {
+        "ci95": [
+          0,
+          0
+        ],
+        "delta": 0,
+        "high_hurt": 0,
+        "losses": 0,
+        "wins": 0
+      }
+    },
+    "small_mean": {
+      "iou_paper_normalized": 0.696773126268918,
+      "iou_raw": 0.21214994231245546,
+      "iou_scale_aligned": 0.6787097837846209,
+      "iou_translation_aligned": 0.2912500365372175,
+      "timeouts": 0,
+      "valid_single": 1,
+      "vs_prior": {
+        "ci95": [
+          -0.030816587433481604,
+          0.006327941390163361
+        ],
+        "delta": -0.010340287544805432,
+        "high_hurt": 1,
+        "losses": 19,
+        "wins": 16
+      }
+    },
+    "small_mean_protected": {
+      "iou_paper_normalized": 0.7094595576012793,
+      "iou_raw": 0.21261266602036916,
+      "iou_scale_aligned": 0.6918295187215183,
+      "iou_translation_aligned": 0.2922254143586063,
+      "timeouts": 0,
+      "valid_single": 1,
+      "vs_prior": {
+        "ci95": [
+          -0.0031273803706025126,
+          0.009033663072008436
+        ],
+        "delta": 0.002346143787555718,
+        "high_hurt": 0,
+        "losses": 4,
+        "wins": 8
+      }
+    }
+  },
+  "choices": "ba5b28c17fbb8d1e1ccf1b12070bc1e4227331bc55c7715ca180f61b3702ab92",
+  "n": 60,
+  "pairs": "2549dbda4d6efbd4d38f4b14aeb58c1cf1be4f41bc9f768b4c3baed9414f767a",
+  "per_seed": {
+    "42": {
+      "ci95": [
+        -0.002049841720911556,
+        0.02451202458663594
+      ],
+      "delta": 0.010217688164654178,
+      "high_hurt": 1,
+      "losses": 14,
+      "wins": 21
+    },
+    "731": {
+      "ci95": [
+        -0.015371459592606782,
+        0.012624743733378655
+      ],
+      "delta": -0.000985845718108835,
+      "high_hurt": 2,
+      "losses": 15,
+      "wins": 17
+    }
+  },
+  "primary": {
+    "ci95": [
+      -0.004748706729863625,
+      0.014935365158645067
+    ],
+    "delta": 0.00461592122327267,
+    "high_hurt": 1,
+    "losses": 18,
+    "wins": 18
+  },
+  "primary_pass": false,
+  "protection": {
+    "large_mean": {
+      "ci95": [
+        -0.0008802772638250226,
+        0.0331378853845278
+      ],
+      "delta": 0.013050228756099475,
+      "high_hurt": 0,
+      "losses": 12,
+      "wins": 15
+    },
+    "small_mean": {
+      "ci95": [
+        -0.0023037215648600493,
+        0.03254862216190279
+      ],
+      "delta": 0.012686431332361149,
+      "high_hurt": 2,
+      "losses": 8,
+      "wins": 15
+    }
+  },
+  "scoring": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809"
+}

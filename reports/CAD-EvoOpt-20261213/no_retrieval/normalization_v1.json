@@ -1,0 +1,168 @@
+{
+  "arms": {
+    "adaptive_calibrated": {
+      "ci": [
+        0.0024121003589495007,
+        0.006250270352465355
+      ],
+      "delta": 0.004212468968294681,
+      "drop_08": 23,
+      "excess": 21,
+      "high_hurt": 12,
+      "losses": 148,
+      "short": 15,
+      "soft": 0.8001651880069321,
+      "vis_loss_subset": 0.5222100356782053,
+      "wins": 234,
+      "worst38": 0.38792478688028137
+    },
+    "adaptive_direct": {
+      "ci": [
+        0,
+        0
+      ],
+      "delta": 0,
+      "drop_08": 29,
+      "excess": 23,
+      "high_hurt": 16,
+      "losses": 0,
+      "short": 20,
+      "soft": 0.7959527190386374,
+      "vis_loss_subset": 0.4830369202911056,
+      "wins": 0,
+      "worst38": 0.3814677618837326
+    },
+    "continued_calibrated": {
+      "ci": [
+        0.0015011493011097131,
+        0.004086642685181639
+      ],
+      "delta": 0.0027366100322490303,
+      "drop_08": 7,
+      "excess": 29,
+      "high_hurt": 1,
+      "losses": 139,
+      "short": 13,
+      "soft": 0.8111555857549259,
+      "vis_loss_subset": 0.5773800759958052,
+      "wins": 243,
+      "worst38": 0.37241151348294693
+    },
+    "continued_direct": {
+      "ci": [
+        0,
+        0
+      ],
+      "delta": 0,
+      "drop_08": 11,
+      "excess": 28,
+      "high_hurt": 2,
+      "losses": 0,
+      "short": 14,
+      "soft": 0.808418975722677,
+      "vis_loss_subset": 0.5557275873005493,
+      "wins": 0,
+      "worst38": 0.3699672308378704
+    },
+    "continued_swap": {
+      "ci": [
+        -0.005948748229300401,
+        0.00448941413873106
+      ],
+      "delta": -0.0008733174603602883,
+      "drop_08": 8,
+      "excess": 31,
+      "high_hurt": 2,
+      "losses": 253,
+      "short": 5,
+      "soft": 0.8075456582623165,
+      "vis_loss_subset": 0.7421238205404255,
+      "wins": 129,
+      "worst38": 0.3542573420752512
+    },
+    "original_calibrated": {
+      "ci": [
+        -0.0017306736213969461,
+        0.00232032626952308
+      ],
+      "delta": 0.0003691873340212069,
+      "drop_08": 4,
+      "excess": 33,
+      "high_hurt": 1,
+      "losses": 153,
+      "short": 11,
+      "soft": 0.8100984099650897,
+      "vis_loss_subset": 0.6532836508428067,
+      "wins": 229,
+      "worst38": 0.3785830587252215
+    },
+    "original_direct": {
+      "ci": [
+        0,
+        0
+      ],
+      "delta": 0,
+      "drop_08": 0,
+      "excess": 33,
+      "high_hurt": 0,
+      "losses": 0,
+      "short": 8,
+      "soft": 0.8097292226310685,
+      "vis_loss_subset": 0.7215288404875106,
+      "wins": 0,
+      "worst38": 0.37160520100074057
+    },
+    "original_swap": {
+      "ci": [
+        -0.0156036033339523,
+        -0.006946797880105504
+      ],
+      "delta": -0.01106318984787834,
+      "drop_08": 16,
+      "excess": 31,
+      "high_hurt": 5,
+      "losses": 272,
+      "short": 15,
+      "soft": 0.7986660327831901,
+      "vis_loss_subset": 0.5489120545451736,
+      "wins": 110,
+      "worst38": 0.372819562965212
+    },
+    "visibility_calibrated": {
+      "ci": [
+        0.0016428525001273874,
+        0.00434281097954793
+      ],
+      "delta": 0.0029555239847520905,
+      "drop_08": 6,
+      "excess": 29,
+      "high_hurt": 1,
+      "losses": 145,
+      "short": 11,
+      "soft": 0.8131412287261813,
+      "vis_loss_subset": 0.5771469049769195,
+      "wins": 237,
+      "worst38": 0.373628549668249
+    },
+    "visibility_direct": {
+      "ci": [
+        0,
+        0
+      ],
+      "delta": 0,
+      "drop_08": 10,
+      "excess": 27,
+      "high_hurt": 2,
+      "losses": 0,
+      "short": 14,
+      "soft": 0.8101857047414294,
+      "vis_loss_subset": 0.550108125718751,
+      "wins": 0,
+      "worst38": 0.3707560222462499
+    }
+  },
+  "cases": "41449df377699aee2f41cf4945d2e5df1a346268a5bca7937e7ffbbc5266dcdf",
+  "n": 382,
+  "primary_pass": false,
+  "seal": "59c463d79ea1689df2f1790103573cb9bf128bbb2185d3efc7d4bab80134befd"
+}

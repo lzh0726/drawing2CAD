@@ -1,0 +1,233 @@
+{
+  "source": "d3cb9f60effd7fb3fa350595a39084d8f8c392b3f9e5422816bbdf0261626d6e",
+  "scope": "Dev60 selected and oracle changes relative to original candidate pool",
+  "samples": [
+    {
+      "id": "07f0814c",
+      "old_choice": "p64_extrude0",
+      "choice": "sections0",
+      "best_norm_candidate": "sections0",
+      "candidates": {
+        "p64_extrude0": {
+          "visual_delta": 0.3793933704572623,
+          "registered_delta": 0.4418244362070426,
+          "material_delta": 0.5401306748390198,
+          "rank": 0.5414325729089682,
+          "eligible": true
+        },
+        "sections0": {
+          "visual_delta": 0.39571972295184965,
+          "registered_delta": 0.4517155595009533,
+          "material_delta": 0.5541280508041382,
+          "rank": 0.5619581381930912,
+          "eligible": true
+        }
+      }
+    },
+    {
+      "id": "198dd5c0",
+      "old_choice": "p64_extrude0",
+      "choice": "sections1",
+      "best_norm_candidate": "sections1",
+      "candidates": {
+        "p64_extrude0": {
+          "visual_delta": 0.6540519331839575,
+          "registered_delta": 0.7504718008629713,
+          "material_delta": 0.8316744174808264,
+          "rank": 0.9035542584282054,
+          "eligible": true
+        },
+        "sections1": {
+          "visual_delta": 0.6666938284138825,
+          "registered_delta": 0.7621308783317572,
+          "material_delta": 0.8475622739642859,
+          "rank": 0.9209625106031682,
+          "eligible": true
+        }
+      }
+    },
+    {
+      "id": "2556b0f0",
+      "old_choice": "anchor",
+      "choice": "anchor",
+      "best_norm_candidate": "sections0",
+      "candidates": {
+        "anchor": {
+          "visual_delta": 0,
+          "registered_delta": 0,
+          "material_delta": 0,
+          "rank": 0,
+          "eligible": false
+        },
+        "sections0": {
+          "visual_delta": -0.024563595306459796,
+          "registered_delta": 0.0025938608954758635,
+          "material_delta": 0.04927939176559448,
+          "rank": -0.009779777776781452,
+          "eligible": false
+        }
+      }
+    },
+    {
+      "id": "25f2db52",
+      "old_choice": "p64_extrude0",
+      "choice": "p32_extrude0",
+      "best_norm_candidate": "anchor",
+      "candidates": {
+        "p64_extrude0": {
+          "visual_delta": 0.03858919473317157,
+          "registered_delta": 0.027210258737874082,
+          "material_delta": 0.08127069473266602,
+          "rank": 0.06297040315297138,
+          "eligible": true
+        },
+        "p32_extrude0": {
+          "visual_delta": 0.042139553487833714,
+          "registered_delta": 0.03207506850495012,
+          "material_delta": 0.0801892876625061,
+          "rank": 0.06619633978658554,
+          "eligible": true
+        },
+        "anchor": {
+          "visual_delta": 0,
+          "registered_delta": 0,
+          "material_delta": 0,
+          "rank": 0,
+          "eligible": false
+        }
+      }
+    },
+    {
+      "id": "3a5c9d93",
+      "old_choice": "p64_extrude0",
+      "choice": "p64_extrude0",
+      "best_norm_candidate": "sections1",
+      "candidates": {
+        "p64_extrude0": {
+          "visual_delta": 0.03509359856665051,
+          "registered_delta": 0.018052882830796202,
+          "material_delta": 0.05167597532272339,
+          "rank": 0.05059639116346752,
+          "eligible": true
+        },
+        "sections1": {
+          "visual_delta": -0.1088738806827545,
+          "registered_delta": -0.07787424891781802,
+          "material_delta": -0.17172741889953613,
+          "rank": -0.16039210635261533,
+          "eligible": false
+        }
+      }
+    },
+    {
+      "id": "3f7d09b8",
+      "old_choice": "anchor",
+      "choice": "anchor",
+      "best_norm_candidate": "sections1",
+      "candidates": {
+        "anchor": {
+          "visual_delta": 0,
+          "registered_delta": 0,
+          "material_delta": 0,
+          "rank": 0,
+          "eligible": false
+        },
+        "sections1": {
+          "visual_delta": -0.09210666842982551,
+          "registered_delta": -0.04354488049262206,
+          "material_delta": -0.036522090435028076,
+          "rank": -0.10306329556033393,
+          "eligible": false
+        }
+      }
+    },
+    {
+      "id": "52e6c762",
+      "old_choice": "p64_extrude0",
+      "choice": "p64_extrude0",
+      "best_norm_candidate": "sections0",
+      "candidates": {
+        "p64_extrude0": {
+          "visual_delta": 0.03683020966047712,
+          "registered_delta": 0.00274844211326708,
+          "material_delta": 0.029745757579803467,
+          "rank": 0.04575393693441816,
+          "eligible": true
+        },
+        "sections0": {
+          "visual_delta": 0.03236809155781084,
+          "registered_delta": -0.005241796214406458,
+          "material_delta": 0.03995472192764282,
+          "rank": 0.044354508136103685,
+          "eligible": true
+        }
+      }
+    },
+    {
+      "id": "5f304d58",
+      "old_choice": "anchor",
+      "choice": "anchor",
+      "best_norm_candidate": "sections0",
+      "candidates": {
+        "anchor": {
+          "visual_delta": 0,
+          "registered_delta": 0,
+          "material_delta": 0,
+          "rank": 0,
+          "eligible": false
+        },
+        "sections0": {
+          "visual_delta": -0.06548069578378479,
+          "registered_delta": -0.016589716374106445,
+          "material_delta": 0.06432551145553589,
+          "rank": -0.04618304234712403,
+          "eligible": false
+        }
+      }
+    },
+    {
+      "id": "8903649c",
+      "old_choice": "anchor",
+      "choice": "anchor",
+      "best_norm_candidate": "sections0",
+      "candidates": {
+        "anchor": {
+          "visual_delta": 0,
+          "registered_delta": 0,
+          "material_delta": 0,
+          "rank": 0,
+          "eligible": false
+        },
+        "sections0": {
+          "visual_delta": -0.0096616334821088,
+          "registered_delta": 0.015348825701747781,
+          "material_delta": 0.05784249305725098,
+          "rank": 0.007691114435066492,
+          "eligible": false
+        }
+      }
+    },
+    {
+      "id": "ad64bf8f",
+      "old_choice": "extra_layers0",
+      "choice": "p64_spin1",
+      "best_norm_candidate": "extra_layers0",
+      "candidates": {
+        "extra_layers0": {
+          "visual_delta": 0.04855225037343658,
+          "registered_delta": 0.01768420700747142,
+          "material_delta": 0.16068130731582642,
+          "rank": 0.0967566425681845,
+          "eligible": true
+        },
+        "p64_spin1": {
+          "visual_delta": 0.0510510767688368,
+          "registered_delta": 0.033829848018788855,
+          "material_delta": 0.15243184566497803,
+          "rank": 0.09678063046833021,
+          "eligible": true
+        }
+      }
+    }
+  ]
+}

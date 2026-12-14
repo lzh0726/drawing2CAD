@@ -1,0 +1,19 @@
+{
+  "clipped": 0,
+  "depth": "f13058a7f87895a97289726936ce123d3525910b8c44f98a4d621288e8d53cef",
+  "elapsed": 989.5274810791016,
+  "mean": 0.9843435100313654,
+  "n": 9223,
+  "n_lt_90": 18,
+  "passed": true,
+  "protocol": "88736f4c3f596399b73d91294fd947f66fb5b52f6577d33e70ac927b067455e2",
+  "quantiles": [
+    0.44743758212877793,
+    0.9341170876580343,
+    0.9880560131795717,
+    0.9995139723049801,
+    1
+  ],
+  "unit": "offset box 8 analytic views and all 16 transforms passed",
+  "weights": null
+}

@@ -1,0 +1,92 @@
+{
+  "arms": {
+    "box": {
+      "ci95": [
+        -0.05489115650001061,
+        0.011117796889726377
+      ],
+      "delta": -0.016795823019746976,
+      "high_hurt": 3,
+      "iou_paper_normalized": 0.6903175907939766,
+      "iou_raw": 0.19620968153699697,
+      "iou_scale_aligned": 0.6730051931072519,
+      "iou_translation_aligned": 0.2927714968488681,
+      "losses": 4,
+      "timeouts": 0,
+      "valid_single": 1,
+      "wins": 5
+    },
+    "center": {
+      "ci95": [
+        -0.05385479847858849,
+        0.015382716123838796
+      ],
+      "delta": -0.014556121002396382,
+      "high_hurt": 3,
+      "iou_paper_normalized": 0.6925572928113272,
+      "iou_raw": 0.20075387155670965,
+      "iou_scale_aligned": 0.6747631286415708,
+      "iou_translation_aligned": 0.29796436543447563,
+      "losses": 7,
+      "timeouts": 0,
+      "valid_single": 1,
+      "wins": 8
+    },
+    "consensus": {
+      "ci95": [
+        -0.05341812355432406,
+        0.015214541133075602
+      ],
+      "delta": -0.014250059024925573,
+      "high_hurt": 3,
+      "iou_paper_normalized": 0.6928633547887981,
+      "iou_raw": 0.20134209120712337,
+      "iou_scale_aligned": 0.6769776974679382,
+      "iou_translation_aligned": 0.29745426750850334,
+      "losses": 5,
+      "timeouts": 0,
+      "valid_single": 1,
+      "wins": 7
+    },
+    "radius": {
+      "ci95": [
+        -0.0471111812619914,
+        0.024011640569036145
+      ],
+      "delta": -0.007076561189287468,
+      "high_hurt": 3,
+      "iou_paper_normalized": 0.7000368526244362,
+      "iou_raw": 0.19802333006581482,
+      "iou_scale_aligned": 0.6836081279044058,
+      "iou_translation_aligned": 0.2956942769821914,
+      "losses": 9,
+      "timeouts": 0,
+      "valid_single": 1,
+      "wins": 12
+    },
+    "union": {
+      "ci95": [
+        0,
+        0
+      ],
+      "delta": 0,
+      "high_hurt": 0,
+      "iou_paper_normalized": 0.7071134138137236,
+      "iou_raw": 0.21273000925998678,
+      "iou_scale_aligned": 0.6768377161211525,
+      "iou_translation_aligned": 0.29125017199145037,
+      "losses": 0,
+      "timeouts": 0,
+      "valid_single": 1,
+      "wins": 0
+    }
+  },
+  "choices": "ee2bdc16945cb6366c299616ebd530e783daad6b955eba756135c6f5b834fd6a",
+  "n": 60,
+  "oracle": 0.748765853069411,
+  "primary_pass": false,
+  "programs": 559,
+  "scoring": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+  "seal": "76dc71ca27191820eea0fdff06311f7892daad2ee224bb9ea29c1db13ae31c79",
+  "unusable": 2
+}
