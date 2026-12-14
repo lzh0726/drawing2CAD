@@ -1,0 +1,17 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/confirm512/neighbors/report.json",
+  "sha256": "06757213cb8e84ee68038a8e7d671d6b1c6ac44016dacf9670bda88f7cb7fa80",
+  "data": {
+    "counts": {
+      "added": 624,
+      "extra_valid": 617,
+      "old": 1536,
+      "old_valid": 1518
+    },
+    "n": 512,
+    "protocol": "eb42c0bececede9189e1df18d193ede48ddea32daafc2b61dcd6d47aa7c341af",
+    "ready": 512,
+    "seal": "f64b6b3a198e61c16bcdd56fef88b67c46ec68d18d48e06c0d8019caf61ee9ce",
+    "status": "completed"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/material_retry/report.json",
+  "sha256": "6621d091e29a2f3201f9e9d741f90b9abf06a1c7bcf1a487b94062c14c252a16",
+  "data": {
+    "cache": "859db83c0f20f425af4195e00b19e1666f0d172e4f8cdff691344450e6bdce97",
+    "controls": {
+      "count": 60,
+      "median": 0.9781114548529616
+    },
+    "coverage": 0.9660613650594866,
+    "distinct_missing": 228,
+    "missing_peers": 321,
+    "missing_queries": 122,
+    "n": 7985,
+    "new": 7714,
+    "old": 7575,
+    "passed": true,
+    "protocol": "9891beb6a68e0225fad8590d911152b90c172fe03a33cdebf5b65ff092b22c5e",
+    "recovered": {
+      "mass": 88,
+      "odd": 1
+    },
+    "rejected": {
+      "mass": 329,
+      "odd": 18,
+      "reprojection": 18
+    },
+    "status": "completed"
+  }
+}

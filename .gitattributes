@@ -1,2 +1,13 @@
 *.sh text eol=lf
 /server-snapshot/** -text
+
+# Preserve the exact source and measurement bytes used by the CAD-EvoOpt audits.
+/experiments/cad-evoopt-v1/** -text
+/experiments/vllm_rft/** -text
+/experiments/sim_sft_v1/** -text
+/reports/CAD-EvoOpt-20261213/** -text
+/experiments/zerotocad-renders-100k-fullvit-20261201/cad_runtime/*.py text eol=lf
+/experiments/cad-rsi-20261206/archive/gen_014/cad_harness.py text eol=lf
+/experiments/dimension-pilot-20261212/zero_witness.py text eol=lf
+/experiments/selector-audit-20261212/*.py text eol=lf
+/reports/sim-sft-v1-20261212/ceiling/blind_eightview.py text eol=lf

@@ -1,0 +1,338 @@
+{
+  "n": 21,
+  "means": {
+    "before": 0.574313683133365,
+    "after": 0.574313683133365
+  },
+  "cases": [
+    {
+      "id": "017147fe-fbd1-d03b-8fb1-a44f97184c6f",
+      "original": 2,
+      "accepted": false,
+      "before_sil": 0.9565373237388611,
+      "before_j": 0.9355608992898334,
+      "pose": {
+        "z_deg": 0,
+        "mirror_x": false,
+        "mirror_z": false,
+        "sil": 0.9565373237388611
+      },
+      "before": 0.847774885629745,
+      "after": 0.847774885629745
+    },
+    {
+      "id": "198dd5c0-5b52-b4b4-c239-1d41d67239ce",
+      "original": 4,
+      "accepted": true,
+      "before_sil": 0.17766493534498473,
+      "before_j": 0.5128045771622954,
+      "pose": {
+        "z_deg": 270,
+        "mirror_x": true,
+        "mirror_z": false,
+        "sil": 0.5553930385788639
+      },
+      "valid": true,
+      "after_sil": 0.5553182080593297,
+      "after_j": 0.7119865000529992,
+      "code_sha256": "e300f370cf7e33ec53c9ef213c0193e92a2f0e36e59fd7430ce0d47a3cbe3760",
+      "before": 0.21464289630443772,
+      "after": 0.21464289630443742
+    },
+    {
+      "id": "203a1f35-e02a-5ae1-c524-1a7589d3481c",
+      "original": 2,
+      "accepted": true,
+      "before_sil": 0.7114108133423862,
+      "before_j": 0.6656105240556663,
+      "pose": {
+        "z_deg": 180,
+        "mirror_x": true,
+        "mirror_z": true,
+        "sil": 0.7934199326917015
+      },
+      "valid": true,
+      "after_sil": 0.793380829326918,
+      "after_j": 0.7115251785443231,
+      "code_sha256": "edceb59a7f68805351e315d9b390b7df912a65ab2c182ce8927fb4608b276166",
+      "before": 0.6918811475966102,
+      "after": 0.6918811475966115
+    },
+    {
+      "id": "2249a9d5-5fb1-7ee5-2bb0-40d8eac5a1e1",
+      "original": 5,
+      "accepted": false,
+      "before_sil": 0.7988939540198057,
+      "before_j": 0.8174188893552031,
+      "pose": {
+        "z_deg": 0,
+        "mirror_x": false,
+        "mirror_z": true,
+        "sil": 0.7988939540198058
+      },
+      "before": 0.36560819401158445,
+      "after": 0.36560819401158445
+    },
+    {
+      "id": "2556b0f0-9b81-2e13-a7d3-3b7c8c06142e",
+      "original": 2,
+      "accepted": false,
+      "before_sil": 0.9561838251858527,
+      "before_j": 0.9553964663521133,
+      "pose": {
+        "z_deg": 0,
+        "mirror_x": false,
+        "mirror_z": false,
+        "sil": 0.9561838251858527
+      },
+      "before": 0.4954175310233963,
+      "after": 0.4954175310233963
+    },
+    {
+      "id": "2be0a1b2-bcf5-cb3d-be02-5517ac4ea835",
+      "original": 2,
+      "accepted": true,
+      "before_sil": 0.2049545283507764,
+      "before_j": 0.4298111289157426,
+      "pose": {
+        "z_deg": 270,
+        "mirror_x": false,
+        "mirror_z": true,
+        "sil": 0.6829622382538147
+      },
+      "valid": true,
+      "after_sil": 0.6829465826210723,
+      "after_j": 0.7649303258117248,
+      "code_sha256": "acf7dea7f53c8ccf58fa7bfea6ac14e9b2e044eead1c57f5950333e325cbf542",
+      "before": 0.1287094153685742,
+      "after": 0.12870941536857416
+    },
+    {
+      "id": "44bb80b3-a129-4019-c4ae-d876da3a4799",
+      "original": 0,
+      "accepted": false,
+      "before_sil": 0.9830846932898477,
+      "before_j": 0.931831535600502,
+      "pose": {
+        "z_deg": 270,
+        "mirror_x": true,
+        "mirror_z": false,
+        "sil": 0.9832502028219652
+      },
+      "before": 0.9533918826712311,
+      "after": 0.9533918826712311
+    },
+    {
+      "id": "6e75283c-f9bb-7522-4858-a8665fa37b63",
+      "original": 3,
+      "accepted": false,
+      "before_sil": 0.9471487864360588,
+      "before_j": 0.9145301914217686,
+      "pose": {
+        "z_deg": 180,
+        "mirror_x": false,
+        "mirror_z": false,
+        "sil": 0.9471487916439739
+      },
+      "before": 0.595860520020636,
+      "after": 0.595860520020636
+    },
+    {
+      "id": "715ff406-e0ac-afd0-e63b-e7e25d24c3cf",
+      "original": 1,
+      "accepted": false,
+      "before_sil": 0.8452128948487738,
+      "before_j": 0.8315513117425064,
+      "pose": {
+        "z_deg": 0,
+        "mirror_x": false,
+        "mirror_z": false,
+        "sil": 0.8452128948487738
+      },
+      "before": 0.717546975674464,
+      "after": 0.717546975674464
+    },
+    {
+      "id": "8011c0fe-de56-1b38-d5b0-099b5222ca58",
+      "original": 0,
+      "accepted": false,
+      "before_sil": 0.9525549986076302,
+      "before_j": 0.9627892182303681,
+      "pose": {
+        "z_deg": 0,
+        "mirror_x": false,
+        "mirror_z": false,
+        "sil": 0.9525549986076302
+      },
+      "before": 0.7385400387015802,
+      "after": 0.7385400387015802
+    },
+    {
+      "id": "8903649c-c28b-9008-c558-78b29b238b60",
+      "original": 5,
+      "accepted": false,
+      "before_sil": 0.9825358562201821,
+      "before_j": 0.9495926121080142,
+      "pose": {
+        "z_deg": 0,
+        "mirror_x": true,
+        "mirror_z": true,
+        "sil": 0.9838572329744121
+      },
+      "before": 0.7798552029804637,
+      "after": 0.7798552029804637
+    },
+    {
+      "id": "8d3decf5-ca02-802f-1950-40b0406be6c1",
+      "original": 3,
+      "accepted": false,
+      "before_sil": 0.9058773775707172,
+      "before_j": 0.8508232337116141,
+      "pose": {
+        "z_deg": 0,
+        "mirror_x": false,
+        "mirror_z": false,
+        "sil": 0.9058773775707172
+      },
+      "before": 0.7589442069585289,
+      "after": 0.7589442069585289
+    },
+    {
+      "id": "9d92e846-330c-217f-ad54-abd21ca6a1ed",
+      "original": 3,
+      "accepted": false,
+      "before_sil": 0.9244419901567937,
+      "before_j": 0.954433108507271,
+      "pose": {
+        "z_deg": 0,
+        "mirror_x": false,
+        "mirror_z": false,
+        "sil": 0.9244419901567937
+      },
+      "before": 0.7403875142998753,
+      "after": 0.7403875142998753
+    },
+    {
+      "id": "a0b711b5-640a-a9a6-2d57-904f8357d6a1",
+      "original": 4,
+      "accepted": false,
+      "before_sil": 0.6073110566764408,
+      "before_j": 0.7092388834639775,
+      "pose": {
+        "z_deg": 270,
+        "mirror_x": true,
+        "mirror_z": true,
+        "sil": 0.6130842095407463
+      },
+      "before": 0.39820600310620574,
+      "after": 0.39820600310620574
+    },
+    {
+      "id": "a3774146-7751-8b0d-280f-8556b4a8f5fc",
+      "original": 5,
+      "accepted": false,
+      "before_sil": 0.9818930744281326,
+      "before_j": 0.9247180170260905,
+      "pose": {
+        "z_deg": 0,
+        "mirror_x": false,
+        "mirror_z": false,
+        "sil": 0.9818930744281326
+      },
+      "before": 0.49659857924620454,
+      "after": 0.49659857924620454
+    },
+    {
+      "id": "a49f3c0d-e63e-051f-a9f1-cb468d95ec7c",
+      "original": 5,
+      "accepted": false,
+      "before_sil": 0.9667648857284207,
+      "before_j": 0.9069098174526671,
+      "pose": {
+        "z_deg": 0,
+        "mirror_x": true,
+        "mirror_z": true,
+        "sil": 0.9668628692920005
+      },
+      "before": 0.21665640339651324,
+      "after": 0.21665640339651324
+    },
+    {
+      "id": "b3401b24-cb51-41be-0c3e-bfd9b022807f",
+      "original": 1,
+      "accepted": false,
+      "before_sil": 0.9583353728504833,
+      "before_j": 0.9391904381107705,
+      "pose": {
+        "z_deg": 0,
+        "mirror_x": false,
+        "mirror_z": false,
+        "sil": 0.9583353728504833
+      },
+      "before": 0.8453614894002363,
+      "after": 0.8453614894002363
+    },
+    {
+      "id": "d5b4b173-3b6f-4db9-f031-bf20ce18d435",
+      "original": 2,
+      "accepted": false,
+      "before_sil": 0.9484419376626868,
+      "before_j": 0.9235859821586554,
+      "pose": {
+        "z_deg": 0,
+        "mirror_x": false,
+        "mirror_z": false,
+        "sil": 0.9484419376626868
+      },
+      "before": 0.11124608662783386,
+      "after": 0.11124608662783386
+    },
+    {
+      "id": "d6968646-cbbf-2340-667b-2517e0db7a9a",
+      "original": 1,
+      "accepted": false,
+      "before_sil": 0.8827836574762853,
+      "before_j": 0.8752738518822236,
+      "pose": {
+        "z_deg": 0,
+        "mirror_x": false,
+        "mirror_z": false,
+        "sil": 0.8827836574762853
+      },
+      "before": 0.6204118909214033,
+      "after": 0.6204118909214033
+    },
+    {
+      "id": "ece63f2b-836d-dcb0-0dd6-0ae37ee83975",
+      "original": 4,
+      "accepted": false,
+      "before_sil": 0.8724212199725727,
+      "before_j": 0.8850093052476805,
+      "pose": {
+        "z_deg": 0,
+        "mirror_x": false,
+        "mirror_z": false,
+        "sil": 0.8724212199725727
+      },
+      "before": 0.5605413217427886,
+      "after": 0.5605413217427886
+    },
+    {
+      "id": "fb4319c2-3216-683a-77bb-bedbc842a7dc",
+      "original": 1,
+      "accepted": false,
+      "before_sil": 0.8979392399843422,
+      "before_j": 0.8934748796566667,
+      "pose": {
+        "z_deg": 0,
+        "mirror_x": false,
+        "mirror_z": false,
+        "sil": 0.8979392399843422
+      },
+      "before": 0.7830051601183513,
+      "after": 0.7830051601183513
+    }
+  ],
+  "protocol": "8ae6940fba233d3c9f91e6cf2a209fe1ee65223fa36f6fec53c438366853c114",
+  "scope": "Exploratory Dev-Evolve. Six complete at K6 audit, A winner only. 16 poses screened, 1 rerender at most."
+}

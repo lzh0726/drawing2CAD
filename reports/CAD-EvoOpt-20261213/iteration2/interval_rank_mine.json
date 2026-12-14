@@ -1,0 +1,82 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/interval_rank_mine/report.json",
+  "sha256": "cdc36f70813f1b85d9823afbbb39ea6bd2c8c5cba03e3d2d35e47b44ce8472e0",
+  "data": {
+    "n": 200,
+    "methods": {
+      "current": {
+        "mean": {
+          "iou_paper_normalized": 0.6701847721385235,
+          "iou_scale_aligned": 0.6067619901835601,
+          "iou_raw": 0.4321025181145511,
+          "iou_translation_aligned": 0.5577282056014357,
+          "valid_single": 1
+        },
+        "gain": 0,
+        "hurt": 0,
+        "delta": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "changes": 0
+      },
+      "learned": {
+        "mean": {
+          "iou_paper_normalized": 0.6727700191022575,
+          "iou_scale_aligned": 0.6035380471936316,
+          "iou_raw": 0.43334977294747223,
+          "iou_translation_aligned": 0.5477029590090831,
+          "valid_single": 1
+        },
+        "gain": 52,
+        "hurt": 44,
+        "delta": 0.002585246963734251,
+        "ci95": [
+          -0.021662491484585787,
+          0.02665644630932474
+        ],
+        "changes": 97
+      },
+      "first": {
+        "mean": {
+          "iou_paper_normalized": 0.6582461512241526,
+          "iou_scale_aligned": 0.5868767648719128,
+          "iou_raw": 0.44454326093765567,
+          "iou_translation_aligned": 0.545175457662911,
+          "valid_single": 1
+        },
+        "gain": 39,
+        "hurt": 40,
+        "delta": -0.011938620914370802,
+        "ci95": [
+          -0.03255191499463075,
+          0.007592197523203875
+        ],
+        "changes": 80
+      },
+      "oracle": {
+        "mean": {
+          "iou_paper_normalized": 0.759634543929766,
+          "iou_scale_aligned": 0.6923292313062768,
+          "iou_raw": 0.4991718686557205,
+          "iou_translation_aligned": 0.6094439469011593,
+          "valid_single": 1
+        },
+        "gain": 110,
+        "hurt": 0,
+        "delta": 0.08944977179124265,
+        "ci95": [
+          0.06891942569432795,
+          0.11171898489423199
+        ],
+        "changes": 110
+      }
+    },
+    "advance": false,
+    "scorer": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+    "timeouts": 0,
+    "protocol": "366c0c44e614f58c5a7389880754c1144e0021df31cf551b88d21a9d3aeb2136",
+    "seal": "f112e71810dfaac29e44ee7f981fbc1ef29f792a70f8ec23cd8169327f02299d"
+  }
+}

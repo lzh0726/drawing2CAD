@@ -1,0 +1,80 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/partial_overlap/report.json",
+  "sha256": "6b93a1be5fb3b18faa7de5cd4f9456ad5c6eecdaad4e110bf9dfeedbc1e98613",
+  "data": {
+    "all": {
+      "added_missing": -0.019017678409736158,
+      "median_excess": 0.1775852715462578,
+      "median_missing": 0.11326386592430014,
+      "over_half": 0.12981839421193542,
+      "paired": {
+        "ci95": [
+          0.16681226271697058,
+          0.1891915976722972
+        ],
+        "delta": 0.1779652972833544,
+        "gains": 360,
+        "large_losses": 0,
+        "losses": 24,
+        "n": 384,
+        "new": 0.6616932629321398,
+        "old": 0.4837279656487854,
+        "sum_losses": -0.5131883599800969
+      }
+    },
+    "fit": {
+      "loss": [
+        1.1263963779500568,
+        0.6527991880475187,
+        0.5801530863410352,
+        0.5505639142199849,
+        0.5354546259061571
+      ],
+      "protocol": "09c6c0384e637f993bbb00602e5d9caa55d71faf0a4a54e75be6f8680912bab2",
+      "weights": "de9dd222c6900ab12bae84bbb0983f98a619e52aafd63f559ab4981633a67d88"
+    },
+    "low": {
+      "added_missing": 0.023113267189813186,
+      "median_excess": 0.5150646706903057,
+      "median_missing": 0.17641013448616263,
+      "over_half": 0.09437631545677672,
+      "paired": {
+        "ci95": [
+          0.11845268372565962,
+          0.17286421586162426
+        ],
+        "delta": 0.145071170992682,
+        "gains": 93,
+        "large_losses": 0,
+        "losses": 19,
+        "n": 112,
+        "new": 0.4726526110409833,
+        "old": 0.32758144004830125,
+        "sum_losses": -0.38910550925900195
+      }
+    },
+    "other": {
+      "added_missing": -0.024326050580949776,
+      "median_excess": 0.1460210646268153,
+      "median_missing": 0.10089340491675572,
+      "over_half": 0.14441219134641248,
+      "paired": {
+        "ci95": [
+          0.18069406216216943,
+          0.2024556334506095
+        ],
+        "delta": 0.1915099375206901,
+        "gains": 267,
+        "large_losses": 0,
+        "losses": 5,
+        "n": 272,
+        "new": 0.7395335313579102,
+        "old": 0.5480235938372201,
+        "sum_losses": -0.12408285072109493
+      }
+    },
+    "passed": true,
+    "protocol": "09c6c0384e637f993bbb00602e5d9caa55d71faf0a4a54e75be6f8680912bab2",
+    "status": "completed"
+  }
+}

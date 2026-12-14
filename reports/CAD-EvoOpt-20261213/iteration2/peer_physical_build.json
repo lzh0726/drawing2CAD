@@ -1,0 +1,1159 @@
+{
+  "seal": "b76642564240a2445ec68ed6223e1adbbc47034f8771d066d3aa016f691e5841",
+  "protocol": "70ec3e1fb6b9f32855d0d59d4edca054652927a80869f396d0c6828d3e5bf716",
+  "n": 128,
+  "rows": [
+    {
+      "index": 0,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 1,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 2,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 2
+    },
+    {
+      "index": 3,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 2
+    },
+    {
+      "index": 4,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 2
+    },
+    {
+      "index": 5,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 2
+    },
+    {
+      "index": 6,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 2
+    },
+    {
+      "index": 7,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 2
+    },
+    {
+      "index": 8,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 9,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_volume",
+      "attempted": null,
+      "retained": 0,
+      "applied": 0
+    },
+    {
+      "index": 10,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 2
+    },
+    {
+      "index": 11,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 12,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 2
+    },
+    {
+      "index": 13,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 14,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 15,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 3
+    },
+    {
+      "index": 16,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 17,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 2
+    },
+    {
+      "index": 18,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 19,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 20,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 2
+    },
+    {
+      "index": 21,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 2
+    },
+    {
+      "index": 22,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_failed",
+      "attempted": null,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 23,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 24,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 25,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 26,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 2
+    },
+    {
+      "index": 27,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 28,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 29,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 30,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 2
+    },
+    {
+      "index": 31,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 32,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 2
+    },
+    {
+      "index": 33,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 34,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 35,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 36,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 37,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 38,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 2
+    },
+    {
+      "index": 39,
+      "group": "cut",
+      "planned": 0,
+      "status": "cut_only",
+      "attempted": null,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 40,
+      "group": "fill",
+      "planned": 0.021681761563958048,
+      "status": "intersection_or_fuse",
+      "attempted": null,
+      "retained": 0,
+      "applied": 0
+    },
+    {
+      "index": 41,
+      "group": "fill",
+      "planned": 0.03615139914811035,
+      "status": "merged",
+      "attempted": 0.04276561223036352,
+      "retained": 0.04276561223036352,
+      "applied": 0
+    },
+    {
+      "index": 42,
+      "group": "fill",
+      "planned": 0.07384375090388468,
+      "status": "merged",
+      "attempted": 0.07543715501634861,
+      "retained": 0.07543715501634861,
+      "applied": 0
+    },
+    {
+      "index": 43,
+      "group": "fill",
+      "planned": 0.08676425739554747,
+      "status": "added_volume",
+      "attempted": 0.10838874270609539,
+      "retained": 0,
+      "applied": 0
+    },
+    {
+      "index": 44,
+      "group": "fill",
+      "planned": 0.02926685061095781,
+      "status": "added_volume",
+      "attempted": 0.0848365630137494,
+      "retained": 0,
+      "applied": 0
+    },
+    {
+      "index": 45,
+      "group": "fill",
+      "planned": 0.169324457774039,
+      "status": "intersection_or_fuse",
+      "attempted": null,
+      "retained": 0,
+      "applied": 0
+    },
+    {
+      "index": 46,
+      "group": "fill",
+      "planned": 0.20850873264666375,
+      "status": "added_volume",
+      "attempted": 0.244463041344227,
+      "retained": 0,
+      "applied": 0
+    },
+    {
+      "index": 47,
+      "group": "fill",
+      "planned": 0.03621414673947165,
+      "status": "intersection_or_fuse",
+      "attempted": null,
+      "retained": 0,
+      "applied": 0
+    },
+    {
+      "index": 48,
+      "group": "fill",
+      "planned": 0.16923459244532826,
+      "status": "merged",
+      "attempted": 0.16574825776892493,
+      "retained": 0.16574825776892493,
+      "applied": 0
+    },
+    {
+      "index": 49,
+      "group": "fill",
+      "planned": 0.04264248298222831,
+      "status": "merged",
+      "attempted": 0.04515789749409948,
+      "retained": 0.04515789749409948,
+      "applied": 0
+    },
+    {
+      "index": 50,
+      "group": "fill",
+      "planned": 0.06544112887565509,
+      "status": "merged",
+      "attempted": 0.05703249685437382,
+      "retained": 0.05703249685437382,
+      "applied": 0
+    },
+    {
+      "index": 51,
+      "group": "fill",
+      "planned": 0.19982970919570334,
+      "status": "added_volume",
+      "attempted": 0.2448941371887487,
+      "retained": 0,
+      "applied": 0
+    },
+    {
+      "index": 52,
+      "group": "fill",
+      "planned": 0.019636536890824962,
+      "status": "merged",
+      "attempted": 0.02436514830988986,
+      "retained": 0.02436514830988986,
+      "applied": 0
+    },
+    {
+      "index": 53,
+      "group": "fill",
+      "planned": 0.03986489140253725,
+      "status": "merged",
+      "attempted": 0.020426105269782776,
+      "retained": 0.020426105269782776,
+      "applied": 0
+    },
+    {
+      "index": 54,
+      "group": "fill",
+      "planned": 0.05091486281418425,
+      "status": "merged",
+      "attempted": 0.05302956978145188,
+      "retained": 0.05302956978145188,
+      "applied": 0
+    },
+    {
+      "index": 55,
+      "group": "fill",
+      "planned": 0.023765835327275754,
+      "status": "merged",
+      "attempted": 0.03562826154643324,
+      "retained": 0.03562826154643324,
+      "applied": 0
+    },
+    {
+      "index": 56,
+      "group": "fill",
+      "planned": 0.06243278052925769,
+      "status": "merged",
+      "attempted": 0.06399229121946827,
+      "retained": 0.06399229121946827,
+      "applied": 0
+    },
+    {
+      "index": 57,
+      "group": "fill",
+      "planned": 0.021534037105881386,
+      "status": "merged",
+      "attempted": 0.009078284416086903,
+      "retained": 0.009078284416086903,
+      "applied": 0
+    },
+    {
+      "index": 58,
+      "group": "fill",
+      "planned": 0.021486620802557192,
+      "status": "added_volume",
+      "attempted": 0.11625634508904989,
+      "retained": 0,
+      "applied": 0
+    },
+    {
+      "index": 59,
+      "group": "fill",
+      "planned": 0.14458678970532896,
+      "status": "merged",
+      "attempted": 0.14156838667322216,
+      "retained": 0.14156838667322216,
+      "applied": 0
+    },
+    {
+      "index": 60,
+      "group": "fill",
+      "planned": 0.0775937995420117,
+      "status": "added_volume",
+      "attempted": 0.22718542815066733,
+      "retained": 0,
+      "applied": 0
+    },
+    {
+      "index": 61,
+      "group": "fill",
+      "planned": 0.20887584815697788,
+      "status": "merged",
+      "attempted": 0.19511362176193914,
+      "retained": 0.19511362176193914,
+      "applied": 0
+    },
+    {
+      "index": 62,
+      "group": "fill",
+      "planned": 0.014567186478662867,
+      "status": "merged",
+      "attempted": 0.009632268373324262,
+      "retained": 0.009632268373324262,
+      "applied": 0
+    },
+    {
+      "index": 63,
+      "group": "fill",
+      "planned": 0.012877477366725041,
+      "status": "merged",
+      "attempted": 0.013734000182967665,
+      "retained": 0.013734000182967665,
+      "applied": 0
+    },
+    {
+      "index": 64,
+      "group": "fill",
+      "planned": 0.17581139308943747,
+      "status": "added_volume",
+      "attempted": 0.2055446528955563,
+      "retained": 0,
+      "applied": 0
+    },
+    {
+      "index": 65,
+      "group": "fill",
+      "planned": 0.010456487519676252,
+      "status": "intersection_or_fuse",
+      "attempted": null,
+      "retained": 0,
+      "applied": 0
+    },
+    {
+      "index": 66,
+      "group": "fill",
+      "planned": 0.04578679587209843,
+      "status": "merged",
+      "attempted": 0.03704423782801498,
+      "retained": 0.03704423782801498,
+      "applied": 0
+    },
+    {
+      "index": 67,
+      "group": "fill",
+      "planned": 0.1687862779625645,
+      "status": "intersection_or_fuse",
+      "attempted": null,
+      "retained": 0,
+      "applied": 0
+    },
+    {
+      "index": 68,
+      "group": "fill",
+      "planned": 0.041560706241371904,
+      "status": "merged",
+      "attempted": 0.059285470805386535,
+      "retained": 0.059285470805386535,
+      "applied": 0
+    },
+    {
+      "index": 69,
+      "group": "fill",
+      "planned": 0.025959190987076494,
+      "status": "merged",
+      "attempted": 0.037208852633894826,
+      "retained": 0.037208852633894826,
+      "applied": 0
+    },
+    {
+      "index": 70,
+      "group": "fill",
+      "planned": 0.0764064808950812,
+      "status": "added_volume",
+      "attempted": 0.09802606117316555,
+      "retained": 0,
+      "applied": 0
+    },
+    {
+      "index": 71,
+      "group": "fill",
+      "planned": 0.12188786971171835,
+      "status": "baseline",
+      "attempted": null,
+      "retained": 0,
+      "applied": 0
+    },
+    {
+      "index": 72,
+      "group": "fill",
+      "planned": 0.17108944717697994,
+      "status": "merged",
+      "attempted": 0.18565276935971495,
+      "retained": 0.18565276935971495,
+      "applied": 0
+    },
+    {
+      "index": 73,
+      "group": "fill",
+      "planned": 0.010584740184654967,
+      "status": "merged",
+      "attempted": 0.011960188556770075,
+      "retained": 0.011960188556770075,
+      "applied": 0
+    },
+    {
+      "index": 74,
+      "group": "fill",
+      "planned": 0.16963560560939947,
+      "status": "merged",
+      "attempted": 0.17418279726947206,
+      "retained": 0.17418279726947206,
+      "applied": 0
+    },
+    {
+      "index": 75,
+      "group": "fill",
+      "planned": 0.02087696892294583,
+      "status": "merged",
+      "attempted": 0.01637442459323461,
+      "retained": 0.01637442459323461,
+      "applied": 0
+    },
+    {
+      "index": 76,
+      "group": "fill",
+      "planned": 0.11517454081808468,
+      "status": "merged",
+      "attempted": 0.12256436191221373,
+      "retained": 0.12256436191221373,
+      "applied": 0
+    },
+    {
+      "index": 77,
+      "group": "fill",
+      "planned": 0.10821443250543117,
+      "status": "added_volume",
+      "attempted": 0.12858235381836927,
+      "retained": 0,
+      "applied": 0
+    },
+    {
+      "index": 78,
+      "group": "fill",
+      "planned": 0.05690967243851308,
+      "status": "merged",
+      "attempted": 0.05566365499575152,
+      "retained": 0.05566365499575152,
+      "applied": 0
+    },
+    {
+      "index": 79,
+      "group": "fill",
+      "planned": 0.08136871241767683,
+      "status": "baseline",
+      "attempted": null,
+      "retained": 0,
+      "applied": 0
+    },
+    {
+      "index": 80,
+      "group": "fill",
+      "planned": 0.12868966445361565,
+      "status": "merged",
+      "attempted": 0.14415406576229842,
+      "retained": 0.14415406576229842,
+      "applied": 0
+    },
+    {
+      "index": 81,
+      "group": "fill",
+      "planned": 0.14892143696491497,
+      "status": "merged",
+      "attempted": 0.15813680220830129,
+      "retained": 0.15813680220830129,
+      "applied": 0
+    },
+    {
+      "index": 82,
+      "group": "fill",
+      "planned": 0.07594913681759488,
+      "status": "intersection_or_fuse",
+      "attempted": null,
+      "retained": 0,
+      "applied": 0
+    },
+    {
+      "index": 83,
+      "group": "fill",
+      "planned": 0.031628859882566494,
+      "status": "merged",
+      "attempted": 0.012048819107486716,
+      "retained": 0.012048819107486716,
+      "applied": 0
+    },
+    {
+      "index": 84,
+      "group": "fill",
+      "planned": 0.2857841571508422,
+      "status": "merged",
+      "attempted": 0.29132465127701895,
+      "retained": 0.29132465127701895,
+      "applied": 0
+    },
+    {
+      "index": 85,
+      "group": "fill",
+      "planned": 0.05039962646598384,
+      "status": "merged",
+      "attempted": 0.054120388992904285,
+      "retained": 0.054120388992904285,
+      "applied": 0
+    },
+    {
+      "index": 86,
+      "group": "fill",
+      "planned": 0.08708634602571362,
+      "status": "merged",
+      "attempted": 0.08578917399052222,
+      "retained": 0.08578917399052222,
+      "applied": 0
+    },
+    {
+      "index": 87,
+      "group": "fill",
+      "planned": 0.20594366347747095,
+      "status": "added_volume",
+      "attempted": 0.5550463045527845,
+      "retained": 0,
+      "applied": 0
+    },
+    {
+      "index": 88,
+      "group": "both",
+      "planned": 0.020533880903490922,
+      "status": "merged",
+      "attempted": 0.029542547664932025,
+      "retained": 0.029542547664932025,
+      "applied": 1
+    },
+    {
+      "index": 89,
+      "group": "both",
+      "planned": 0.0971925274263081,
+      "status": "merged",
+      "attempted": 0.11499009869394479,
+      "retained": 0.11499009869394479,
+      "applied": 3
+    },
+    {
+      "index": 90,
+      "group": "both",
+      "planned": 0.07628814407203603,
+      "status": "merged",
+      "attempted": 0.07625058280660067,
+      "retained": 0.07625058280660067,
+      "applied": 3
+    },
+    {
+      "index": 91,
+      "group": "both",
+      "planned": 0.007606241192550055,
+      "status": "merged",
+      "attempted": 0.008355713870106354,
+      "retained": 0.008355713870106354,
+      "applied": 3
+    },
+    {
+      "index": 92,
+      "group": "both",
+      "planned": 0.13117863051285156,
+      "status": "merged",
+      "attempted": 0.13916175454389357,
+      "retained": 0.13916175454389357,
+      "applied": 1
+    },
+    {
+      "index": 93,
+      "group": "both",
+      "planned": 0.08036604979743082,
+      "status": "intersection_or_fuse",
+      "attempted": null,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 94,
+      "group": "both",
+      "planned": 0.02748014130413587,
+      "status": "merged",
+      "attempted": 0.027133254368755057,
+      "retained": 0.027133254368755057,
+      "applied": 1
+    },
+    {
+      "index": 95,
+      "group": "both",
+      "planned": 0.1995849124706732,
+      "status": "merged",
+      "attempted": 0.21260148000830695,
+      "retained": 0.21260148000830695,
+      "applied": 1
+    },
+    {
+      "index": 96,
+      "group": "both",
+      "planned": 0.01289134438305715,
+      "status": "merged",
+      "attempted": 0.009887223020070435,
+      "retained": 0.009887223020070435,
+      "applied": 2
+    },
+    {
+      "index": 97,
+      "group": "both",
+      "planned": 0.036196854438880946,
+      "status": "merged",
+      "attempted": 0.038951557931529844,
+      "retained": 0.038951557931529844,
+      "applied": 1
+    },
+    {
+      "index": 98,
+      "group": "both",
+      "planned": 0.0139747205682648,
+      "status": "merged",
+      "attempted": 0.014481675838075811,
+      "retained": 0.014481675838075811,
+      "applied": 1
+    },
+    {
+      "index": 99,
+      "group": "both",
+      "planned": 0.008619239825092584,
+      "status": "added_volume",
+      "attempted": 0.037749910041882356,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 100,
+      "group": "both",
+      "planned": 0.002890490651640884,
+      "status": "merged",
+      "attempted": 0.005978092003183054,
+      "retained": 0.005978092003183054,
+      "applied": 1
+    },
+    {
+      "index": 101,
+      "group": "both",
+      "planned": 0.035864006659927374,
+      "status": "merged",
+      "attempted": 0.02569565496121819,
+      "retained": 0.02569565496121819,
+      "applied": 1
+    },
+    {
+      "index": 102,
+      "group": "both",
+      "planned": 0.25437138817927024,
+      "status": "added_volume",
+      "attempted": 0.3616892272208955,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 103,
+      "group": "both",
+      "planned": 0.20189777327935232,
+      "status": "added_volume",
+      "attempted": 0.2608902044355805,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 104,
+      "group": "both",
+      "planned": 0.12421142025234556,
+      "status": "baseline",
+      "attempted": null,
+      "retained": 0,
+      "applied": 0
+    },
+    {
+      "index": 105,
+      "group": "both",
+      "planned": 0.03226946178306452,
+      "status": "added_volume",
+      "attempted": 0.053621250800908654,
+      "retained": 0,
+      "applied": 2
+    },
+    {
+      "index": 106,
+      "group": "both",
+      "planned": 0.15497113534316895,
+      "status": "merged",
+      "attempted": 0.15399040914219117,
+      "retained": 0.15399040914219117,
+      "applied": 2
+    },
+    {
+      "index": 107,
+      "group": "both",
+      "planned": 0.04056626924020751,
+      "status": "merged",
+      "attempted": 0.05906704270258063,
+      "retained": 0.05906704270258063,
+      "applied": 1
+    },
+    {
+      "index": 108,
+      "group": "both",
+      "planned": 0.06534084364273045,
+      "status": "merged",
+      "attempted": 0.06433101271393624,
+      "retained": 0.06433101271393624,
+      "applied": 3
+    },
+    {
+      "index": 109,
+      "group": "both",
+      "planned": 0.021221639724632976,
+      "status": "added_volume",
+      "attempted": 0.10500698752750595,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 110,
+      "group": "both",
+      "planned": 0.009440720462569907,
+      "status": "merged",
+      "attempted": 0.011014128292788571,
+      "retained": 0.011014128292788571,
+      "applied": 1
+    },
+    {
+      "index": 111,
+      "group": "both",
+      "planned": 0.01787830280855665,
+      "status": "merged",
+      "attempted": 0.02365370309425898,
+      "retained": 0.02365370309425898,
+      "applied": 1
+    },
+    {
+      "index": 112,
+      "group": "both",
+      "planned": 0.17070991684420314,
+      "status": "added_volume",
+      "attempted": 0.2076406380811136,
+      "retained": 0,
+      "applied": 2
+    },
+    {
+      "index": 113,
+      "group": "both",
+      "planned": 0.17607440261824445,
+      "status": "merged",
+      "attempted": 0.17490551656496234,
+      "retained": 0.17490551656496234,
+      "applied": 1
+    },
+    {
+      "index": 114,
+      "group": "both",
+      "planned": 0.027319448201244288,
+      "status": "merged",
+      "attempted": 0.03227725950505229,
+      "retained": 0.03227725950505229,
+      "applied": 1
+    },
+    {
+      "index": 115,
+      "group": "both",
+      "planned": 0.0670401564144985,
+      "status": "intersection_or_fuse",
+      "attempted": null,
+      "retained": 0,
+      "applied": 2
+    },
+    {
+      "index": 116,
+      "group": "both",
+      "planned": 0.018682814627047985,
+      "status": "merged",
+      "attempted": 0.024878723483177385,
+      "retained": 0.024878723483177385,
+      "applied": 2
+    },
+    {
+      "index": 117,
+      "group": "both",
+      "planned": 0.021959508525285627,
+      "status": "merged",
+      "attempted": 0.03677006761730249,
+      "retained": 0.03677006761730249,
+      "applied": 1
+    },
+    {
+      "index": 118,
+      "group": "both",
+      "planned": 0.02085601079810175,
+      "status": "merged",
+      "attempted": 0.02113544362049993,
+      "retained": 0.02113544362049993,
+      "applied": 2
+    },
+    {
+      "index": 119,
+      "group": "both",
+      "planned": 0.08237440542125496,
+      "status": "merged",
+      "attempted": 0.08890208578893682,
+      "retained": 0.08890208578893682,
+      "applied": 2
+    },
+    {
+      "index": 120,
+      "group": "both",
+      "planned": 0.047814272211720237,
+      "status": "merged",
+      "attempted": 0.06699117084941382,
+      "retained": 0.06699117084941382,
+      "applied": 1
+    },
+    {
+      "index": 121,
+      "group": "both",
+      "planned": 0.01568153039073822,
+      "status": "added_volume",
+      "attempted": 0.04312556398430684,
+      "retained": 0,
+      "applied": 2
+    },
+    {
+      "index": 122,
+      "group": "both",
+      "planned": 0.01744594215108132,
+      "status": "added_volume",
+      "attempted": 0.12217304917666688,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 123,
+      "group": "both",
+      "planned": 0.13181997631267264,
+      "status": "added_volume",
+      "attempted": 0.20729298631628595,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 124,
+      "group": "both",
+      "planned": 0.2223860976626375,
+      "status": "added_volume",
+      "attempted": 0.24273598396431134,
+      "retained": 0,
+      "applied": 1
+    },
+    {
+      "index": 125,
+      "group": "both",
+      "planned": 0.022519052466503382,
+      "status": "merged",
+      "attempted": 0.014142164872246324,
+      "retained": 0.014142164872246324,
+      "applied": 1
+    },
+    {
+      "index": 126,
+      "group": "both",
+      "planned": 0.011762208067940625,
+      "status": "merged",
+      "attempted": 0.01927801110429415,
+      "retained": 0.01927801110429415,
+      "applied": 3
+    },
+    {
+      "index": 127,
+      "group": "both",
+      "planned": 0.0316327466079942,
+      "status": "merged",
+      "attempted": 0.03352164503809235,
+      "retained": 0.03352164503809235,
+      "applied": 1
+    }
+  ]
+}

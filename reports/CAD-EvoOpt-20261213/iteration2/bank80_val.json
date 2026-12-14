@@ -1,0 +1,62 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/bank80/val/report.json",
+  "sha256": "13e64fb458aa1c689250339a9f946612fc8a616ac81c8414e1e4c2e1c28a2df4",
+  "data": {
+    "n": 60,
+    "split": "val",
+    "methods": {
+      "base": {
+        "mean": {
+          "iou_paper_normalized": 0.6246654810153974,
+          "iou_scale_aligned": 0.5815262742632247,
+          "iou_raw": 0.2677386905083654,
+          "iou_translation_aligned": 0.27196572379359524,
+          "valid_single": 1
+        },
+        "count": {
+          "base": 60
+        },
+        "gain": 0,
+        "hurt": 0,
+        "delta": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "timeouts": 0
+      },
+      "three": {
+        "mean": {
+          "iou_paper_normalized": 0.7228062500297633,
+          "iou_scale_aligned": 0.6786644544034854,
+          "iou_raw": 0.39914872431904214,
+          "iou_translation_aligned": 0.4951790377397202,
+          "valid_single": 1
+        },
+        "count": {
+          "base": 15,
+          "joint": 4,
+          "neighbor0": 30,
+          "neighbor1": 8,
+          "neighbor2": 3
+        },
+        "gain": 36,
+        "hurt": 9,
+        "delta": 0.09814076901436578,
+        "ci95": [
+          0.04786575196069403,
+          0.14842537314983398
+        ],
+        "timeouts": 0
+      }
+    },
+    "pass_gate": true,
+    "exact_excluded": 0,
+    "train_checks": {
+      "no_valid_solid": 14,
+      "valid": 465
+    },
+    "seal": "5c9352fd7cff2863d47902d8d16efa8c6f438124c8443e5c16ee1229456a8358",
+    "protocol": "011931051cee719e8d27a51bedda4946987c7363219408a59a12faa1661ec0f0"
+  }
+}

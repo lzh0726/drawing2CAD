@@ -1,0 +1,39 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/axis_search/report.json",
+  "sha256": "1ea542845d50cdc88c7b61091f3cd91c18583c417f274cf0e0e81d531979d5cf",
+  "data": {
+    "advance": true,
+    "excluded": 0,
+    "methods": {
+      "1": {
+        "delta": 0,
+        "gain_ge_02": 0,
+        "gain_ge_05": 0,
+        "mean": 0.895630560318629
+      },
+      "4": {
+        "delta": 0.011451961596806844,
+        "gain_ge_02": 7,
+        "gain_ge_05": 3,
+        "mean": 0.9070825219154358
+      },
+      "8": {
+        "delta": 0.015101960301399231,
+        "gain_ge_02": 11,
+        "gain_ge_05": 5,
+        "mean": 0.9107325206200282
+      },
+      "24": {
+        "delta": 0.015876458088556925,
+        "gain_ge_02": 12,
+        "gain_ge_05": 5,
+        "mean": 0.9115070184071858
+      }
+    },
+    "metric": "image similarity only",
+    "n": 60,
+    "pool": 80698,
+    "protocol": "493e8752bce21392253686df03806f3f13a7cd970d5519a92c744be4c84de26b",
+    "seal": "4e23b9df45f1ef3e8b647a80f50991ddb8ca95630c79225a1792fb980dd71ece"
+  }
+}

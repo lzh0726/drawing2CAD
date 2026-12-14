@@ -1,0 +1,24 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/round_features_v3/report.json",
+  "sha256": "0cbfb355c21380b283a7e5246592cdf5df584cb4b054e62703707b52c489ef60",
+  "data": {
+    "bore": {
+      "any": 50,
+      "distorted": 50,
+      "over10": 9,
+      "over2": 19
+    },
+    "features": "88ef62c22d80ef85401e8b541c3c7dff7637a667f0f7a49e1dccfc5cf35c319d",
+    "measured": 93,
+    "n": 96,
+    "protocol": "e87d9f00b92dcf1b3bf8f9217928451ab2f2d12b2b7381a77bace1ba10739eff",
+    "round": {
+      "any": 55,
+      "distorted": 54,
+      "over10": 9,
+      "over2": 19
+    },
+    "status": "completed",
+    "thin": 80
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "training_ids": 850,
+  "images": 6800,
+  "training_manifest_verified": true,
+  "step_hashes_verified": true,
+  "eval_overlap": 0,
+  "historical_overlap_audit_sha": "183b4a68d1e5e027feae5dfb9845589fac39555e513242931d07f8c9c0df65f8",
+  "sealed_assets_accessed": false,
+  "previous_untruncated_valid_ge080": 61,
+  "previous_untruncated_valid_ge070": 131,
+  "prior_ge080_first480": 61,
+  "core_plus_anchor_min": 390,
+  "stage_d_source_sha": "56b5707118cc9ab0c12b620efea2a513e1f3c5c768f0b0b9ce05cd23d9b9aecd",
+  "source_order_sha": "74983b96855e4a47397e95fbf41e33f121814ef50591cde49f6ad493db2b8c70"
+}

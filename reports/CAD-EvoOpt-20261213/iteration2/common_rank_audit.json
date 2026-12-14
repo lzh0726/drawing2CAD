@@ -1,0 +1,85 @@
+{
+  "source": "7bf5082ef46183c0e7e3112c8035ff8bb46fc13bed9fdf981ee09c9ef19ecc1c",
+  "opportunities": {
+    "missed_by_reg": {
+      "n": 60,
+      "positive": 13,
+      "negative": 0,
+      "gain": 1.6008463051071657,
+      "low": 0,
+      "high": 0.4465441648694314
+    },
+    "old_to_best": {
+      "n": 60,
+      "positive": 16,
+      "negative": 0,
+      "gain": 0.9828711730900397,
+      "low": 0,
+      "high": 0.26600541551055024
+    },
+    "opportunity_conflict": {
+      "n": 8,
+      "positive": 8,
+      "negative": 0,
+      "gain": 0.31386213229451226,
+      "low": 0.0004280847845673508,
+      "high": 0.09417297052559642
+    },
+    "opportunity_hit": {
+      "n": 1,
+      "positive": 0,
+      "negative": 0,
+      "gain": 0,
+      "low": 0,
+      "high": 0
+    },
+    "opportunity_incumbent": {
+      "n": 5,
+      "positive": 5,
+      "negative": 0,
+      "gain": 0.29302731604394433,
+      "low": 0.005730913099023682,
+      "high": 0.09740821000321953
+    },
+    "opportunity_margin": {
+      "n": 2,
+      "positive": 2,
+      "negative": 0,
+      "gain": 0.2685332167166774,
+      "low": 0.002527801206127167,
+      "high": 0.26600541551055024
+    },
+    "remainder": {
+      "n": 60,
+      "positive": 19,
+      "negative": 0,
+      "gain": 1.1095323501408245,
+      "low": 0,
+      "high": 0.26600541551055024
+    },
+    "retrieval_to_retrieval": {
+      "n": 5,
+      "positive": 1,
+      "negative": 4,
+      "gain": -0.12666117705078478,
+      "low": -0.13178515046794387,
+      "high": 0.1074485080349058
+    },
+    "stable_loss": {
+      "n": 44,
+      "positive": 4,
+      "negative": 0,
+      "gain": 0.23410968508569058,
+      "low": 0,
+      "high": 0.13178515046794387
+    },
+    "swaps": {
+      "n": 5,
+      "positive": 1,
+      "negative": 4,
+      "gain": -0.12666117705078478,
+      "low": -0.13178515046794387,
+      "high": 0.1074485080349058
+    }
+  }
+}

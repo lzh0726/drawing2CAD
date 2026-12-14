@@ -1,0 +1,96 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/pose_stability/report.json",
+  "sha256": "95502f052945153c486e96bddafccc6cadc78cb8679773845a5270c6de5ac22f",
+  "data": {
+    "controls": {
+      "legacy": {
+        "maximum": 0.11313232902981474,
+        "median_max": 0.0020325705003765293,
+        "outside": 34,
+        "p90_max": 0.036790653366829976,
+        "pairs_over_1pct": 66,
+        "poses_over_1pct": 796
+      },
+      "native": {
+        "maximum": 0,
+        "median_max": 0,
+        "outside": 0,
+        "p90_max": 0,
+        "pairs_over_1pct": 0,
+        "poses_over_1pct": 0
+      },
+      "split": {
+        "maximum": 0.11286143403797744,
+        "median_max": 0.0014262750625333442,
+        "outside": 30,
+        "p90_max": 0.03490876686552688,
+        "pairs_over_1pct": 60,
+        "poses_over_1pct": 750
+      },
+      "vertex": {
+        "maximum": 0.051451581323537665,
+        "median_max": 6.661338147750939e-16,
+        "outside": 4,
+        "p90_max": 0.002997755128497914,
+        "pairs_over_1pct": 6,
+        "poses_over_1pct": 60
+      }
+    },
+    "example": {
+      "jacobian_mismatch": 20,
+      "legacy": {
+        "above": 18,
+        "max": 0.021404692143028647,
+        "out": 0
+      },
+      "native": {
+        "above": 0,
+        "max": 0,
+        "out": 0
+      },
+      "reject": 0,
+      "split": {
+        "above": 18,
+        "max": 0.021404692143028647,
+        "out": 0
+      },
+      "vertex": {
+        "above": 0,
+        "max": 0.0017850252945159628,
+        "out": 0
+      }
+    },
+    "legacy_rejects": 118,
+    "n": 225,
+    "pairs_with_jacobian_mismatch": 108,
+    "pairs_with_rejections": 13,
+    "passed": true,
+    "poses_per_pair": 24,
+    "protocol": "2679af6c0959f3f5c77f539f57c28d9fc875f9a5440a0a9d538f3a7093a44b78",
+    "status": "completed",
+    "synthetic": {
+      "jacobian_mismatch": 16,
+      "legacy": {
+        "above": 2,
+        "max": 0.015643189467356766,
+        "out": 0
+      },
+      "native": {
+        "above": 0,
+        "max": 0,
+        "out": 0
+      },
+      "reject": 0,
+      "split": {
+        "above": 0,
+        "max": 0.008359569943592549,
+        "out": 0
+      },
+      "vertex": {
+        "above": 0,
+        "max": 0.006102016393078946,
+        "out": 0
+      }
+    }
+  }
+}

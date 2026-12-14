@@ -1,0 +1,30 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/official_1m_union/split_precheck.json",
+  "sha256": "a84f4e1c5a452f8af8234659c2997689dd6a603837227627a85c433e4816c66b",
+  "data": {
+    "fixed": 500,
+    "source": "c0c3a4020fa7a2a6464403609867d4f3ffdfb0d492dfdf4108952a99b764b936",
+    "dataset": "ADSKAILab/Zero-To-CAD-1m",
+    "revision": "09dbd1805a5e73a2757f380b93042b8089cd4f3f",
+    "public_ids_sha256": "a15b93027112c822b63f7f5069469b47fc142f111a5564517af067679a00201d",
+    "embedding_rows": 999633,
+    "embedding_distinct": 997829,
+    "missing_fixed_from_embeddings": 1,
+    "script": "d9b90bd42072892ae7838aef00e401dfc07a1a8c5402a2985c02ac9ac0e558e5",
+    "collector": "4a9a706974f650f7e11f28dd076744496178f098b87c897fe76f73a0a2981178",
+    "method": "direct local membership check on UUID columns from all public data splits; no geometries or images downloaded",
+    "test": {
+      "n": 10000,
+      "distinct": 10000,
+      "shards": 24,
+      "matched": 6
+    },
+    "val": {
+      "n": 10000,
+      "distinct": 10000,
+      "shards": 24,
+      "matched": 4
+    },
+    "train_checked": false
+  }
+}

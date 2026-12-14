@@ -1,0 +1,48 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/render_neighbors/report.json",
+  "sha256": "ce5bc95f678672a7f63f606f697e11aec4c92fd2cf72e84a382c8e021a2aa52c",
+  "data": {
+    "n": 96,
+    "candidates": 32,
+    "methods": {
+      "native": {
+        "abs_change": 0,
+        "mean": 0.9164854884147644,
+        "delta": 0,
+        "p90_abs": 0,
+        "feature_mae": 0
+      },
+      "raw": {
+        "abs_change": 0.013021727092564106,
+        "mean": 0.9055891036987305,
+        "delta": -0.010896272957324982,
+        "p90_abs": 0.027047812938690186,
+        "feature_mae": 0.7385080456733704
+      },
+      "tone": {
+        "abs_change": 0.01249613892287016,
+        "mean": 0.9075934290885925,
+        "delta": -0.00889203604310751,
+        "p90_abs": 0.02363663911819458,
+        "feature_mae": 0.2950564920902252
+      },
+      "mixed": {
+        "abs_change": 0.011286956258118153,
+        "mean": 0.9087603688240051,
+        "delta": -0.007725121453404427,
+        "p90_abs": 0.02374720573425293,
+        "feature_mae": 0.2924368977546692
+      },
+      "diagonal": {
+        "abs_change": 0.04300549253821373,
+        "mean": 0.8760431408882141,
+        "delta": -0.040442366153001785,
+        "p90_abs": 0.15464922785758972,
+        "feature_mae": 0.5396357774734497
+      }
+    },
+    "passed": true,
+    "source": "e17ad79bd796bb3d9bd9ab4f2064696a107ef88dbd3f800316b7b2f05b3cad3f",
+    "protocol": "b48bd54226a4bff7a3a18241224d78d16325203d76e1ff085f3f6074db5a8b32"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/fill_train/report.json",
+  "sha256": "ab5b888cbcd40321defb2c72a93d17f55ea8b95b8fd47115ed267764c1382611",
+  "data": {
+    "train": 17996,
+    "internal": 2000,
+    "excluded": 4,
+    "check": {
+      "n": 32,
+      "median": 0.000008861873397075781,
+      "within_02": 32,
+      "maximum": 0.00019592659699937953
+    },
+    "low": 317,
+    "high": 897,
+    "low_recall": 0.7539432176656151,
+    "high_recall": 0.9810479375696767,
+    "balanced": 0.8674955776176458,
+    "baseline_mae": 0.23299752225661768,
+    "mae": 0.1196452021904801,
+    "correlation": 0.8104910391675425,
+    "advance": true,
+    "model": "00cdd8d558ca55878c463acfcaacb93f1eb0de854ef95a6575f5f0963a8b9c17",
+    "labels": "7059855e27244e390f43a65b97b81cd24ab7fb500929ea0ea38945653a6f4170"
+  }
+}

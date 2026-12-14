@@ -1,0 +1,292 @@
+{
+  "selection": {
+    "bins": {
+      "unscored_or_zero": {
+        "available": 359,
+        "screened": 133,
+        "remaining": 226,
+        "primary": 72,
+        "anchor": 18
+      },
+      "0to50": {
+        "available": 166,
+        "screened": 66,
+        "remaining": 100,
+        "primary": 13,
+        "anchor": 0
+      },
+      "50to70": {
+        "available": 194,
+        "screened": 56,
+        "remaining": 138,
+        "primary": 35,
+        "anchor": 4
+      },
+      "70to80": {
+        "available": 70,
+        "screened": 25,
+        "remaining": 45,
+        "primary": 24,
+        "anchor": 5
+      },
+      "80plus": {
+        "available": 61,
+        "screened": 56,
+        "remaining": 5,
+        "primary": 49,
+        "anchor": 40
+      }
+    },
+    "counts": {
+      "available": 850,
+      "screened": 336,
+      "remaining": 514,
+      "primary": 193,
+      "anchor": 67
+    },
+    "seconds_per_batch": [
+      2531.6,
+      2524.7,
+      2786.6,
+      2682.5,
+      2801.7,
+      3011.2,
+      4234.6
+    ],
+    "rest": [
+      [
+        18,
+        9,
+        9,
+        7,
+        5
+      ],
+      [
+        25,
+        7,
+        13,
+        3,
+        0
+      ],
+      [
+        19,
+        16,
+        12,
+        1,
+        0
+      ],
+      [
+        20,
+        8,
+        16,
+        4,
+        0
+      ],
+      [
+        21,
+        9,
+        13,
+        5,
+        0
+      ],
+      [
+        22,
+        7,
+        14,
+        5,
+        0
+      ],
+      [
+        19,
+        7,
+        18,
+        4,
+        0
+      ],
+      [
+        20,
+        13,
+        9,
+        6,
+        0
+      ],
+      [
+        25,
+        8,
+        13,
+        2,
+        0
+      ],
+      [
+        23,
+        6,
+        12,
+        7,
+        0
+      ],
+      [
+        14,
+        10,
+        9,
+        1,
+        0
+      ]
+    ],
+    "prior_ge_80_min_seen": 0.8171660541147959,
+    "prior_ge_80_max_rest": 0.8141257380645505
+  },
+  "timing": [
+    {
+      "batch": 1,
+      "seconds": [
+        126,
+        706,
+        715,
+        748,
+        235
+      ],
+      "total": 2532,
+      "score_files": 276,
+      "first_lag": 8,
+      "last_lag": 0,
+      "slow_pos": [
+        42,
+        47
+      ]
+    },
+    {
+      "batch": 2,
+      "seconds": [
+        155,
+        808,
+        639,
+        694,
+        229
+      ],
+      "total": 2525,
+      "score_files": 280,
+      "first_lag": 11,
+      "last_lag": 7,
+      "slow_pos": [
+        48,
+        39
+      ]
+    },
+    {
+      "batch": 3,
+      "seconds": [
+        119,
+        831,
+        711,
+        798,
+        327
+      ],
+      "total": 2787,
+      "score_files": 298,
+      "first_lag": 17,
+      "last_lag": 11,
+      "slow_pos": [
+        37,
+        38
+      ]
+    },
+    {
+      "batch": 4,
+      "seconds": [
+        117,
+        904,
+        646,
+        714,
+        301
+      ],
+      "total": 2682,
+      "score_files": 277,
+      "first_lag": 10,
+      "last_lag": 41,
+      "slow_pos": [
+        46,
+        34
+      ]
+    },
+    {
+      "batch": 5,
+      "seconds": [
+        145,
+        863,
+        688,
+        741,
+        364
+      ],
+      "total": 2802,
+      "score_files": 244,
+      "first_lag": 20,
+      "last_lag": 45,
+      "slow_pos": [
+        38,
+        38
+      ]
+    },
+    {
+      "batch": 6,
+      "seconds": [
+        133,
+        740,
+        635,
+        639,
+        864
+      ],
+      "total": 3011,
+      "score_files": 260,
+      "first_lag": 49,
+      "last_lag": 141,
+      "slow_pos": [
+        46,
+        46
+      ]
+    },
+    {
+      "batch": 7,
+      "seconds": [
+        146,
+        835,
+        699,
+        693,
+        1861
+      ],
+      "total": 4235,
+      "score_files": 273,
+      "first_lag": 500,
+      "last_lag": 772,
+      "slow_pos": [
+        25,
+        25
+      ]
+    }
+  ],
+  "projection": [
+    {
+      "percentage_points": 0,
+      "extra_batches": 8,
+      "finish_batch": 15,
+      "from_batch8_hours": 6.53
+    },
+    {
+      "percentage_points": 5,
+      "extra_batches": 9,
+      "finish_batch": 16,
+      "from_batch8_hours": 7.35
+    },
+    {
+      "percentage_points": 10,
+      "extra_batches": 10,
+      "finish_batch": 17,
+      "from_batch8_hours": 8.16
+    },
+    {
+      "percentage_points": 15,
+      "extra_batches": 11,
+      "finish_batch": 18,
+      "from_batch8_hours": 8.98
+    }
+  ]
+}

@@ -1,0 +1,660 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/calibration_flips/report.json",
+  "sha256": "0325632349f42fa913f468eeee76d1830964780d5e0f8cff27e89caac235e155",
+  "data": {
+    "eps": 0.000001,
+    "fill": "Volume / box volume. Spread uses all three. Direction uses selected pair. Missing never imputed.",
+    "groups": {
+      "all": {
+        "kernel_to_ordered": {
+          "changed": 93,
+          "delta": 0.0009529520318557063,
+          "gain_direction": {
+            "denser": {
+              "n": 38,
+              "sum": 5.265458720071899
+            },
+            "equal": {
+              "n": 0,
+              "sum": 0
+            },
+            "missing": {
+              "n": 2,
+              "sum": 0.3327584444033435
+            },
+            "sparser": {
+              "n": 14,
+              "sum": 1.4376305241533138
+            }
+          },
+          "gain_sum": 7.035847688628556,
+          "gains": 54,
+          "loss_direction": {
+            "denser": {
+              "n": 26,
+              "sum": -4.152550921190037
+            },
+            "equal": {
+              "n": 0,
+              "sum": 0
+            },
+            "missing": {
+              "n": 1,
+              "sum": -0.4244323169476247
+            },
+            "sparser": {
+              "n": 12,
+              "sum": -0.552960386779482
+            }
+          },
+          "loss_gt_010": 18,
+          "loss_sum": -5.129943624917144,
+          "losses": 39,
+          "net_sum": 1.9059040637114126,
+          "new": 0.6667571444702505,
+          "old": 0.6658041924383948,
+          "regret_mean": 0.04613110605944671,
+          "regret_sum": 92.26221211889342,
+          "residual_cases": 881,
+          "ties": 0
+        },
+        "kernel_to_original": {
+          "changed": 83,
+          "delta": 0.0009328658419076284,
+          "gain_direction": {
+            "denser": {
+              "n": 38,
+              "sum": 5.596203653132137
+            },
+            "equal": {
+              "n": 0,
+              "sum": 0
+            },
+            "missing": {
+              "n": 1,
+              "sum": 0.11622268403475722
+            },
+            "sparser": {
+              "n": 10,
+              "sum": 1.0859059603760346
+            }
+          },
+          "gain_sum": 6.798332297542929,
+          "gains": 49,
+          "loss_direction": {
+            "denser": {
+              "n": 24,
+              "sum": -4.000950222123886
+            },
+            "equal": {
+              "n": 0,
+              "sum": 0
+            },
+            "missing": {
+              "n": 1,
+              "sum": -0.4244323169476247
+            },
+            "sparser": {
+              "n": 9,
+              "sum": -0.507218074656161
+            }
+          },
+          "loss_gt_010": 17,
+          "loss_sum": -4.932600613727672,
+          "losses": 34,
+          "net_sum": 1.865731683815257,
+          "new": 0.6667370582803024,
+          "old": 0.6658041924383948,
+          "regret_mean": 0.04615119224939478,
+          "regret_sum": 92.30238449878956,
+          "residual_cases": 881,
+          "ties": 0
+        },
+        "n": 2000,
+        "oracle": 0.7128882505296972,
+        "original_to_ordered": {
+          "changed": 28,
+          "delta": 0.000020086189948077955,
+          "gain_direction": {
+            "denser": {
+              "n": 5,
+              "sum": 0.0777726510629484
+            },
+            "equal": {
+              "n": 0,
+              "sum": 0
+            },
+            "missing": {
+              "n": 1,
+              "sum": 0.2165357603685863
+            },
+            "sparser": {
+              "n": 8,
+              "sum": 0.5964364146176617
+            }
+          },
+          "gain_sum": 0.8907448260491962,
+          "gains": 14,
+          "loss_direction": {
+            "denser": {
+              "n": 6,
+              "sum": -0.3963125499065333
+            },
+            "equal": {
+              "n": 0,
+              "sum": 0
+            },
+            "missing": {
+              "n": 0,
+              "sum": 0
+            },
+            "sparser": {
+              "n": 8,
+              "sum": -0.4542598962465072
+            }
+          },
+          "loss_gt_010": 4,
+          "loss_sum": -0.8505724461530405,
+          "losses": 14,
+          "net_sum": 0.04017237989615591,
+          "new": 0.6667571444702505,
+          "old": 0.6667370582803024,
+          "regret_mean": 0.04613110605944671,
+          "regret_sum": 92.26221211889342,
+          "residual_cases": 881,
+          "ties": 0
+        }
+      },
+      "missing": {
+        "kernel_to_ordered": {
+          "changed": 5,
+          "delta": 0.009045294850275514,
+          "gain_direction": {
+            "denser": {
+              "n": 1,
+              "sum": 0.3014863232134295
+            },
+            "equal": {
+              "n": 0,
+              "sum": 0
+            },
+            "missing": {
+              "n": 2,
+              "sum": 0.3327584444033435
+            },
+            "sparser": {
+              "n": 1,
+              "sum": 0.17913522789269876
+            }
+          },
+          "gain_sum": 0.8133799955094717,
+          "gains": 4,
+          "loss_direction": {
+            "denser": {
+              "n": 0,
+              "sum": 0
+            },
+            "equal": {
+              "n": 0,
+              "sum": 0
+            },
+            "missing": {
+              "n": 1,
+              "sum": -0.4244323169476247
+            },
+            "sparser": {
+              "n": 0,
+              "sum": 0
+            }
+          },
+          "loss_gt_010": 1,
+          "loss_sum": -0.4244323169476247,
+          "losses": 1,
+          "net_sum": 0.3889476785618471,
+          "new": 0.536940954744725,
+          "old": 0.5278956598944495,
+          "regret_mean": 0.06341846672529013,
+          "regret_sum": 2.7269940691874752,
+          "residual_cases": 19,
+          "ties": 0
+        },
+        "kernel_to_original": {
+          "changed": 4,
+          "delta": 0.00400957949286653,
+          "gain_direction": {
+            "denser": {
+              "n": 1,
+              "sum": 0.3014863232134295
+            },
+            "equal": {
+              "n": 0,
+              "sum": 0
+            },
+            "missing": {
+              "n": 1,
+              "sum": 0.11622268403475722
+            },
+            "sparser": {
+              "n": 1,
+              "sum": 0.17913522789269876
+            }
+          },
+          "gain_sum": 0.5968442351408855,
+          "gains": 3,
+          "loss_direction": {
+            "denser": {
+              "n": 0,
+              "sum": 0
+            },
+            "equal": {
+              "n": 0,
+              "sum": 0
+            },
+            "missing": {
+              "n": 1,
+              "sum": -0.4244323169476247
+            },
+            "sparser": {
+              "n": 0,
+              "sum": 0
+            }
+          },
+          "loss_gt_010": 1,
+          "loss_sum": -0.4244323169476247,
+          "losses": 1,
+          "net_sum": 0.1724119181932608,
+          "new": 0.531905239387316,
+          "old": 0.5278956598944495,
+          "regret_mean": 0.0684541820826991,
+          "regret_sum": 2.9435298295560615,
+          "residual_cases": 20,
+          "ties": 0
+        },
+        "n": 43,
+        "oracle": 0.6003594214700152,
+        "original_to_ordered": {
+          "changed": 1,
+          "delta": 0.005035715357408984,
+          "gain_direction": {
+            "denser": {
+              "n": 0,
+              "sum": 0
+            },
+            "equal": {
+              "n": 0,
+              "sum": 0
+            },
+            "missing": {
+              "n": 1,
+              "sum": 0.2165357603685863
+            },
+            "sparser": {
+              "n": 0,
+              "sum": 0
+            }
+          },
+          "gain_sum": 0.2165357603685863,
+          "gains": 1,
+          "loss_direction": {
+            "denser": {
+              "n": 0,
+              "sum": 0
+            },
+            "equal": {
+              "n": 0,
+              "sum": 0
+            },
+            "missing": {
+              "n": 0,
+              "sum": 0
+            },
+            "sparser": {
+              "n": 0,
+              "sum": 0
+            }
+          },
+          "loss_gt_010": 0,
+          "loss_sum": 0,
+          "losses": 0,
+          "net_sum": 0.2165357603685863,
+          "new": 0.536940954744725,
+          "old": 0.531905239387316,
+          "regret_mean": 0.06341846672529013,
+          "regret_sum": 2.7269940691874752,
+          "residual_cases": 19,
+          "ties": 0
+        }
+      },
+      "spread_ge_020": {
+        "kernel_to_ordered": {
+          "changed": 41,
+          "delta": 0.00013171419130430633,
+          "gain_direction": {
+            "denser": {
+              "n": 18,
+              "sum": 2.833646592850995
+            },
+            "equal": {
+              "n": 0,
+              "sum": 0
+            },
+            "missing": {
+              "n": 0,
+              "sum": 0
+            },
+            "sparser": {
+              "n": 4,
+              "sum": 0.2517150656601776
+            }
+          },
+          "gain_sum": 3.0853616585111725,
+          "gains": 22,
+          "loss_direction": {
+            "denser": {
+              "n": 15,
+              "sum": -2.905293468547025
+            },
+            "equal": {
+              "n": 0,
+              "sum": 0
+            },
+            "missing": {
+              "n": 0,
+              "sum": 0
+            },
+            "sparser": {
+              "n": 4,
+              "sum": -0.07667254979026711
+            }
+          },
+          "loss_gt_010": 8,
+          "loss_sum": -2.9819660183372916,
+          "losses": 19,
+          "net_sum": 0.10339564017388048,
+          "new": 0.5926216587651097,
+          "old": 0.5924899445738054,
+          "regret_mean": 0.07108404960112667,
+          "regret_sum": 55.80097893688444,
+          "residual_cases": 365,
+          "ties": 0
+        },
+        "kernel_to_original": {
+          "changed": 35,
+          "delta": 0.00039206201176606944,
+          "gain_direction": {
+            "denser": {
+              "n": 18,
+              "sum": 2.971334162368394
+            },
+            "equal": {
+              "n": 0,
+              "sum": 0
+            },
+            "missing": {
+              "n": 0,
+              "sum": 0
+            },
+            "sparser": {
+              "n": 2,
+              "sum": 0.1946798718224103
+            }
+          },
+          "gain_sum": 3.1660140341908045,
+          "gains": 20,
+          "loss_direction": {
+            "denser": {
+              "n": 13,
+              "sum": -2.831677970573381
+            },
+            "equal": {
+              "n": 0,
+              "sum": 0
+            },
+            "missing": {
+              "n": 0,
+              "sum": 0
+            },
+            "sparser": {
+              "n": 2,
+              "sum": -0.026567384381058823
+            }
+          },
+          "loss_gt_010": 8,
+          "loss_sum": -2.85824535495444,
+          "losses": 15,
+          "net_sum": 0.30776867923636453,
+          "new": 0.5928820065855714,
+          "old": 0.5924899445738054,
+          "regret_mean": 0.07082370178066491,
+          "regret_sum": 55.59660589782196,
+          "residual_cases": 364,
+          "ties": 0
+        },
+        "n": 785,
+        "oracle": 0.6637057083662364,
+        "original_to_ordered": {
+          "changed": 10,
+          "delta": -0.00026034782046176333,
+          "gain_direction": {
+            "denser": {
+              "n": 1,
+              "sum": 0.005482297712425144
+            },
+            "equal": {
+              "n": 0,
+              "sum": 0
+            },
+            "missing": {
+              "n": 0,
+              "sum": 0
+            },
+            "sparser": {
+              "n": 3,
+              "sum": 0.11434589122831246
+            }
+          },
+          "gain_sum": 0.1198281889407376,
+          "gains": 4,
+          "loss_direction": {
+            "denser": {
+              "n": 3,
+              "sum": -0.13092619536418892
+            },
+            "equal": {
+              "n": 0,
+              "sum": 0
+            },
+            "missing": {
+              "n": 0,
+              "sum": 0
+            },
+            "sparser": {
+              "n": 3,
+              "sum": -0.1932750326390329
+            }
+          },
+          "loss_gt_010": 1,
+          "loss_sum": -0.3242012280032218,
+          "losses": 6,
+          "net_sum": -0.20437303906248422,
+          "new": 0.5926216587651097,
+          "old": 0.5928820065855714,
+          "regret_mean": 0.07108404960112667,
+          "regret_sum": 55.80097893688444,
+          "residual_cases": 365,
+          "ties": 0
+        }
+      },
+      "spread_lt_020": {
+        "kernel_to_ordered": {
+          "changed": 47,
+          "delta": 0.0012061098506618475,
+          "gain_direction": {
+            "denser": {
+              "n": 19,
+              "sum": 2.1303258040074757
+            },
+            "equal": {
+              "n": 0,
+              "sum": 0
+            },
+            "missing": {
+              "n": 0,
+              "sum": 0
+            },
+            "sparser": {
+              "n": 9,
+              "sum": 1.0067802306004376
+            }
+          },
+          "gain_sum": 3.137106034607913,
+          "gains": 28,
+          "loss_direction": {
+            "denser": {
+              "n": 11,
+              "sum": -1.2472574526430122
+            },
+            "equal": {
+              "n": 0,
+              "sum": 0
+            },
+            "missing": {
+              "n": 0,
+              "sum": 0
+            },
+            "sparser": {
+              "n": 8,
+              "sum": -0.47628783698921495
+            }
+          },
+          "loss_gt_010": 9,
+          "loss_sum": -1.7235452896322276,
+          "losses": 19,
+          "net_sum": 1.4135607449756853,
+          "new": 0.72117561924562,
+          "old": 0.7199695093949582,
+          "regret_mean": 0.028783480471690687,
+          "regret_sum": 33.734239112821484,
+          "residual_cases": 497,
+          "ties": 0
+        },
+        "kernel_to_original": {
+          "changed": 44,
+          "delta": 0.001182210824561119,
+          "gain_direction": {
+            "denser": {
+              "n": 19,
+              "sum": 2.323383167550314
+            },
+            "equal": {
+              "n": 0,
+              "sum": 0
+            },
+            "missing": {
+              "n": 0,
+              "sum": 0
+            },
+            "sparser": {
+              "n": 7,
+              "sum": 0.7120908606609258
+            }
+          },
+          "gain_sum": 3.0354740282112394,
+          "gains": 26,
+          "loss_direction": {
+            "denser": {
+              "n": 11,
+              "sum": -1.1692722515505056
+            },
+            "equal": {
+              "n": 0,
+              "sum": 0
+            },
+            "missing": {
+              "n": 0,
+              "sum": 0
+            },
+            "sparser": {
+              "n": 7,
+              "sum": -0.4806506902751021
+            }
+          },
+          "loss_gt_010": 8,
+          "loss_sum": -1.6499229418256074,
+          "losses": 18,
+          "net_sum": 1.3855510863856315,
+          "new": 0.7211517202195193,
+          "old": 0.7199695093949582,
+          "regret_mean": 0.028807379497791424,
+          "regret_sum": 33.76224877141155,
+          "residual_cases": 497,
+          "ties": 0
+        },
+        "n": 1172,
+        "oracle": 0.7499590997173107,
+        "original_to_ordered": {
+          "changed": 17,
+          "delta": 0.000023899026100728525,
+          "gain_direction": {
+            "denser": {
+              "n": 4,
+              "sum": 0.07229035335052325
+            },
+            "equal": {
+              "n": 0,
+              "sum": 0
+            },
+            "missing": {
+              "n": 0,
+              "sum": 0
+            },
+            "sparser": {
+              "n": 5,
+              "sum": 0.48209052338934927
+            }
+          },
+          "gain_sum": 0.5543808767398726,
+          "gains": 9,
+          "loss_direction": {
+            "denser": {
+              "n": 3,
+              "sum": -0.2653863545423444
+            },
+            "equal": {
+              "n": 0,
+              "sum": 0
+            },
+            "missing": {
+              "n": 0,
+              "sum": 0
+            },
+            "sparser": {
+              "n": 5,
+              "sum": -0.2609848636074743
+            }
+          },
+          "loss_gt_010": 3,
+          "loss_sum": -0.5263712181498187,
+          "losses": 8,
+          "net_sum": 0.028009658590053832,
+          "new": 0.72117561924562,
+          "old": 0.7211517202195193,
+          "regret_mean": 0.028783480471690687,
+          "regret_sum": 33.734239112821484,
+          "residual_cases": 497,
+          "ties": 0
+        }
+      }
+    },
+    "metric": "Held training ray-interval overlap only. Regret is best of three minus new choice.",
+    "n": 2000,
+    "script": "6e16c69e8b96a428c94e932b56165b16dbd2024f420190881356eeccd0dacde8",
+    "sources": {
+      "calibrated_rank": "a210ed590003ad8890a2f050a1b75e1c5a7a5b2ee2aa7388d0167c8da0e38f34",
+      "interval_pairs": "0871b8f8736378de4ee23667fc5248d7d4677e32a06dfef3e91d9449f2c3a939",
+      "learned_material_v2": "e771761fc4cea449b2e9e98e34b762dc930c858728be45effedbacdf1dfa9bb6",
+      "material_stable": "de0efac99829b482326cd18f0a858e62bc5b50b857944cb4e07c14f75075aa5e"
+    },
+    "status": "completed"
+  }
+}

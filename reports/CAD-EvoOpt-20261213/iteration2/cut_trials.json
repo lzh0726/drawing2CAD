@@ -1,0 +1,332 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/cut_trials/report.json",
+  "sha256": "28b098f844ebf9089ce6158eda9a930277f50d0b572c036e3f974139c3ed0bb3",
+  "data": {
+    "center_shift_gt_1pct": 17,
+    "edited": 62,
+    "epsilon": 0.000001,
+    "multi": 32,
+    "n": 64,
+    "pairs": "40d9549594ffbf1e31ffdac4e191290b525863fee0bb358adb25587379edae51",
+    "passed": true,
+    "population": 7714,
+    "protocol": "765353653bb61d9ed5f9d8d0eb4b0ecea8fb6fc61dbb9ed12a95b8c750913916",
+    "resamples": 10000,
+    "scoring": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+    "seal": "c3a8b87b9c9e45a7bae56c6b6c6143d612a3afe39544298a42a48f752532a6a9",
+    "seed": 42,
+    "status": "completed",
+    "strata": {
+      "once": {
+        "after_vs_before": {
+          "iou_paper_normalized": {
+            "delta": 0.013695210828536954,
+            "gains": 22,
+            "losses": 8,
+            "new": 0.5646805893640726,
+            "old": 0.5509853785355356,
+            "ties": 2
+          },
+          "iou_raw": {
+            "delta": -0.0014278500865443796,
+            "gains": 16,
+            "losses": 11,
+            "new": 0.2681939378509148,
+            "old": 0.26962178793745917,
+            "ties": 5
+          },
+          "iou_scale_aligned": {
+            "delta": -0.010057189160288358,
+            "gains": 19,
+            "losses": 11,
+            "new": 0.5049559435087468,
+            "old": 0.5150131326690353,
+            "ties": 2
+          },
+          "iou_translation_aligned": {
+            "delta": 0.005294796639718642,
+            "gains": 16,
+            "losses": 12,
+            "new": 0.373949308366181,
+            "old": 0.36865451172646246,
+            "ties": 4
+          },
+          "valid_single": {
+            "delta": 0,
+            "gains": 0,
+            "losses": 0,
+            "new": 1,
+            "old": 1,
+            "ties": 32
+          }
+        },
+        "after_vs_first": {
+          "iou_paper_normalized": {
+            "delta": 0,
+            "gains": 0,
+            "losses": 0,
+            "new": 0.5646805893640726,
+            "old": 0.5646805893640726,
+            "ties": 32
+          },
+          "iou_raw": {
+            "delta": 0,
+            "gains": 0,
+            "losses": 0,
+            "new": 0.2681939378509148,
+            "old": 0.2681939378509148,
+            "ties": 32
+          },
+          "iou_scale_aligned": {
+            "delta": 0,
+            "gains": 0,
+            "losses": 0,
+            "new": 0.5049559435087468,
+            "old": 0.5049559435087468,
+            "ties": 32
+          },
+          "iou_translation_aligned": {
+            "delta": 0,
+            "gains": 0,
+            "losses": 0,
+            "new": 0.373949308366181,
+            "old": 0.373949308366181,
+            "ties": 32
+          },
+          "valid_single": {
+            "delta": 0,
+            "gains": 0,
+            "losses": 0,
+            "new": 1,
+            "old": 1,
+            "ties": 32
+          }
+        },
+        "n": 32,
+        "population": 1682,
+        "proxy": {
+          "agree": 26,
+          "both_flat": 0,
+          "grid_delta": 0.01188188289546679,
+          "mae": 0.019001802574328215,
+          "norm_minus_grid": 0.0018133279330701637,
+          "one_flat": 2,
+          "opposite": 4,
+          "proxy_down_norm_up": 3,
+          "proxy_up_norm_down": 1
+        },
+        "statuses": {
+          "accepted": 30,
+          "frame": 1,
+          "volume": 1
+        },
+        "timeouts": 0
+      },
+      "repeat": {
+        "after_vs_before": {
+          "iou_paper_normalized": {
+            "delta": 0.04175133093523452,
+            "gains": 26,
+            "losses": 6,
+            "new": 0.6398215715686046,
+            "old": 0.5980702406333702,
+            "ties": 0
+          },
+          "iou_raw": {
+            "delta": -0.003393341194144847,
+            "gains": 14,
+            "losses": 15,
+            "new": 0.3095478922720234,
+            "old": 0.31294123346616814,
+            "ties": 3
+          },
+          "iou_scale_aligned": {
+            "delta": 0.05869793034405417,
+            "gains": 26,
+            "losses": 6,
+            "new": 0.6010661313086159,
+            "old": 0.5423682009645618,
+            "ties": 0
+          },
+          "iou_translation_aligned": {
+            "delta": -0.01272951363566973,
+            "gains": 15,
+            "losses": 14,
+            "new": 0.4319846049069914,
+            "old": 0.4447141185426612,
+            "ties": 3
+          },
+          "valid_single": {
+            "delta": 0,
+            "gains": 0,
+            "losses": 0,
+            "new": 1,
+            "old": 1,
+            "ties": 32
+          }
+        },
+        "after_vs_first": {
+          "iou_paper_normalized": {
+            "delta": 0.00906713500658188,
+            "gains": 20,
+            "losses": 12,
+            "new": 0.6398215715686046,
+            "old": 0.6307544365620228,
+            "ties": 0
+          },
+          "iou_raw": {
+            "delta": -0.003741462259672751,
+            "gains": 17,
+            "losses": 12,
+            "new": 0.3095478922720234,
+            "old": 0.31328935453169604,
+            "ties": 3
+          },
+          "iou_scale_aligned": {
+            "delta": 0.02586212431804637,
+            "gains": 22,
+            "losses": 10,
+            "new": 0.6010661313086159,
+            "old": 0.5752040069905695,
+            "ties": 0
+          },
+          "iou_translation_aligned": {
+            "delta": -0.006181330923114459,
+            "gains": 18,
+            "losses": 11,
+            "new": 0.4319846049069914,
+            "old": 0.4381659358301059,
+            "ties": 3
+          },
+          "valid_single": {
+            "delta": 0,
+            "gains": 0,
+            "losses": 0,
+            "new": 1,
+            "old": 1,
+            "ties": 32
+          }
+        },
+        "n": 32,
+        "population": 800,
+        "proxy": {
+          "agree": 31,
+          "both_flat": 0,
+          "grid_delta": 0.0653206273794012,
+          "mae": 0.044280268454027605,
+          "norm_minus_grid": -0.023569296444166686,
+          "one_flat": 0,
+          "opposite": 1,
+          "proxy_down_norm_up": 0,
+          "proxy_up_norm_down": 1
+        },
+        "statuses": {
+          "accepted": 31,
+          "volume": 1
+        },
+        "timeouts": 0
+      }
+    },
+    "timeouts": 0,
+    "unchanged": 5232,
+    "weighted": {
+      "after_vs_before": {
+        "iou_paper_normalized": {
+          "ci95": [
+            0.0022907044075302185,
+            0.012207749803404761
+          ],
+          "delta": 0.007316101809928283
+        },
+        "iou_raw": {
+          "ci95": [
+            -0.003071065460507208,
+            0.0018494953868425509
+          ],
+          "delta": -0.0006632508168114499
+        },
+        "iou_scale_aligned": {
+          "ci95": [
+            -0.011036565531914826,
+            0.014390267196517223
+          ],
+          "delta": 0.003894497291630583
+        },
+        "iou_translation_aligned": {
+          "ci95": [
+            -0.0033321682993358655,
+            0.002907257621180856
+          ],
+          "delta": -0.00016564207421947488
+        },
+        "valid_single": {
+          "ci95": [
+            0,
+            0
+          ],
+          "delta": 0
+        }
+      },
+      "after_vs_first": {
+        "iou_paper_normalized": {
+          "ci95": [
+            -0.0011489078104253067,
+            0.0027955470305314235
+          ],
+          "delta": 0.0009403303092125362
+        },
+        "iou_raw": {
+          "ci95": [
+            -0.001231814537992794,
+            0.0003113113988651608
+          ],
+          "delta": -0.00038801786462771594
+        },
+        "iou_scale_aligned": {
+          "ci95": [
+            0.00009241176919753993,
+            0.0056817244628184155
+          ],
+          "delta": 0.002682097414368304
+        },
+        "iou_translation_aligned": {
+          "ci95": [
+            -0.002129297561548884,
+            0.0004396181634523465
+          ],
+          "delta": -0.000641050653161987
+        },
+        "valid_single": {
+          "ci95": [
+            0,
+            0
+          ],
+          "delta": 0
+        }
+      },
+      "proxy": {
+        "grid_delta": {
+          "ci95": [
+            0.003946839306775588,
+            0.014765583871753446
+          ],
+          "delta": 0.009365028381345099
+        },
+        "mae": {
+          "ci95": [
+            0.006621625616984981,
+            0.010988205118241574
+          ],
+          "delta": 0.008735448106461256
+        },
+        "norm_minus_grid": {
+          "ci95": [
+            -0.005014938824054763,
+            0.0008694319531256506
+          ],
+          "delta": -0.002048926571416818
+        }
+      }
+    }
+  }
+}

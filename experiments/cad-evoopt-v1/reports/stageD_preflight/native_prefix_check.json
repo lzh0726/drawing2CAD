@@ -1,0 +1,68 @@
+{
+  "teacher": "qwen4-35b",
+  "check": "real training images and synthetic assistant only; deployment tokenization without inference",
+  "checks": [
+    {
+      "prompt_length": 760,
+      "server_length": 760,
+      "exact": true,
+      "collapsed_equal": true,
+      "server_spans": [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "processor_spans": [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "correct_prefill": true,
+      "masked_prefix": true,
+      "supervision_matches": true,
+      "synthetic_response": true
+    },
+    {
+      "prompt_length": 760,
+      "server_length": 760,
+      "exact": true,
+      "collapsed_equal": true,
+      "server_spans": [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "processor_spans": [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "correct_prefill": true,
+      "masked_prefix": true,
+      "supervision_matches": true,
+      "synthetic_response": true
+    }
+  ],
+  "processor_sha": "de7cbe830e15094c0ff263f01aaee438cdfd1e344e5e0ea6e8e9e6fde169bc64",
+  "exact": true
+}

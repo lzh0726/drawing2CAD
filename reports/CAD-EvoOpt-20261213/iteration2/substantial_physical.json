@@ -1,0 +1,94 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/substantial_physical/report.json",
+  "sha256": "00f0f3895b9ac798f00bf0a05e34bd548b35f4c254fdbeecad9fa8964b913900",
+  "data": {
+    "attempted": 231,
+    "counts": {
+      "accepted": 224,
+      "baseline": 6,
+      "invalid": 1
+    },
+    "metrics": {
+      "iou_paper_normalized": {
+        "ci95": [
+          0.016309959671331833,
+          0.026961711474654187
+        ],
+        "delta": 0.02139723289799157,
+        "down": 62,
+        "severe": 10,
+        "trial_means": [
+          0.5801727773463303,
+          0.6340826888036077
+        ],
+        "up": 162
+      },
+      "iou_raw": {
+        "ci95": [
+          -0.004308280351265234,
+          0.006746499281783139
+        ],
+        "delta": 0.0015271083236690632,
+        "down": 81,
+        "severe": 13,
+        "trial_means": [
+          0.32548637844097256,
+          0.3293338981135935
+        ],
+        "up": 117
+      },
+      "iou_scale_aligned": {
+        "ci95": [
+          0.014420032466534925,
+          0.025618532414281175
+        ],
+        "delta": 0.020164227765385068,
+        "down": 52,
+        "severe": 9,
+        "trial_means": [
+          0.5560865462975133,
+          0.6068899253427695
+        ],
+        "up": 171
+      },
+      "iou_translation_aligned": {
+        "ci95": [
+          0.005364783113753689,
+          0.01844858578238034
+        ],
+        "delta": 0.011794668507960175,
+        "down": 75,
+        "severe": 18,
+        "trial_means": [
+          0.41434492951479174,
+          0.444061367054328
+        ],
+        "up": 137
+      },
+      "valid_single": {
+        "ci95": [
+          0,
+          0
+        ],
+        "delta": 0,
+        "down": 0,
+        "severe": 0,
+        "trial_means": [
+          0.974025974025974,
+          0.974025974025974
+        ],
+        "up": 0
+      }
+    },
+    "n": 582,
+    "pairs": "51c6ea5a66fb05709a9d0c5411ddee8be29645a4fbdb16097c112a771b1a7b6e",
+    "passed": true,
+    "protocol": "6aceaeca5764b2934e1ffbc6cb3dedf3ee87b370d3a758b8d14255b7b0f7a036",
+    "scoring": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+    "seal": "38675cc1436ca7459b9c177f89970375ec27cce0002a9854c5c25798e9854517",
+    "sources": 533,
+    "status": "completed",
+    "timeouts": 0,
+    "unchanged": 351
+  }
+}

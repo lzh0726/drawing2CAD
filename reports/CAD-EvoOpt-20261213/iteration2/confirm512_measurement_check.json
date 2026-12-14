@@ -1,0 +1,27 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/confirm512/measurement_check/report.json",
+  "sha256": "a84f850d1c22ee7e892b22c660d74d3e69c424c740c2dad14acb30be2424c284",
+  "data": {
+    "evidence": [
+      "4f1bbcd197bac2b3825906cd45998440f0d5cd0f7e48e33921e3a5209ad4d168",
+      "4f1bbcd197bac2b3825906cd45998440f0d5cd0f7e48e33921e3a5209ad4d168",
+      "e9e92fd770c7c96eafc72c80cc15129d2b1f2e3df0f3603260b7cd10438c4db8",
+      "4f1bbcd197bac2b3825906cd45998440f0d5cd0f7e48e33921e3a5209ad4d168",
+      "e9e92fd770c7c96eafc72c80cc15129d2b1f2e3df0f3603260b7cd10438c4db8"
+    ],
+    "matched": 5,
+    "n": 5,
+    "programs": 1,
+    "protocol": "30b5e821b4036a68b4ac78a13fef2be6cd13d07445da3f4dba1cb0af79949df8",
+    "single": 5,
+    "solid_counts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "stable_measurement": true,
+    "supplement": "cefc40cdc3c35adf6a8e6b46a6e411693b27640296bb9fe2763bba9f4f1fdfce"
+  }
+}

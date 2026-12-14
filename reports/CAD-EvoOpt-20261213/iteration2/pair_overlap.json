@@ -1,0 +1,23 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/pair_overlap/report.json",
+  "sha256": "b32960aecc65e37ad2f90d40ada4ec3786fcd0bd95ad6468caaf6a6887a5d6e4",
+  "data": {
+    "desc": {
+      "held_out_matching_train": 0,
+      "shared_keys": 0,
+      "within_group_duplicates": 0
+    },
+    "fit": 8192,
+    "gallery": 17996,
+    "groups": "b212d363b62eff64d753202a5b0f9e64048bfced5e29afb154b003aa899695d1",
+    "held_out": 2000,
+    "n": 10192,
+    "protocol": "f838e1a76b3b3b97b7b80d180e99a26f52b6bf95cf9986a42abe12cfbd46c98a",
+    "rgb": {
+      "held_out_matching_train": 0,
+      "shared_keys": 0,
+      "within_group_duplicates": 0
+    },
+    "shared_ids": 0
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/pose_recheck/report.json",
+  "sha256": "4f3dad417fb7d0104f0e212743f6d16e1721c8b26d5f7c133756ca311f736940",
+  "data": {
+    "blocked": {
+      "cases": 55,
+      "programs": 164
+    },
+    "blocked_both": {
+      "cases": 55,
+      "programs": 163
+    },
+    "crossed": {
+      "cases": 3,
+      "programs": 4
+    },
+    "metric": "32px silhouette proxy only, requires full-resolution confirmation",
+    "n": 60,
+    "programs": 308,
+    "protocol": "c8305c86d095bee5b2da249a193dd2909ff21c4eb31dd3384b9b8ee40bd4fc86",
+    "seal": "d62b2091f9c7aa4e01ad2007cb9b2af880cc18c8ab366b3ac0f5f8f75663ecbb",
+    "status": "completed",
+    "strong": {
+      "cases": 2,
+      "programs": 3
+    }
+  }
+}

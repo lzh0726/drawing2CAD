@@ -1,0 +1,35 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/peer_checks/report.json",
+  "sha256": "5d45b495168ab3e9b0e3c23df0664a366bbd620b66bc3a6bb6839b025b0d9532",
+  "data": {
+    "by_status": {
+      "added_volume": 20,
+      "baseline": 3,
+      "intersection_or_fuse": 8,
+      "merged": 57
+    },
+    "failures": {
+      "intersection/execution_error": 1,
+      "not_reproduced/single": 1,
+      "packaging/execution_error": 5,
+      "union/execution_error": 1
+    },
+    "flagged": {
+      "intersection_or_fuse": 6
+    },
+    "n": 88,
+    "peers": {
+      "B": {
+        "execution_error": 3,
+        "match": 84,
+        "mismatch": 1
+      },
+      "C": {
+        "execution_error": 2,
+        "match": 86
+      }
+    },
+    "protocol": "efe7e47475afa0eb995ca321ffa253dce141e6bcf8abb31b0c9ed1a0f87366f4",
+    "status": "completed"
+  }
+}

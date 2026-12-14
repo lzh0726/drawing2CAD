@@ -1,0 +1,94 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/resize_pool/report.json",
+  "sha256": "a3c85c880530d714573d57089c9da640a35adcd2519ee2eab2933d79f186370e",
+  "data": {
+    "adjusted": [
+      205,
+      201,
+      195
+    ],
+    "changed_to_fitted_peer": 119,
+    "comparisons": {
+      "first_fit_vs_first": {
+        "ci95": [
+          0.004174109191495246,
+          0.00689148109946119
+        ],
+        "delta": 0.005501270080467777,
+        "down": 53,
+        "severe": 7,
+        "up": 152
+      },
+      "fit_rank_vs_first": {
+        "ci95": [
+          0.020302244640322622,
+          0.03247116688846955
+        ],
+        "delta": 0.02619768799416429,
+        "down": 221,
+        "severe": 92,
+        "up": 437
+      },
+      "fit_rank_vs_first_fit": {
+        "ci95": [
+          0.014966754777495275,
+          0.026816677086077077
+        ],
+        "delta": 0.020696417913696516,
+        "down": 180,
+        "severe": 86,
+        "up": 295
+      },
+      "fit_rank_vs_rank_only": {
+        "ci95": [
+          0.0026019190450005635,
+          0.008469486635531367
+        ],
+        "delta": 0.005478176188252298,
+        "down": 109,
+        "severe": 39,
+        "up": 195
+      },
+      "rank_only_vs_first": {
+        "ci95": [
+          0.015203297981432178,
+          0.026636939426808264
+        ],
+        "delta": 0.020719511805911993,
+        "down": 151,
+        "severe": 71,
+        "up": 277
+      }
+    },
+    "contribution_fitted_peer": 0.0044993597938874355,
+    "diagnostic": {
+      "best_fitted": 0.760476690821778,
+      "best_original": 0.7546008288926319,
+      "best_plus_two": 0.09767908368503375,
+      "best_union": 0.7619695819128669
+    },
+    "means": {
+      "first": 0.6572963370562765,
+      "first_fit": 0.6627976071367443,
+      "fit_rank": 0.6834940250504409,
+      "rank_only": 0.6780158488621886
+    },
+    "n": 2048,
+    "new_rank": [
+      1573,
+      253,
+      222
+    ],
+    "odd": 0,
+    "old_rank": [
+      1620,
+      232,
+      196
+    ],
+    "pairs": "cf68d9e84d5e512506ba8e5542bf9596704194d36e5df9965a56d546013e4559",
+    "passed": true,
+    "protocol": "d1700269f097a1af365749e4aac4c2d01aee38f15596b2934a120f292a1eb4b8",
+    "seal": "6cc576c972cd97abe1b6ccdef1e87012e8475b9048f34f707185b73899bdab96",
+    "status": "completed"
+  }
+}

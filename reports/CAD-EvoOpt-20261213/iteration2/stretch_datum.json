@@ -1,0 +1,95 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/stretch_datum/report.json",
+  "sha256": "8deb8e1c1567e43e8034178830f90db00eebb8a7de29e98fd56d2adba20b6bf9",
+  "data": {
+    "changed": 68,
+    "max_drift": {
+      "iou_scale_aligned": 0.000011066195972797566,
+      "iou_translation_aligned": 7.461360692628816e-7
+    },
+    "n": 96,
+    "over_cuts": {
+      "iou_paper_normalized": {
+        "ci95": [
+          0.0005561557357754437,
+          0.007794690542507648
+        ],
+        "delta": 0.004260514754068779
+      },
+      "iou_raw": {
+        "ci95": [
+          -0.0033225546791043944,
+          0.0029232794909441586
+        ],
+        "delta": -0.000008540057554486157
+      },
+      "iou_scale_aligned": {
+        "ci95": [
+          0.003056055620069469,
+          0.00892367052240958
+        ],
+        "delta": 0.006023405582687391
+      },
+      "iou_translation_aligned": {
+        "ci95": [
+          -0.011599153752680676,
+          0.0019152726186965703
+        ],
+        "delta": -0.004019137350620655
+      },
+      "valid_single": {
+        "ci95": [
+          0,
+          0
+        ],
+        "delta": 0
+      }
+    },
+    "over_free": {
+      "iou_paper_normalized": {
+        "ci95": [
+          0.00005800213976798502,
+          0.0010551069026011701
+        ],
+        "delta": 0.0004746089262247562
+      },
+      "iou_raw": {
+        "ci95": [
+          0.0009992996047008893,
+          0.010286041053903997
+        ],
+        "delta": 0.004875063716831891
+      },
+      "iou_scale_aligned": {
+        "ci95": [
+          -8.282536681307318e-8,
+          3.6689018802527385e-9
+        ],
+        "delta": -2.6434552044356602e-8
+      },
+      "iou_translation_aligned": {
+        "ci95": [
+          -6.057769307051879e-9,
+          -1.254494195773747e-11
+        ],
+        "delta": -2.114527019689134e-9
+      },
+      "valid_single": {
+        "ci95": [
+          0,
+          0
+        ],
+        "delta": 0
+      }
+    },
+    "pairs": "f51c38ac5bf0602743848ff6718b04b25d46849109e5b63c735b4e22706b3b97",
+    "passed": false,
+    "protocol": "33707b1278d6e279d85efbe9ccb3536cecbce417cdced067f37e5a2e0d83349e",
+    "raw_down": 18,
+    "raw_up": 39,
+    "scoring": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+    "seal": "affabd728d639c1a28f20d719aba730f0224bd78797db4f1725831af936e4ff4",
+    "status": "completed",
+    "timeouts": 0
+  }
+}

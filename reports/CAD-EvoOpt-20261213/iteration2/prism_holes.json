@@ -1,0 +1,31 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/prism_holes/report.json",
+  "sha256": "43ee11261d965c4e24e902814c4a2b37dd41c7dce51d95dd5ba23b4bb4ca1f36",
+  "data": {
+    "blind": {
+      "accepted": 0,
+      "axis_and_bore": 0,
+      "bore": 0,
+      "n": 24,
+      "solid_without_bore": 0
+    },
+    "n": 36,
+    "scripts": {
+      "iter27_planes.py": "c4412d8b2edaaa02da0951e831c9361b93de8cf621bcbf25802a277b31874656",
+      "iter28_gate.py": "9bfa0123fae5f87f15866d74fd598018345a0eb4579056e492662630284ac46e",
+      "iter28_holes.py": "fa0e4a35016f0236a00c13eeb4afe71dfadabf46963ef15f116ecd0e985c3eee",
+      "iter28_prism.py": "3d5cd57b497bffcc94e8aaf15ab67e98e175079ad095fc395062928888a98197",
+      "iter28_section.py": "ded8f88a99863b33851742b07a5acf8a7d7bdfea98aed1d72eb43e68158c5b53"
+    },
+    "seal": "f1334f26ee339e3e3aaacd6230a69608e2cfc667ad9970705e44045b79ff0df2",
+    "status": "completed",
+    "through": {
+      "accepted": 9,
+      "axis_and_bore": 9,
+      "bore": 9,
+      "n": 12,
+      "solid_without_bore": 0
+    },
+    "type": "synthetic shape screen only"
+  }
+}

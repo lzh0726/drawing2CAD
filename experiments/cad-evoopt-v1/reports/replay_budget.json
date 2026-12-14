@@ -1,0 +1,85 @@
+{
+  "status": "completed",
+  "source_sha256": "7247e913f6f7abbc4c509407195f21f95078f1264d54056ff74bda9ca6fce17b",
+  "script_sha256": "4f52d5be66f1330e99192258ad79ef4b6ee7dd4b112c88d0d97d3bd1e7d3e272",
+  "n": 596,
+  "source": "RFT training pilot; retrospective reuse. No new generations or evaluation inputs.",
+  "estimator": "Uniform subsets of 4 per case including failed slots. Single-solid eligibility. No valid choice scores zero.",
+  "curve": [
+    {
+      "k": 1,
+      "valid_single": 0.8691275167785235,
+      "silhouette": 0.45950852270063336,
+      "v2": 0.45950852270063336,
+      "weighted_without_band": 0.45950852270063336,
+      "oracle_inside_band": 0.45950852270063336,
+      "oracle_all": 0.45950852270063336
+    },
+    {
+      "k": 2,
+      "valid_single": 0.958333333333333,
+      "silhouette": 0.5272706223178265,
+      "v2": 0.5298425236241457,
+      "weighted_without_band": 0.5294479048594314,
+      "oracle_inside_band": 0.5371770805658749,
+      "oracle_all": 0.5492716632973288
+    },
+    {
+      "k": 3,
+      "valid_single": 0.9798657718120806,
+      "silhouette": 0.5504135567844141,
+      "v2": 0.556215735961813,
+      "weighted_without_band": 0.5557855849122165,
+      "oracle_inside_band": 0.5671867681956034,
+      "oracle_all": 0.5870795333461001
+    },
+    {
+      "k": 4,
+      "valid_single": 0.988255033557047,
+      "silhouette": 0.5635298058368772,
+      "v2": 0.5723556920237662,
+      "weighted_without_band": 0.5712392389712571,
+      "oracle_inside_band": 0.585037031264988,
+      "oracle_all": 0.6092128561035182
+    }
+  ],
+  "band_size_k4": {
+    "4": 35,
+    "3": 101,
+    "1": 272,
+    "2": 181,
+    "0": 7
+  },
+  "loss_k4": {
+    "ranking": {
+      "mean": 0.012681339241221525,
+      "ci95": [
+        0.009840125562039889,
+        0.015778707298069385
+      ],
+      "cases": 128
+    },
+    "band": {
+      "mean": 0.024175824838529935,
+      "ci95": [
+        0.019228942990381782,
+        0.029594874189846493
+      ],
+      "cases": 150
+    },
+    "total": {
+      "mean": 0.03685716407975146,
+      "ci95": [
+        0.03130113530365256,
+        0.042718468754034206
+      ],
+      "cases": 252
+    }
+  },
+  "band_effect_ci95": [
+    -0.002200144888479185,
+    0.004432603100149376
+  ],
+  "cases_below_060_even_with_oracle": 243,
+  "cases_oracle_ge_060_selected_below": 51
+}

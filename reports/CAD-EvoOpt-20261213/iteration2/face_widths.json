@@ -1,0 +1,12 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/face_widths/report.json",
+  "sha256": "837f6c9828d74281a415761844c2566b56ec1a9e59964c2cc524c72646eada0d",
+  "data": {
+    "different": 20000,
+    "features": "50c0fb2a5a20db39ee229732ba9b022b1bdb6a2d0feb1b2acea66660e86d155a",
+    "matched_views": 160000,
+    "n": 20000,
+    "protocol": "48d077181e8669e56effe25f313f843cac92c2556a4f7b380cc819504da0c980",
+    "status": "completed"
+  }
+}

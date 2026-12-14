@@ -1,0 +1,85 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/dev8/report.json",
+  "sha256": "7474df5acf957f1a2c24684d39eaec01522d41203312cc20da4a82a45df5dac3",
+  "data": {
+    "added": 295,
+    "ceiling_promising": false,
+    "methods": {
+      "k3": {
+        "ci95": [
+          0,
+          0
+        ],
+        "delta": 0,
+        "gain": 0,
+        "hurt": 0,
+        "mean": {
+          "iou_paper_normalized": 0.6333492467404191,
+          "iou_raw": 0.36432370231549516,
+          "iou_scale_aligned": 0.5530591182409089,
+          "iou_translation_aligned": 0.41064850290265986,
+          "valid_single": 1
+        },
+        "switched": 0
+      },
+      "k8": {
+        "ci95": [
+          -0.02802380916730081,
+          -0.00032791647672137937
+        ],
+        "delta": -0.011216475322715675,
+        "gain": 2,
+        "hurt": 5,
+        "mean": {
+          "iou_paper_normalized": 0.6221327714177036,
+          "iou_raw": 0.374652080010104,
+          "iou_scale_aligned": 0.5425558597407006,
+          "iou_translation_aligned": 0.415316143654992,
+          "valid_single": 1
+        },
+        "switched": 7
+      },
+      "oracle3": {
+        "ci95": [
+          0,
+          0
+        ],
+        "delta": 0,
+        "gain": 0,
+        "hurt": 0,
+        "mean": {
+          "iou_paper_normalized": 0.7177428456558523,
+          "iou_raw": 0.45466199707763005,
+          "iou_scale_aligned": 0.6320907904159011,
+          "iou_translation_aligned": 0.4708851491337114,
+          "valid_single": 1
+        },
+        "switched": 0
+      },
+      "oracle8": {
+        "ci95": [
+          0.006157578937826979,
+          0.02074128994855791
+        ],
+        "delta": 0.012913926118158359,
+        "gain": 17,
+        "hurt": 0,
+        "mean": {
+          "iou_paper_normalized": 0.7306567717740106,
+          "iou_raw": 0.46321053594311873,
+          "iou_scale_aligned": 0.6347302463453647,
+          "iou_translation_aligned": 0.49552050293373784,
+          "valid_single": 1
+        },
+        "switched": 17
+      }
+    },
+    "n": 60,
+    "pass_gate": false,
+    "protocol": "088c07f4d9bf88f078180e3677f00c2242af241417b7593a66e4514c631c79ce",
+    "scored": 290,
+    "scorer": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+    "seal": "7bb91b8448c86c3daffc18f8eaadd013335966dbb76a1b7f3d708439afaa7e3e",
+    "timeouts": 0
+  }
+}

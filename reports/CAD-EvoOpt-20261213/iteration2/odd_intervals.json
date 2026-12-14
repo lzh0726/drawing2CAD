@@ -1,0 +1,377 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/odd_intervals/report.json",
+  "sha256": "392874ece65a4926153a5f4527348c0b550cba069f2e4dd0625a9fcfd22dc68c",
+  "data": {
+    "audit": [
+      {
+        "details": [
+          {
+            "selected": false,
+            "slot": 0,
+            "values": {
+              "96": [
+                {
+                  "best": 0.2704544064923798,
+                  "odd": 58,
+                  "peer": 58,
+                  "target": 0
+                },
+                {
+                  "best": 0.3140202915824012,
+                  "odd": 58,
+                  "peer": 58,
+                  "target": 0
+                }
+              ],
+              "192": [
+                {
+                  "best": 0.27175735292721254,
+                  "odd": 253,
+                  "peer": 253,
+                  "target": 0
+                },
+                {
+                  "best": 0.3147416194686946,
+                  "odd": 247,
+                  "peer": 247,
+                  "target": 0
+                }
+              ],
+              "288": [
+                {
+                  "best": 0.2717581107913702,
+                  "odd": 628,
+                  "peer": 628,
+                  "target": 0
+                },
+                {
+                  "best": 0.31481456054117535,
+                  "odd": 628,
+                  "peer": 628,
+                  "target": 0
+                }
+              ]
+            }
+          }
+        ],
+        "index": 557,
+        "old_clean": false,
+        "selected": 1
+      },
+      {
+        "details": [
+          {
+            "selected": false,
+            "slot": 2,
+            "values": {
+              "96": [
+                {
+                  "best": 0.4255005043096014,
+                  "odd": 124,
+                  "peer": 124,
+                  "target": 0
+                },
+                {
+                  "best": 0.48774620400488666,
+                  "odd": 124,
+                  "peer": 124,
+                  "target": 0
+                }
+              ],
+              "192": [
+                {
+                  "best": 0.4259118005293456,
+                  "odd": 472,
+                  "peer": 472,
+                  "target": 0
+                },
+                {
+                  "best": 0.48836139304625675,
+                  "odd": 472,
+                  "peer": 472,
+                  "target": 0
+                }
+              ],
+              "288": [
+                {
+                  "best": 0.4254800322634617,
+                  "odd": 1078,
+                  "peer": 1078,
+                  "target": 0
+                },
+                {
+                  "best": 0.4878393989967172,
+                  "odd": 1078,
+                  "peer": 1078,
+                  "target": 0
+                }
+              ]
+            }
+          }
+        ],
+        "index": 752,
+        "old_clean": false,
+        "selected": 0
+      },
+      {
+        "details": [
+          {
+            "selected": false,
+            "slot": 0,
+            "values": {
+              "96": [
+                {
+                  "best": 0.2698441524137492,
+                  "odd": 0,
+                  "peer": 0,
+                  "target": 0
+                },
+                {
+                  "best": 0.30569409331754877,
+                  "odd": 0,
+                  "peer": 0,
+                  "target": 0
+                }
+              ],
+              "192": [
+                {
+                  "best": 0.2694415365786915,
+                  "odd": 0,
+                  "peer": 0,
+                  "target": 0
+                },
+                {
+                  "best": 0.30528976795727064,
+                  "odd": 0,
+                  "peer": 0,
+                  "target": 0
+                }
+              ],
+              "288": [
+                {
+                  "best": 0.26984018934483256,
+                  "odd": 0,
+                  "peer": 0,
+                  "target": 0
+                },
+                {
+                  "best": 0.3056912747154844,
+                  "odd": 0,
+                  "peer": 0,
+                  "target": 0
+                }
+              ]
+            }
+          },
+          {
+            "selected": true,
+            "slot": 1,
+            "values": {
+              "96": [
+                {
+                  "best": 0.7185624982928835,
+                  "odd": 91,
+                  "peer": 91,
+                  "target": 0
+                },
+                {
+                  "best": 0.822050151097594,
+                  "odd": 95,
+                  "peer": 95,
+                  "target": 0
+                }
+              ],
+              "192": [
+                {
+                  "best": 0.7166093306185976,
+                  "odd": 382,
+                  "peer": 382,
+                  "target": 0
+                },
+                {
+                  "best": 0.8189144844744806,
+                  "odd": 383,
+                  "peer": 383,
+                  "target": 0
+                }
+              ],
+              "288": [
+                {
+                  "best": 0.7165449416812889,
+                  "odd": 846,
+                  "peer": 846,
+                  "target": 0
+                },
+                {
+                  "best": 0.8189458744950592,
+                  "odd": 864,
+                  "peer": 864,
+                  "target": 0
+                }
+              ]
+            }
+          },
+          {
+            "selected": false,
+            "slot": 2,
+            "values": {
+              "96": [
+                {
+                  "best": 0.3930433165562615,
+                  "odd": 0,
+                  "peer": 0,
+                  "target": 0
+                },
+                {
+                  "best": 0.45642076273480203,
+                  "odd": 0,
+                  "peer": 0,
+                  "target": 0
+                }
+              ],
+              "192": [
+                {
+                  "best": 0.39304945338037417,
+                  "odd": 0,
+                  "peer": 0,
+                  "target": 0
+                },
+                {
+                  "best": 0.45663317555168265,
+                  "odd": 0,
+                  "peer": 0,
+                  "target": 0
+                }
+              ],
+              "288": [
+                {
+                  "best": 0.39282515610179686,
+                  "odd": 0,
+                  "peer": 0,
+                  "target": 0
+                },
+                {
+                  "best": 0.4576678229332136,
+                  "odd": 0,
+                  "peer": 0,
+                  "target": 0
+                }
+              ]
+            }
+          }
+        ],
+        "index": 1494,
+        "old_clean": false,
+        "selected": 1
+      },
+      {
+        "details": [
+          {
+            "selected": true,
+            "slot": 0,
+            "values": {
+              "96": [
+                {
+                  "best": 0.44551410375020745,
+                  "odd": 0,
+                  "peer": 0,
+                  "target": 0
+                },
+                {
+                  "best": 0.5391327448563542,
+                  "odd": 0,
+                  "peer": 0,
+                  "target": 0
+                }
+              ],
+              "192": [
+                {
+                  "best": 0.44597087219137377,
+                  "odd": 0,
+                  "peer": 0,
+                  "target": 0
+                },
+                {
+                  "best": 0.5396177233032037,
+                  "odd": 0,
+                  "peer": 0,
+                  "target": 0
+                }
+              ],
+              "288": [
+                {
+                  "best": 0.4465127278852313,
+                  "odd": 0,
+                  "peer": 0,
+                  "target": 0
+                },
+                {
+                  "best": 0.5404241679802346,
+                  "odd": 0,
+                  "peer": 0,
+                  "target": 0
+                }
+              ]
+            }
+          },
+          {
+            "selected": false,
+            "slot": 2,
+            "values": {
+              "96": [
+                {
+                  "best": 0.4985493759081073,
+                  "odd": 8,
+                  "peer": 8,
+                  "target": 0
+                },
+                {
+                  "best": 0.6155084277070796,
+                  "odd": 8,
+                  "peer": 8,
+                  "target": 0
+                }
+              ],
+              "192": [
+                {
+                  "best": 0.49880812392153834,
+                  "odd": 32,
+                  "peer": 32,
+                  "target": 0
+                },
+                {
+                  "best": 0.6154417190275915,
+                  "odd": 34,
+                  "peer": 34,
+                  "target": 0
+                }
+              ],
+              "288": [
+                {
+                  "best": 0.49976658579628436,
+                  "odd": 77,
+                  "peer": 77,
+                  "target": 0
+                },
+                {
+                  "best": 0.6165682816293495,
+                  "odd": 76,
+                  "peer": 76,
+                  "target": 0
+                }
+              ]
+            }
+          }
+        ],
+        "index": 1528,
+        "old_clean": true,
+        "selected": 0
+      }
+    ],
+    "n": 4,
+    "notes": "Diagnostic only. No amendments to the primary gain, sample set or gate.",
+    "protocol": "c23029d999e3860abed57a0157986b8bd6e0477aa7939d0746ab203ccabdad23",
+    "selection_differences": 0,
+    "status": "completed"
+  }
+}

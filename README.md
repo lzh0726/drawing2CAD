@@ -1,5 +1,13 @@
 # Drawing2CAD 本地工作台
 
+## 2026-12-14 更新 · 八视图生成 CAD
+
+给定同一零件的八张有序渲染图，系统生成并执行 CadQuery 程序，再用渲染差异、尺寸优化和训练库检索选择最终实体。固定 500 题上，冻结 Qwen4-35B-A3B 的多候选方案平均 Norm IoU 为 **0.599239**，加入检索、朝向匹配和几何排序后为 **0.710531**。最终 500 题均得到有效单实体，其中 366 题采用训练库程序。原坐标 IoU 为 0.387663，归一化分数不能单独证明位置或绝对尺寸正确。
+
+[实验总览与离线复算](reports/CAD-EvoOpt-20261213/README.md) · [12 月 12–14 日工作全记录](reports/CAD-EvoOpt-20261213/iteration2/Drawing2CAD_八视图重建实验全记录_20261212中午至1214.md) · [实验源码](experiments/cad-evoopt-v1/) · [逐题结果](reports/CAD-EvoOpt-20261213/iteration2/test500_pose_pairs.csv)
+
+下文保留此前本地工作台的安装与使用说明。启动工作台不会自动运行上述实验。
+
 > 仓库说明（2026-10-30）：根目录包含本地前后端源码；服务器上的代码、A2/A3 训练评估及 A4 数据准备脚本另存于 [server-snapshot/](server-snapshot/README.md)，保留双方版本。下文和 `docs/` 中的阶段记录保留编写时的状态，不代表服务器当前实验进度。数据集、模型权重、任务数据库、运行日志及真实连接凭据不随源码发布；部分训练工具包含原开发环境路径，使用前需按部署环境调整。首次使用请按第 3 节安装依赖并构建前端。
 
 本项目实现本地前端、任务后端、Agent 工作流、CAD 预览和服务器推理接口。技术栈为 React + TypeScript + Three.js、FastAPI + LangGraph、SQLite、CadQuery/OpenCascade。

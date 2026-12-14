@@ -1,0 +1,144 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/material_diagnostic_stable/report.json",
+  "sha256": "8648769c9b26bb66c187fa8ea89dee03a4f5c394b08ed03b1f4c4630fc0246e9",
+  "data": {
+    "n": 200,
+    "unavailable": 2,
+    "complete_cases": {
+      "n": 198,
+      "selected": 0.6730281019534308,
+      "upper": 0.7595088287356145,
+      "regret": 0.08648072678218376,
+      "severe": 56,
+      "cost": 17.123183902872384,
+      "mean_fill_error": 0.12801532580871677,
+      "underfill": 18,
+      "overfill": 27
+    },
+    "by_group": {
+      "low_fill": {
+        "yes": {
+          "n": 63,
+          "selected": 0.561250358104227,
+          "upper": 0.6476149100133974,
+          "regret": 0.08636455190917058,
+          "severe": 22,
+          "cost": 5.440966770277747,
+          "mean_fill_error": 0.13078720109572164,
+          "underfill": 0,
+          "overfill": 15
+        },
+        "no": {
+          "n": 135,
+          "selected": 0.7251910490830595,
+          "upper": 0.8117259908059828,
+          "regret": 0.08653494172292324,
+          "severe": 34,
+          "cost": 11.682217132594637,
+          "mean_fill_error": 0.12672178400811449,
+          "underfill": 18,
+          "overfill": 12
+        },
+        "regret_delta": -0.0001703898137526555,
+        "ci95": [
+          -0.03953243100995034,
+          0.03919895408846214
+        ]
+      },
+      "flat_envelope": {
+        "yes": {
+          "n": 49,
+          "selected": 0.8123261306983092,
+          "upper": 0.8590843713656863,
+          "regret": 0.04675824066737719,
+          "severe": 10,
+          "cost": 2.2911537927014822,
+          "mean_fill_error": 0.05424012492056755,
+          "underfill": 2,
+          "overfill": 2
+        },
+        "no": {
+          "n": 149,
+          "selected": 0.6272186831044442,
+          "upper": 0.726762509347202,
+          "regret": 0.09954382624275773,
+          "severe": 46,
+          "cost": 14.832030110170901,
+          "mean_fill_error": 0.15227696905381283,
+          "underfill": 16,
+          "overfill": 25
+        },
+        "regret_delta": -0.052785585575380545,
+        "ci95": [
+          -0.09115272708186509,
+          -0.010809496497978043
+        ]
+      },
+      "low_relative_volume_area": {
+        "yes": {
+          "n": 74,
+          "selected": 0.5242444410676087,
+          "upper": 0.6200257699669262,
+          "regret": 0.09578132889931744,
+          "severe": 29,
+          "cost": 7.08781833854949,
+          "mean_fill_error": 0.16442422784682717,
+          "underfill": 4,
+          "overfill": 19
+        },
+        "no": {
+          "n": 124,
+          "selected": 0.7618183511917442,
+          "upper": 0.8427487186459611,
+          "regret": 0.08093036745421688,
+          "severe": 27,
+          "cost": 10.035365564322893,
+          "mean_fill_error": 0.10628743265694122,
+          "underfill": 14,
+          "overfill": 8
+        },
+        "regret_delta": 0.014850961445100563,
+        "ci95": [
+          -0.02531417297240531,
+          0.05277294293405614
+        ]
+      },
+      "candidate_fill_spread": {
+        "yes": {
+          "n": 79,
+          "selected": 0.529872555830477,
+          "upper": 0.6871860732239665,
+          "regret": 0.15731351739348945,
+          "severe": 33,
+          "cost": 12.427767874085667,
+          "mean_fill_error": 0.21749309203982986,
+          "underfill": 14,
+          "overfill": 19
+        },
+        "no": {
+          "n": 119,
+          "selected": 0.7680641367745515,
+          "upper": 0.8075214143273812,
+          "regret": 0.039457277552829566,
+          "severe": 23,
+          "cost": 4.695416028786719,
+          "mean_fill_error": 0.06861411965528882,
+          "underfill": 4,
+          "overfill": 8
+        },
+        "regret_delta": 0.11785623984065988,
+        "ci95": [
+          0.0718213766687631,
+          0.16536849938830997
+        ]
+      }
+    },
+    "all200": {
+      "value": 0.6701847721385235,
+      "oracle": 0.759634543929766
+    },
+    "protocol": "cb8e12aedd763aa2fb2e78bdf4409f67426171fd5dce17b2f67d4e5e09cf24e6",
+    "shape": "2fcc36ff7ab6bbda554be22696523e813c06574e5113f745d3661dee3d10b26a",
+    "source": "de0efac99829b482326cd18f0a858e62bc5b50b857944cb4e07c14f75075aa5e"
+  }
+}

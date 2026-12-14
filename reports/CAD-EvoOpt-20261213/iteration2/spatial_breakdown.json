@@ -1,0 +1,41 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/spatial_breakdown/report.json",
+  "sha256": "aeac21da95b81aa9c16f05e7691b234af151f30947f6bd4ae721432cad488321",
+  "data": {
+    "absolute_delta": {
+      "0.1": {
+        "gain": 26,
+        "gain_sum": 5.664986282514807,
+        "loss": 17,
+        "loss_sum": -5.22823073857001
+      },
+      "0.2": {
+        "gain": 13,
+        "gain_sum": 3.865719843269864,
+        "loss": 9,
+        "loss_sum": -3.9953427037216325
+      },
+      "0.3": {
+        "gain": 5,
+        "gain_sum": 2.0159459902939165,
+        "loss": 6,
+        "loss_sum": -3.208686248468783
+      },
+      "1e-06": {
+        "gain": 49,
+        "gain_sum": 6.5585646188046525,
+        "loss": 34,
+        "loss_sum": -5.656729434093268
+      }
+    },
+    "n": 200,
+    "near_best": {
+      "first": 87,
+      "spatial": 107,
+      "value": 90
+    },
+    "paired": "711b2514160cdd6a5c8cadd2111d6443588f78a21fa43b0b4db6decc144256eb",
+    "paired_upper": 0.7029775952325467,
+    "stats": "80c6d75cd0e1928a3fd2cccb8b39600336882a46b8fcf124f6446e338b23491e"
+  }
+}

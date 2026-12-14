@@ -1,0 +1,48 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/material_retest/report.json",
+  "sha256": "f983e43197d29ca4a250753792d3f2745093aa30f4943f8e50ecc85f9d9eea87",
+  "data": {
+    "coverage": 0.9660613650594866,
+    "diagnostic": {
+      "ci95": [
+        0.02503599532028745,
+        0.029644016309167884
+      ],
+      "delta": 0.02735383387509047,
+      "gains": 2469,
+      "large_losses": 262,
+      "losses": 1116,
+      "n": 7985,
+      "new": 0.6991059252373375,
+      "old": 0.671752091362247,
+      "sum_losses": -74.09046619451996
+    },
+    "grid": {
+      "accepted": 17720,
+      "grid": "5b9ef7f300be3c3034600f6abfd85e72212a0a73c0f656b70246cea8fc23f89a",
+      "lineage": "a4af83aff2a95f3026c058b084967b1310be5a638ee19b16ea20aaa5556c5bd8",
+      "mesh_count": 17996,
+      "recovery": "6621d091e29a2f3201f9e9d741f90b9abf06a1c7bcf1a487b94062c14c252a16"
+    },
+    "measured": 7714,
+    "n": 7985,
+    "oracle": 0.7198358221003734,
+    "passed": true,
+    "protocol": "6c3290ee9e116f23eb446945b282fb4409ae6ac927c09f6211a4999da58f2b01",
+    "shuffled": {
+      "ci95": [
+        -0.04925008304430074,
+        -0.043222430363840436
+      ],
+      "delta": -0.04620467016808757,
+      "gains": 1416,
+      "large_losses": 1648,
+      "losses": 3143,
+      "n": 7985,
+      "new": 0.6255474211941595,
+      "old": 0.671752091362247,
+      "sum_losses": -479.6083525649882
+    },
+    "status": "completed"
+  }
+}

@@ -1,0 +1,408 @@
+{
+  "n": 596,
+  "comparable": 569,
+  "groups": {
+    "gain": {
+      "n": 98,
+      "dominant": {
+        "edge": 86,
+        "aspect": 7,
+        "shade": 5
+      },
+      "sum_iou_change": 11.44210378472538,
+      "edge_higher": 88
+    },
+    "loss": {
+      "n": 102,
+      "dominant": {
+        "edge": 82,
+        "aspect": 8,
+        "shade": 12
+      },
+      "sum_iou_change": -7.934115531167832,
+      "edge_higher": 93
+    }
+  },
+  "switches": 200,
+  "comparisons": {
+    "old": {
+      "selected_iou": 0.5635298058368772,
+      "top1": 291,
+      "gain_vs_new": 102,
+      "loss_vs_new": 98,
+      "delta_vs_new": -0.005885886331472388
+    },
+    "new": {
+      "selected_iou": 0.5694156921683496,
+      "top1": 299,
+      "gain_vs_new": 0,
+      "loss_vs_new": 0,
+      "delta_vs_new": 0.0
+    },
+    "mean_only": {
+      "selected_iou": 0.5705773983046873,
+      "top1": 306,
+      "gain_vs_new": 11,
+      "loss_vs_new": 6,
+      "delta_vs_new": 0.0011617061363377122
+    },
+    "sil_with_worst2": {
+      "selected_iou": 0.5629406682168275,
+      "top1": 290,
+      "gain_vs_new": 103,
+      "loss_vs_new": 99,
+      "delta_vs_new": -0.006475023951522069
+    },
+    "omit_sil": {
+      "selected_iou": 0.5689629290386905,
+      "top1": 297,
+      "gain_vs_new": 4,
+      "loss_vs_new": 6,
+      "delta_vs_new": -0.00045276312965897617
+    },
+    "omit_aspect": {
+      "selected_iou": 0.56768667166774,
+      "top1": 289,
+      "gain_vs_new": 16,
+      "loss_vs_new": 26,
+      "delta_vs_new": -0.0017290205006094009
+    },
+    "omit_edge": {
+      "selected_iou": 0.5641802785417384,
+      "top1": 286,
+      "gain_vs_new": 86,
+      "loss_vs_new": 101,
+      "delta_vs_new": -0.005235413626611068
+    },
+    "omit_shade": {
+      "selected_iou": 0.5694924573645915,
+      "top1": 303,
+      "gain_vs_new": 14,
+      "loss_vs_new": 13,
+      "delta_vs_new": 7.676519624175321e-05
+    }
+  },
+  "avg_within_case_sd": {
+    "sil": 0.004439466407808179,
+    "aspect": 0.007619007306259462,
+    "edge": 0.04641256620899388,
+    "shade": 0.004792865486351075
+  },
+  "official_confirmation_sha256": "3a550874bcc131488714b4c37e5a527e50d8a7c46c6f48d1602462c7fbdf1cb6",
+  "top1_only": {
+    "old": 68,
+    "new": 76
+  },
+  "mean_gains_and_hurts": {
+    "gain": 0.11675616106862627,
+    "loss": -0.07778544638399833
+  },
+  "norm_delta_without_largest_loss_sensitivity_only": 0.006772899047093091,
+  "examples": [
+    {
+      "id": "103a871c-f4e3-8b20-2268-a066190b5cf6",
+      "largest_contributor": "edge",
+      "delta": -0.5218866794628412,
+      "old": {
+        "official": 0.8303344671747255,
+        "judge_score": 0.7220791625551194,
+        "view_means": {
+          "sil": 0.9635275955229642,
+          "aspect": 0.9993833605398879,
+          "edge": 0.6611140312833342,
+          "shade": 0.12676627470763152
+        },
+        "pred_bbox_ratios": [
+          1.0,
+          0.5,
+          0.06
+        ],
+        "target_bbox_ratios": [
+          1.0,
+          0.5,
+          0.0625
+        ],
+        "pred_solid_fraction": 0.9434513322353815,
+        "target_solid_fraction": 0.9209847044762325,
+        "voxel_norm": {
+          "160": 0.8685409140882676,
+          "256": 0.85200146896805
+        }
+      },
+      "new": {
+        "official": 0.3084477877118843,
+        "judge_score": 0.7260210742220135,
+        "view_means": {
+          "sil": 0.8720969617583733,
+          "aspect": 0.9565955447786312,
+          "edge": 0.7284355619359911,
+          "shade": 0.032414793320016524
+        },
+        "pred_bbox_ratios": [
+          1.0,
+          0.5,
+          0.1
+        ],
+        "target_bbox_ratios": [
+          1.0,
+          0.5,
+          0.0625
+        ],
+        "pred_solid_fraction": 0.5029961065788314,
+        "target_solid_fraction": 0.9209847044762325,
+        "voxel_norm": {
+          "160": 0.3545169259531281,
+          "256": 0.30651421746843
+        }
+      }
+    },
+    {
+      "id": "deed935c-c734-73d5-ce10-2b8e40d0b35f",
+      "largest_contributor": "edge",
+      "delta": -0.3963325944042578,
+      "old": {
+        "official": 0.7295555984884735,
+        "judge_score": 0.4646681777933251,
+        "view_means": {
+          "sil": 0.9214495975988536,
+          "aspect": 0.9845124990189779,
+          "edge": 0.15840980929367043,
+          "shade": 0.010308769114963354
+        },
+        "pred_bbox_ratios": [
+          0.31746031746031744,
+          0.19047619047619047,
+          1.0
+        ],
+        "target_bbox_ratios": [
+          0.37500000000000433,
+          0.25,
+          1.0
+        ],
+        "pred_solid_fraction": 0.8854633432811992,
+        "target_solid_fraction": 0.7334857297267319,
+        "voxel_norm": {
+          "160": 0.73134907603666,
+          "256": 0.724272547555562
+        }
+      },
+      "new": {
+        "official": 0.33322300408421573,
+        "judge_score": 0.5418616656770772,
+        "view_means": {
+          "sil": 0.7534439576878612,
+          "aspect": 0.971729610790805,
+          "edge": 0.3918655560468391,
+          "shade": 0.014890884218370069
+        },
+        "pred_bbox_ratios": [
+          0.3333333333333335,
+          0.18888888888888888,
+          1.0
+        ],
+        "target_bbox_ratios": [
+          0.37500000000000433,
+          0.25,
+          1.0
+        ],
+        "pred_solid_fraction": 0.4424599246816093,
+        "target_solid_fraction": 0.7334857297267319,
+        "voxel_norm": {
+          "160": 0.33157803807746794,
+          "256": 0.3387712909509355
+        }
+      }
+    },
+    {
+      "id": "0fcd59f4-5d8d-9633-fc62-60dcbf79a806",
+      "largest_contributor": "edge",
+      "delta": -0.3317724177258088,
+      "old": {
+        "official": 0.5219208210912252,
+        "judge_score": 0.40068010967594425,
+        "view_means": {
+          "sil": 0.7606996461090438,
+          "aspect": 0.960203128474353,
+          "edge": 0.0742513915213136,
+          "shade": 0.002002057347130829
+        },
+        "pred_bbox_ratios": [
+          1.0,
+          0.1,
+          0.05
+        ],
+        "target_bbox_ratios": [
+          1.0,
+          0.03571428571428571,
+          0.07142857142857142
+        ],
+        "pred_solid_fraction": 0.9999999999999998,
+        "target_solid_fraction": 0.9885714285714275,
+        "voxel_norm": {
+          "160": 0.5588003157063931,
+          "256": 0.4958388085851949
+        }
+      },
+      "new": {
+        "official": 0.19014840336541636,
+        "judge_score": 0.8344157135884007,
+        "view_means": {
+          "sil": 0.5099388294260707,
+          "aspect": 0.9269479007455182,
+          "edge": 0.8759985228681315,
+          "shade": 0.7131665063122353
+        },
+        "pred_bbox_ratios": [
+          1.0,
+          0.1,
+          0.14
+        ],
+        "target_bbox_ratios": [
+          1.0,
+          0.03571428571428571,
+          0.07142857142857142
+        ],
+        "pred_solid_fraction": 1.0,
+        "target_solid_fraction": 0.9885714285714275,
+        "voxel_norm": {
+          "160": 0.2040104620749782,
+          "256": 0.184686944229103
+        }
+      }
+    },
+    {
+      "id": "1c85d213-2e49-75c5-0610-d196e7fc09f0",
+      "largest_contributor": "edge",
+      "delta": 0.6475088010897243,
+      "old": {
+        "official": 0.1991121371748379,
+        "judge_score": 0.5659030906337941,
+        "view_means": {
+          "sil": 0.9459522604355137,
+          "aspect": 0.9399431553787018,
+          "edge": 0.4003086150461942,
+          "shade": 0.039595158870988995
+        },
+        "pred_bbox_ratios": [
+          0.9090909090909091,
+          0.9090681812499717,
+          1.0
+        ],
+        "target_bbox_ratios": [
+          1.0,
+          1.0,
+          0.9836065573770492
+        ],
+        "pred_solid_fraction": 0.7562884956424908,
+        "target_solid_fraction": 0.7419183881231937,
+        "scale_diagnostic": "Interior point common to both solids despite empty intersection from OCCT",
+        "voxel_norm": {
+          "160": 0.8907177530085235,
+          "256": 0.892506100438153
+        }
+      },
+      "new": {
+        "official": 0.8466209382645622,
+        "judge_score": 0.6535196718496282,
+        "view_means": {
+          "sil": 0.9280749060010822,
+          "aspect": 0.9340935613256947,
+          "edge": 0.5650579492982863,
+          "shade": 0.06449155759140528
+        },
+        "pred_bbox_ratios": [
+          0.9675907021725534,
+          1.0,
+          0.8387096774193549
+        ],
+        "target_bbox_ratios": [
+          1.0,
+          1.0,
+          0.9836065573770492
+        ],
+        "pred_solid_fraction": 0.7409423634171035,
+        "target_solid_fraction": 0.7419183881231937,
+        "voxel_norm": {
+          "160": 0.851849965605723,
+          "256": 0.8536444715727403
+        }
+      }
+    }
+  ],
+  "silhouette_margin_analysis": {
+    "silhouette_loss_under_0p03": {
+      "n": 138,
+      "gain": 75,
+      "loss": 63,
+      "mean_norm_change": 0.035955087748786516
+    },
+    "silhouette_loss_ge_0p03": {
+      "n": 62,
+      "gain": 23,
+      "loss": 39,
+      "mean_norm_change": -0.02344861057701598
+    }
+  },
+  "alignment": {
+    "n": 596,
+    "switched": 200,
+    "notes": "All-case paired change from switched pairs; identical choices have zero change. These are held-fixed selections.",
+    "iou_raw": {
+      "mean_change": -0.002291717834884604,
+      "switched_positive": 83,
+      "switched_negative": 106
+    },
+    "iou_translation_aligned": {
+      "mean_change": 0.0013261588736918398,
+      "switched_positive": 102,
+      "switched_negative": 92
+    },
+    "iou_scale_aligned": {
+      "mean_change": 0.0052380660281658815,
+      "switched_positive": 98,
+      "switched_negative": 102
+    },
+    "iou_paper_normalized": {
+      "mean_change": 0.005885886331472396,
+      "switched_positive": 98,
+      "switched_negative": 102
+    },
+    "regression_but_scale_better": 13,
+    "switched_scale_zero_choices": {
+      "old": 1,
+      "new": 1
+    }
+  },
+  "voxel_sample": {
+    "official": {
+      "n": 33,
+      "mean_change_on_checked": 0.11403008230660687,
+      "net_impact_all_80": null,
+      "gains": 21,
+      "losses": 12
+    },
+    "160": {
+      "n": 33,
+      "mean_change_on_checked": 0.09344848084013234,
+      "net_impact_all_80": null,
+      "gains": 21,
+      "losses": 12
+    },
+    "256": {
+      "n": 33,
+      "mean_change_on_checked": 0.09381665599703576,
+      "net_impact_all_80": null,
+      "gains": 19,
+      "losses": 14
+    },
+    "closed_mesh_pairs": 32,
+    "rank_flip_160_to_256": 2,
+    "n_diffs_exceed_0p1": 1
+  },
+  "voxel_sampling_rule": "Retrospective, 33 switched cases where abs(delta_norm)>=0.18 or either choice scored <0.10. Auxiliary evidence only.",
+  "sensitivity_single_pair": {
+    "id": "1c85d213-2e49-75c5-0610-d196e7fc09f0",
+    "official_net_delta": 0.005885886331472467,
+    "diagnostic_if_replacing_only_this_pair": 0.004734258093292627
+  }
+}

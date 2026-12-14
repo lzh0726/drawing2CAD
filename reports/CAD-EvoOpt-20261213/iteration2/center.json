@@ -1,0 +1,25 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/center/report.json",
+  "sha256": "2538da5f48be2a417166f9f80496ff59e7bb824549e01b4be549b7724eb1d0ff",
+  "data": {
+    "scope": "First 48 Dev-Mine calibration IDs. Centers in 256px input images. No reranking.",
+    "worker_sha256": "f4d34ed8c22831948c92b04a55b5c45b479c1992c752616cade6f9e8ad141568",
+    "probe_sha256": "35b5bd501f46b7f3e8863f31d3d093df04f1c2aa164046ec6c207f4d13fa9a6e",
+    "all": {
+      "n": 48,
+      "improved": 37,
+      "all_centers_within_2px": 48,
+      "per_view_mae": 4.9296875,
+      "bbox_mae": 0.10392530903501633,
+      "span_mae": 0.283101391144379
+    },
+    "offset_ge_4px": {
+      "n": 23,
+      "improved": 23,
+      "all_centers_within_2px": 23,
+      "per_view_mae": 9.78804347826087,
+      "bbox_mae": 0.1501025813768581,
+      "span_mae": 0.31646204207554474
+    }
+  }
+}

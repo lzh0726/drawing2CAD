@@ -1,0 +1,124 @@
+{
+  "primary": [
+    {
+      "batch": 0,
+      "position": 27,
+      "occt": 0,
+      "judge": 0.8136511625488675,
+      "norm160": 0.143675,
+      "norm256": 0.135022,
+      "open_edges": 0
+    },
+    {
+      "batch": 0,
+      "position": 27,
+      "occt": 0,
+      "judge": 0.7752524788555755,
+      "norm160": 0.307262,
+      "norm256": 0.294434,
+      "open_edges": 0
+    },
+    {
+      "batch": 0,
+      "position": 27,
+      "occt": 0,
+      "judge": 0.6825492838034599,
+      "norm160": 0.088614,
+      "norm256": 0.087792,
+      "open_edges": 0
+    },
+    {
+      "batch": 0,
+      "position": 27,
+      "occt": 0,
+      "judge": 0.7985940050135384,
+      "norm160": 0.143613,
+      "norm256": 0.13792,
+      "open_edges": 0
+    },
+    {
+      "batch": 0,
+      "position": 27,
+      "occt": 0,
+      "judge": 0.8051464563837142,
+      "norm160": 0.36339,
+      "norm256": 0.35212,
+      "open_edges": 0
+    },
+    {
+      "batch": 96,
+      "position": 11,
+      "occt": 0,
+      "judge": 0.7545953762704989,
+      "norm160": 0.190969,
+      "norm256": 0.189644,
+      "open_edges": 0
+    },
+    {
+      "batch": 96,
+      "position": 11,
+      "occt": 0,
+      "judge": 0.7531127784356909,
+      "norm160": 0.192814,
+      "norm256": 0.197438,
+      "open_edges": 0
+    },
+    {
+      "batch": 192,
+      "position": 41,
+      "occt": 0,
+      "judge": 0.84294344917943,
+      "norm160": 0.419585,
+      "norm256": 0.398191,
+      "open_edges": 0
+    },
+    {
+      "batch": 192,
+      "position": 41,
+      "occt": 0,
+      "judge": 0.8952925930299488,
+      "norm160": 0.501038,
+      "norm256": 0.483532,
+      "open_edges": 0
+    },
+    {
+      "batch": 192,
+      "position": 41,
+      "occt": 0,
+      "judge": 0.8655600009043912,
+      "norm160": 0.428386,
+      "norm256": 0.444537,
+      "open_edges": 0
+    },
+    {
+      "batch": 192,
+      "position": 41,
+      "occt": 0,
+      "judge": 0.7762815519173122,
+      "norm160": 0.46755,
+      "norm256": 0.44562,
+      "open_edges": 0
+    }
+  ],
+  "reserve": [
+    {
+      "batch": 0,
+      "position": 27,
+      "occt": 0,
+      "judge": 0.7647066642558609,
+      "norm160": 0.126649,
+      "norm256": 0.132762,
+      "open_edges": 0
+    },
+    {
+      "batch": 192,
+      "position": 41,
+      "occt": 0,
+      "judge": 0.8825772822229934,
+      "norm160": 0.433839,
+      "norm256": 0.451074,
+      "open_edges": 0
+    }
+  ],
+  "note": "First 240 training inputs only, valid single and OCCT normalized IoU below 0.01. Batch is zero-based offset, position is one-based within batch. Voxel IoUs are only diagnostic. No official grade or training selection changed."
+}

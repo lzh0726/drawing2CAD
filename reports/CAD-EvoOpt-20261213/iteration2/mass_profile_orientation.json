@@ -1,0 +1,39 @@
+{
+  "data": {
+    "changed": 158,
+    "compared_to_fixed": {
+      "ci95": [
+        -0.0004724545767936527,
+        0.00027808395747723426
+      ],
+      "delta": -0.00010340964496069036,
+      "gains": 63,
+      "large_losses": 21,
+      "losses": 95,
+      "n": 7985,
+      "new": 0.6980610972808922,
+      "old": 0.6981645069258529,
+      "sum_losses": -6.494437265862094
+    },
+    "compared_to_volume": {
+      "ci95": [
+        0.00797141703795159,
+        0.010481609844293183
+      ],
+      "delta": 0.009227804550011057,
+      "gains": 1006,
+      "large_losses": 92,
+      "losses": 403,
+      "n": 7985,
+      "new": 0.6980610972808922,
+      "old": 0.688833292730881,
+      "sum_losses": -27.033079705861226
+    },
+    "criterion": "diagnostic only, no replacement of registered selector",
+    "n": 7985,
+    "screen": "4eaa4c49e3a88ab5ee79fd838fe9f7383a1f7a5f8c0119a91de8f786363e9594",
+    "script": "0d6eeec7da1c8b750a9c938ad40b751d327e8aa3d326a1a192797000568f2a61"
+  },
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/mass_profile_screen/orientation.json",
+  "sha256": "6d9c8cdb9d7cfced44784e0d49d030b362a21c8620ff55a17308b94e20e58da8"
+}

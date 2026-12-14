@@ -1,0 +1,28 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/measurement_guard_check/report.json",
+  "sha256": "9f56470bf09271026f20a4820027e25e8dab865f74ae2efd05ece018ad763951",
+  "data": {
+    "matches": 5,
+    "n": 8,
+    "observations": 5,
+    "passed": true,
+    "scripts": {
+      "iter20_measurement_check": "22d6d525ef98c3c9b8549836df393a7e263619d00ce3ecae0aa316528b599bad",
+      "iter20_measurement_order": "2ef08ccaa75c3c2bfa0b9241fc3c92609462af0ccd52c06da490ea2faf79cedd",
+      "iter86_replay": "0a94efbabc5f33c96200dcc3f85c399656c2a0d35f2345e7e7e9fa23c9c143fd",
+      "test_iter86_replay": "5b7dc059ec39e627603d9a27b69e454885cb14ec26efc58fb34e7aa55dc3dadc"
+    },
+    "source": "a84f850d1c22ee7e892b22c660d74d3e69c424c740c2dad14acb30be2424c284",
+    "status": "completed",
+    "tests": [
+      "real fill and high-range flag",
+      "cache replay",
+      "existing good measurement unchanged",
+      "visual mismatch",
+      "insufficient observations",
+      "inconsistent volume",
+      "wrong program",
+      "restart after two attempts"
+    ]
+  }
+}

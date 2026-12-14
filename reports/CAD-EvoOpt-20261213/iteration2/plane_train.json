@@ -1,0 +1,44 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/plane_train/report.json",
+  "sha256": "3e57c4a6efdada03450929b5f64196a61a2c1e7c150ca931f99f719ea50c177d",
+  "data": {
+    "eligible": {
+      "complex": 1365,
+      "prism": 181
+    },
+    "n": 128,
+    "negative": {
+      "accepted": 16,
+      "correct_axis": 0,
+      "median_confidence": 0.1106920133966943,
+      "n": 64,
+      "precision": 0,
+      "thickness_median": null,
+      "within5": 0,
+      "wrong_axis": 16
+    },
+    "passed": false,
+    "prism": {
+      "accepted": 63,
+      "correct_axis": 61,
+      "median_confidence": 0.574838096187406,
+      "n": 64,
+      "precision": 0.9682539682539683,
+      "thickness_median": 0.021883926916069774,
+      "within5": 53,
+      "wrong_axis": 2
+    },
+    "seal": "897c62057d7a5bcef5c9896e3b1a673190b1c0cfa52d8aa101cbd34c7d0ede64",
+    "shuffled": {
+      "accepted": 1,
+      "correct_axis": 1,
+      "median_confidence": 0.07591126285984912,
+      "n": 64,
+      "precision": 1,
+      "thickness_median": null,
+      "within5": null,
+      "wrong_axis": 0
+    },
+    "status": "completed"
+  }
+}

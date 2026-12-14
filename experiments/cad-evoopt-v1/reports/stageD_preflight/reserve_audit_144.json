@@ -1,0 +1,63 @@
+{
+  "anchors": 29,
+  "applied": false,
+  "batches": [
+    {
+      "batch": 0,
+      "extra_norms": [
+        0.705803,
+        0.71175,
+        0.750124
+      ],
+      "low_kept": 13,
+      "previous_low": 34,
+      "primary": 25,
+      "reserve": 3,
+      "review_sha256": "7d66624148554de19f2bb4dd7c7f50042299fad873e84af44af60ff3348ddaf4",
+      "reviewed_codes": 58,
+      "reviewed_ids": 21,
+      "screened": 48
+    },
+    {
+      "batch": 48,
+      "extra_norms": [
+        0.73001,
+        0.847656
+      ],
+      "low_kept": 15,
+      "previous_low": 34,
+      "primary": 28,
+      "reserve": 2,
+      "review_sha256": "815575e0c2a3d35f76fc6a0ecbe9c61e89577ff579b1ffe281c920245a0feeae",
+      "reviewed_codes": 43,
+      "reviewed_ids": 17,
+      "screened": 48
+    },
+    {
+      "batch": 96,
+      "extra_norms": [
+        0.714373
+      ],
+      "low_kept": 16,
+      "previous_low": 39,
+      "primary": 25,
+      "reserve": 1,
+      "review_sha256": "c1d72e0c4b87175ecd55013a88931660a07de7fffca365fe4fca17458d397473",
+      "reviewed_codes": 56,
+      "reviewed_ids": 23,
+      "screened": 48
+    }
+  ],
+  "core": 49,
+  "extra_cases": 6,
+  "extra_low": 6,
+  "original_included": 78,
+  "remaining": {
+    "easy": 37,
+    "high": 57,
+    "mine": 159,
+    "n": 706,
+    "sub70": 612
+  },
+  "screened": 144
+}

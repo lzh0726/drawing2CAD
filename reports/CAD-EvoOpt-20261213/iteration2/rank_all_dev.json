@@ -1,0 +1,75 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/rank_all_dev/report.json",
+  "sha256": "9355c720ca1e4cd4c79cf87c2f59eaa5100f9b502134328e7e3273b72fab5977",
+  "data": {
+    "n": 60,
+    "metrics": {
+      "iou_paper_normalized": {
+        "before": 0.6333492467404191,
+        "after": 0.6469032934843378,
+        "delta": 0.01355404674391843,
+        "ci95": [
+          -0.02173009016246111,
+          0.05277770739966912
+        ],
+        "gain": 11,
+        "hurt": 10
+      },
+      "iou_scale_aligned": {
+        "before": 0.5530591182409089,
+        "after": 0.5717703607244232,
+        "delta": 0.0187112424835143,
+        "ci95": [
+          -0.019182964542140992,
+          0.0594080447901003
+        ],
+        "gain": 9,
+        "hurt": 12
+      },
+      "iou_raw": {
+        "before": 0.36432370231549516,
+        "after": 0.3721628855473958,
+        "delta": 0.007839183231900653,
+        "ci95": [
+          -0.038891984474159765,
+          0.058032468764142406
+        ],
+        "gain": 10,
+        "hurt": 10
+      },
+      "iou_translation_aligned": {
+        "before": 0.41064850290265986,
+        "after": 0.4373427526775442,
+        "delta": 0.026694249774884323,
+        "ci95": [
+          -0.014350762247955562,
+          0.06942493719636743
+        ],
+        "gain": 12,
+        "hurt": 8
+      },
+      "valid_single": {
+        "before": 1,
+        "after": 1,
+        "delta": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "gain": 0,
+        "hurt": 0
+      }
+    },
+    "changes": {
+      "retrieved_to_generated": 6,
+      "retrieved_to_retrieved": 11,
+      "generated_to_generated": 2,
+      "generated_to_retrieved": 2
+    },
+    "passed": false,
+    "scoring": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+    "seal": "3ac774c4f513ed91b98a5ae7e2ff64066889748919e142047666720498955209",
+    "protocol": "068571e02c9b5b6af765c93af064165376d98504c3a3a89b80b74fe8fc045f95",
+    "outputs": "c5ce92d5b5d77cee726d4501b5f4c96dcc776ee8bfde2c19e961dd7415950ffd"
+  }
+}

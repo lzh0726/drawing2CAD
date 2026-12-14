@@ -1,0 +1,30 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/nearest/report.json",
+  "sha256": "2c833c729e6205209cfbe1b6652e4ff299a0024d8b66ceaaa1ba7e8a52ccb9ec",
+  "data": {
+    "protocol": {
+      "pool": "405f7bac415024a83448e6cafe4588622371fb746a6a8d22a354e5f630da1011",
+      "script": "d3b8e82573498de629d4240e37d8f293f7c046df7c80001a5731257f6bae223d",
+      "manifest": "20f31d34d8020efa2cb72e6962a12efbc637c0a8bbc8cd707acd72f62fe90921",
+      "hypothesis": "Frequent high-similarity neighbors may justify template fitting",
+      "criterion": "At least 15/60 with top-ranked joint score >= 0.80 before considering a broad transfer trial"
+    },
+    "summary": {
+      "score": {
+        "mean": 0.8756705790758132,
+        "median": 0.9156455993652344,
+        "ge080": 51,
+        "ge090": 34,
+        "ge095": 11
+      },
+      "sil": {
+        "mean": 0.9404516965150833,
+        "median": 0.982728511095047,
+        "ge080": 55,
+        "ge090": 51,
+        "ge095": 41
+      }
+    },
+    "pass_for_broad_fit": true
+  }
+}

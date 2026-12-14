@@ -1,0 +1,86 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/axis_datum_val/report.json",
+  "sha256": "ae0e8059fd54b2e3f4fc651e6d93813e6f9b23524827247b73ec3c5047538976",
+  "data": {
+    "metrics": {
+      "iou_paper_normalized": {
+        "ci95": [
+          -0.03061386438492534,
+          0.04056989762236136
+        ],
+        "delta": 0.007111761354680932,
+        "gains": 6,
+        "large_losses": 2,
+        "losses": 4,
+        "n": 60,
+        "new": 0.7299180113844442,
+        "old": 0.7228062500297633,
+        "sum_losses": -1.1377466362133353
+      },
+      "iou_raw": {
+        "ci95": [
+          -0.01102860134001369,
+          0.029359002757110262
+        ],
+        "delta": 0.005231604909090201,
+        "gains": 5,
+        "large_losses": 2,
+        "losses": 5,
+        "n": 60,
+        "new": 0.40438032922813233,
+        "old": 0.39914872431904214,
+        "sum_losses": -0.42982498412774733
+      },
+      "iou_scale_aligned": {
+        "ci95": [
+          -0.034871106501964406,
+          0.04059778603794625
+        ],
+        "delta": 0.004262705780889612,
+        "gains": 6,
+        "large_losses": 2,
+        "losses": 4,
+        "n": 60,
+        "new": 0.6829271601843752,
+        "old": 0.6786644544034854,
+        "sum_losses": -1.1973372620415237
+      },
+      "iou_translation_aligned": {
+        "ci95": [
+          -0.020931903793342962,
+          0.03342210938852546
+        ],
+        "delta": 0.006549594699096487,
+        "gains": 6,
+        "large_losses": 3,
+        "losses": 4,
+        "n": 60,
+        "new": 0.5017286324388167,
+        "old": 0.4951790377397202,
+        "sum_losses": -0.880737575704591
+      },
+      "valid_single": {
+        "ci95": [
+          0,
+          0
+        ],
+        "delta": 0,
+        "gains": 0,
+        "large_losses": 0,
+        "losses": 0,
+        "n": 60,
+        "new": 1,
+        "old": 1,
+        "sum_losses": 0
+      }
+    },
+    "n": 60,
+    "pairs": "8633663d1f429e8f27c7e7b5f0e88d8a6b7652428e9d673cea4909f9d7ca749f",
+    "passed": false,
+    "protocol": "620ac5d8c5ee976b6fbcbf87552370256bd5d82b4fb6c46a7908b30d27a240d6",
+    "scoring": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+    "seal": "f824a5eb6f96c17dad0c8114c85c9b840467aa9791af66b4f5ffaf3ab91391cf",
+    "switched": 10,
+    "timeouts": 0
+  }
+}

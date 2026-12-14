@@ -1,0 +1,16 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/dev8_check/report.json",
+  "sha256": "32abdd1a3072851f842629f0d912e15c842dcbc9a440960f66fedf9a221d742d",
+  "data": {
+    "big_ceiling_gain": 1,
+    "captured": 1,
+    "ceiling_raised": 17,
+    "changed": 7,
+    "large_hurt": 2,
+    "new_checked": 290,
+    "original_digest": "7474df5acf957f1a2c24684d39eaec01522d41203312cc20da4a82a45df5dac3",
+    "picked_change": -0.011216475322715675,
+    "queries": 60,
+    "total_checked": 589
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/stretch_physical/report.json",
+  "sha256": "29af3f06e3c7696a88789389187a30a75a52725cb069b8688426d8f37faaa3b3",
+  "data": {
+    "accepted": 93,
+    "groups": {
+      "cut": {
+        "n": 32,
+        "norm": {
+          "delta": 0.02169866132168533,
+          "gains": 19,
+          "large_losses": 2,
+          "losses": 11
+        },
+        "outcomes": {
+          "accepted": 31,
+          "baseline": 1
+        },
+        "population": 283
+      },
+      "unchanged": {
+        "n": 64,
+        "norm": {
+          "delta": 0.018802072797142924,
+          "gains": 37,
+          "large_losses": 5,
+          "losses": 25
+        },
+        "outcomes": {
+          "accepted": 62,
+          "frame": 2
+        },
+        "population": 1188
+      }
+    },
+    "n": 96,
+    "pairs": "09bb3afc1056df8570f275a2f81778eb4fa8d81d3894b8b6903ef68fb89b97ac",
+    "passed": false,
+    "population": 7522,
+    "protocol": "08049c9a8db795f1b521aa21a8b3b2d6feff8ed99f22dc249bd9a7394d458ebb",
+    "scoring": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+    "seal": "7d319745475ec8b460d8f484fbe039d7730c641b10eead06821aaa9db97dce13",
+    "status": "completed",
+    "timeouts": 0,
+    "weighted": {
+      "iou_paper_normalized": {
+        "ci95": [
+          0.000051761314003804554,
+          0.007283655757531956
+        ],
+        "delta": 0.0037859058278440225
+      },
+      "iou_raw": {
+        "ci95": [
+          -0.010541524502822527,
+          -0.0005444742916267616
+        ],
+        "delta": -0.0048836037743863765
+      },
+      "iou_scale_aligned": {
+        "ci95": [
+          0.0030560847228963297,
+          0.008923674367625575
+        ],
+        "delta": 0.006023432017239435
+      },
+      "iou_translation_aligned": {
+        "ci95": [
+          -0.011599148313939815,
+          0.0019152748335121454
+        ],
+        "delta": -0.004019135236093636
+      },
+      "valid_single": {
+        "ci95": [
+          0,
+          0
+        ],
+        "delta": 0
+      }
+    }
+  }
+}

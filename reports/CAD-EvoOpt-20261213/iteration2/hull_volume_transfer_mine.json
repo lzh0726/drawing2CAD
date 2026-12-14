@@ -1,0 +1,92 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/hull_volume_transfer/mine/report.json",
+  "sha256": "c91a12de8e0eefa18c2c7e7c786c080b6a11c3dee1bd04255605c2e8ea88e981",
+  "data": {
+    "changed": 56,
+    "metrics": {
+      "iou_paper_normalized": {
+        "ci95": [
+          -0.010036117865430709,
+          0.008780167999548269
+        ],
+        "delta": -0.00055704313236999,
+        "gains": 29,
+        "initial": 0.6701847721385235,
+        "large_losses": 10,
+        "losses": 27,
+        "n": 200,
+        "new": 0.7086507177400807,
+        "old": 0.7092077608724507,
+        "sum_losses": -2.64565981494524
+      },
+      "iou_raw": {
+        "ci95": [
+          -0.04037052909682636,
+          0.008819695804922072
+        ],
+        "delta": -0.01510602501233337,
+        "gains": 27,
+        "initial": 0.4321025181145511,
+        "large_losses": 14,
+        "losses": 27,
+        "n": 200,
+        "new": 0.4473041916769154,
+        "old": 0.46241021668924875,
+        "sum_losses": -7.60843704616876
+      },
+      "iou_scale_aligned": {
+        "ci95": [
+          -0.013363797816460899,
+          0.0064353237499226
+        ],
+        "delta": -0.003304552577993665,
+        "gains": 28,
+        "initial": 0.6067619901835601,
+        "large_losses": 9,
+        "losses": 28,
+        "n": 200,
+        "new": 0.6421852046755248,
+        "old": 0.6454897572535185,
+        "sum_losses": -2.8875142626775
+      },
+      "iou_translation_aligned": {
+        "ci95": [
+          -0.017491853818775008,
+          0.02396925340670337
+        ],
+        "delta": 0.002985318560760816,
+        "gains": 30,
+        "initial": 0.5577282056014357,
+        "large_losses": 13,
+        "losses": 25,
+        "n": 200,
+        "new": 0.5684474506023746,
+        "old": 0.5654621320416138,
+        "sum_losses": -4.414244167770242
+      },
+      "valid_single": {
+        "ci95": [
+          0,
+          0
+        ],
+        "delta": 0,
+        "gains": 0,
+        "initial": 1,
+        "large_losses": 0,
+        "losses": 0,
+        "n": 200,
+        "new": 1,
+        "old": 1,
+        "sum_losses": 0
+      }
+    },
+    "n": 200,
+    "pairs": "ab7b5dee7513c29bf519ecb3ca2b50c2b2bdcf245839a22b9cb9e9caeb6e77ee",
+    "passed": false,
+    "protocol": "2f3aa1de8d69e59ac411d5e4fb7c570680f009d40815e5baaf32c72c71268114",
+    "scoring": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+    "seal": "602b3c4df82ba13bff18233bd2ab3de3b5123f9fb3fd9a7fbc5edd93c5fe8181",
+    "source": "b8aca9f381b15c919631d9025bdf9e87487d03f749edc7b05f924c8a45319daf",
+    "timeouts": 0
+  }
+}

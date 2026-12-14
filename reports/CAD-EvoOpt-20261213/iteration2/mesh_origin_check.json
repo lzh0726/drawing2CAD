@@ -1,0 +1,29 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/mesh_origin_check/report.json",
+  "sha256": "201a446566329780e02a534605a313fb9bbc12d151909b86badd39db7003082f",
+  "data": {
+    "above_tolerance": 91,
+    "groups": {
+      "control": {
+        "exposed": 8,
+        "max_fill_drift": 6.575498479044484e-11,
+        "median_area_residual": 2.7660253875805945e-10,
+        "multiple": 1,
+        "n": 8,
+        "reversed": 0
+      },
+      "unstable": {
+        "exposed": 7,
+        "max_fill_drift": 0.12474511067072613,
+        "median_area_residual": 0.5813338614707761,
+        "multiple": 4,
+        "n": 8,
+        "reversed": 0
+      }
+    },
+    "large": 50,
+    "n": 17996,
+    "source": "0ab91fa13e5cf5f246faf6311857a86a9f9a4a27375c478f261ca78123c4aac8",
+    "unavailable": 37
+  }
+}

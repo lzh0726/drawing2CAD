@@ -1,0 +1,68 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/interval_train_check/report.json",
+  "sha256": "45003ccf77137f3fc5411bfbdc0fad6e86fbdd2b57d2604de9d93ab8850c3c44",
+  "data": {
+    "n": 120,
+    "statistics": {
+      "all": {
+        "vox": {
+          "mae": 0.0589662723590474,
+          "correlation": 0.9358832590567168,
+          "ordered": 0.9090909090909091,
+          "meaningful_pairs": 55,
+          "top1": 0.6795818610048829
+        },
+        "interval": {
+          "mae": 0.01267937096660651,
+          "correlation": 0.9689826338970602,
+          "ordered": 0.9818181818181818,
+          "meaningful_pairs": 55,
+          "top1": 0.7000795432666305
+        }
+      },
+      "diagnostic": {
+        "vox": {
+          "mae": 0.0756243625971331,
+          "correlation": 0.9038273249760779,
+          "ordered": 0.9166666666666666,
+          "meaningful_pairs": 24,
+          "top1": 0.6637266782118678
+        },
+        "interval": {
+          "mae": 0.01908400376521863,
+          "correlation": 0.9429674978749369,
+          "ordered": 0.9583333333333334,
+          "meaningful_pairs": 24,
+          "top1": 0.6871514197332662
+        }
+      },
+      "confirmation": {
+        "vox": {
+          "mae": 0.04230818212096173,
+          "correlation": 0.9708174087551429,
+          "ordered": 0.9032258064516129,
+          "meaningful_pairs": 31,
+          "top1": 0.6954370437978981
+        },
+        "interval": {
+          "mae": 0.006274738167994389,
+          "correlation": 0.9981680621866229,
+          "ordered": 1,
+          "meaningful_pairs": 31,
+          "top1": 0.7130076667999948
+        }
+      }
+    },
+    "odd_ray_max": 0,
+    "passed": true,
+    "gate": {
+      "pairs": 120,
+      "mae": 0.06,
+      "correlation": 0.9,
+      "ordered": 0.9,
+      "margin": 0.1
+    },
+    "seal": "846c0d461d095360108500d857748180395b45e17f1b3f202f5fde976a4e000a",
+    "protocol": "4e3c07f4141540eba6fbe8c78aaad8c012d89f5aa30b458eb7ff271bed3f9656"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "model": "qwen4-35b",
+  "stage": "B",
+  "status": "completed",
+  "groups": {
+    "dev": {
+      "valid_any": 1,
+      "valid_single": 1,
+      "iou_raw": 0.18749537738976277,
+      "iou_translation_aligned": 0.21874171818970714,
+      "iou_scale_aligned": 0.47343979455529056,
+      "iou_paper_normalized": 0.5303579484566191,
+      "n": 60,
+      "valid_single_count": 60,
+      "avg_prompt_tokens": 12335.466666666667,
+      "avg_generated_tokens": 35702.333333333336,
+      "avg_total_tokens": 48037.8,
+      "truncation_count": 32,
+      "truncation_rate": 0.5333333333333333,
+      "scoring_timeout_count": 0,
+      "gate_score": 0.48232,
+      "winner_truncation_rate": 0
+    },
+    "val": {
+      "valid_any": 1,
+      "valid_single": 1,
+      "iou_raw": 0.26610624206467404,
+      "iou_translation_aligned": 0.2650674994568915,
+      "iou_scale_aligned": 0.551500630889342,
+      "iou_paper_normalized": 0.617773380053069,
+      "n": 60,
+      "valid_single_count": 60,
+      "avg_prompt_tokens": 12530.283333333333,
+      "avg_generated_tokens": 38261.5,
+      "avg_total_tokens": 50791.78333333333,
+      "truncation_count": 30,
+      "truncation_rate": 0.5,
+      "scoring_timeout_count": 0,
+      "gate_score": 0.566982,
+      "winner_truncation_rate": 0
+    }
+  },
+  "geometry_on_all_60": true,
+  "truncation_rate_definition": "any generation truncated in entire search tree",
+  "scoring_timeouts_count_as_zero": true,
+  "sealed_sha256": "317d13c55a4d115921a58473fd4364021acf3c118e355cff784548bfe99a744b",
+  "scoring_implementation": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809"
+}

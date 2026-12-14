@@ -1,0 +1,306 @@
+{
+  "n": 80,
+  "comparable": 80,
+  "groups": {
+    "gain": {
+      "n": 14,
+      "dominant": {
+        "edge": 10,
+        "shade": 4
+      },
+      "sum_iou_change": 1.0836124398959845,
+      "edge_higher": 12
+    },
+    "loss": {
+      "n": 23,
+      "dominant": {
+        "edge": 19,
+        "aspect": 3,
+        "shade": 1
+      },
+      "sum_iou_change": -1.711065141538941,
+      "edge_higher": 20
+    }
+  },
+  "switches": 37,
+  "comparisons": {
+    "old": {
+      "selected_iou": 0.5797893256361654,
+      "top1": 40,
+      "gain_vs_new": 23,
+      "loss_vs_new": 14,
+      "delta_vs_new": 0.00784315877053696
+    },
+    "new": {
+      "selected_iou": 0.5719461668656283,
+      "top1": 35,
+      "gain_vs_new": 0,
+      "loss_vs_new": 0,
+      "delta_vs_new": 0.0
+    },
+    "mean_only": {
+      "selected_iou": 0.569960990322554,
+      "top1": 36,
+      "gain_vs_new": 3,
+      "loss_vs_new": 1,
+      "delta_vs_new": -0.0019851765430743454
+    },
+    "sil_with_worst2": {
+      "selected_iou": 0.5785894446643083,
+      "top1": 39,
+      "gain_vs_new": 21,
+      "loss_vs_new": 14,
+      "delta_vs_new": 0.006643277798679947
+    },
+    "omit_sil": {
+      "selected_iou": 0.5744462780369554,
+      "top1": 36,
+      "gain_vs_new": 1,
+      "loss_vs_new": 0,
+      "delta_vs_new": 0.0025001111713271267
+    },
+    "omit_aspect": {
+      "selected_iou": 0.5752938514757023,
+      "top1": 37,
+      "gain_vs_new": 4,
+      "loss_vs_new": 1,
+      "delta_vs_new": 0.003347684610074083
+    },
+    "omit_edge": {
+      "selected_iou": 0.5715994565318147,
+      "top1": 35,
+      "gain_vs_new": 15,
+      "loss_vs_new": 12,
+      "delta_vs_new": -0.000346710333813708
+    },
+    "omit_shade": {
+      "selected_iou": 0.5701657000198957,
+      "top1": 35,
+      "gain_vs_new": 2,
+      "loss_vs_new": 1,
+      "delta_vs_new": -0.0017804668457325652
+    }
+  },
+  "avg_within_case_sd": {
+    "sil": 0.003984489195793721,
+    "aspect": 0.00741501350937885,
+    "edge": 0.0401133250573285,
+    "shade": 0.004348613988794322
+  },
+  "top1_only": {
+    "old": 12,
+    "new": 7
+  },
+  "mean_gains_and_hurts": {
+    "gain": 0.07740088856399888,
+    "loss": -0.07439413658864961
+  },
+  "norm_delta_without_largest_loss_sensitivity_only": -0.00032080504897458314,
+  "examples": [
+    {
+      "id": "b94fc694-6034-2abf-7b29-048fad065419",
+      "largest_contributor": "edge",
+      "delta": -0.6021091027739649,
+      "old": {
+        "official": 0.6272457807874321,
+        "judge_score": 0.777354930302039,
+        "view_means": {
+          "sil": 0.9533885914660243,
+          "aspect": 0.9881335794601365,
+          "edge": 0.7571195515341168,
+          "shade": 0.14489814280032798
+        },
+        "pred_bbox_ratios": [
+          0.5769230763683433,
+          0.5769230773298817,
+          1.0
+        ],
+        "target_bbox_ratios": [
+          0.5711191470894819,
+          0.5711191470894819,
+          1.0
+        ],
+        "pred_solid_fraction": 0.20416489145373415,
+        "target_solid_fraction": 0.19086804166232615,
+        "voxel_norm": {
+          "160": 0.5954313620122371,
+          "256": 0.5918303928353849
+        }
+      },
+      "new": {
+        "official": 0.02513667801346715,
+        "judge_score": 0.8049131716576466,
+        "view_means": {
+          "sil": 0.944795193766054,
+          "aspect": 0.9713782615248246,
+          "edge": 0.7970466229744803,
+          "shade": 0.2565375643354817
+        },
+        "pred_bbox_ratios": [
+          0.584905660768957,
+          0.584905660768957,
+          1.0
+        ],
+        "target_bbox_ratios": [
+          0.5711191470894819,
+          0.5711191470894819,
+          1.0
+        ],
+        "pred_solid_fraction": 0.2001841503092327,
+        "target_solid_fraction": 0.19086804166232615,
+        "scale_diagnostic": "Interior point common to both solids despite empty intersection from OCCT",
+        "voxel_norm": {
+          "160": 0.5044084816581103,
+          "256": 0.49745262101554044
+        }
+      }
+    },
+    {
+      "id": "9a8d86c0-803f-d41f-3e65-abb5f4601a1b",
+      "largest_contributor": "aspect",
+      "delta": -0.16283363266116646,
+      "old": {
+        "official": 0.7217799651612011,
+        "judge_score": 0.6268147408127741,
+        "view_means": {
+          "sil": 0.7710658455478175,
+          "aspect": 0.9121442052173616,
+          "edge": 0.5610301490926203,
+          "shade": 0.03786306934347396
+        },
+        "pred_bbox_ratios": [
+          1.0,
+          0.875,
+          0.15
+        ],
+        "target_bbox_ratios": [
+          1.0,
+          0.8421052631578947,
+          0.14736842105263157
+        ],
+        "pred_solid_fraction": 0.20896086811274037,
+        "target_solid_fraction": 0.17843358395990108,
+        "voxel_norm": {
+          "160": 0.7539686643569988,
+          "256": 0.7058719970813944
+        }
+      },
+      "new": {
+        "official": 0.5589463325000347,
+        "judge_score": 0.6357158546948389,
+        "view_means": {
+          "sil": 0.7336985918107222,
+          "aspect": 0.9588815996240978,
+          "edge": 0.5530129235975969,
+          "shade": 0.09949851681302552
+        },
+        "pred_bbox_ratios": [
+          1.0,
+          0.875,
+          0.1875
+        ],
+        "target_bbox_ratios": [
+          1.0,
+          0.8421052631578947,
+          0.14736842105263157
+        ],
+        "pred_solid_fraction": 0.2996558149280953,
+        "target_solid_fraction": 0.17843358395990108,
+        "voxel_norm": {
+          "160": 0.5348756241018119,
+          "256": 0.5631516216046673
+        }
+      }
+    },
+    {
+      "id": "793330ef-454a-49a3-91da-832893abee0c",
+      "largest_contributor": "edge",
+      "delta": -0.12247975377001896,
+      "old": {
+        "official": 0.6939549074543243,
+        "judge_score": 0.5915006947301495,
+        "view_means": {
+          "sil": 0.9191268101000873,
+          "aspect": 0.9675116716856194,
+          "edge": 0.4725648547839661,
+          "shade": 0.05883301973769271
+        },
+        "pred_bbox_ratios": [
+          1.0,
+          0.7,
+          0.13
+        ],
+        "target_bbox_ratios": [
+          1.0,
+          0.7777777777777778,
+          0.08888888888888889
+        ],
+        "pred_solid_fraction": 0.46499037340919697,
+        "target_solid_fraction": 0.5913554722946048,
+        "voxel_norm": {
+          "160": 0.6911042656606162,
+          "256": 0.7003550007981817
+        }
+      },
+      "new": {
+        "official": 0.5714751536843053,
+        "judge_score": 0.7045443525334014,
+        "view_means": {
+          "sil": 0.9175626999526466,
+          "aspect": 0.9675116716856194,
+          "edge": 0.6615759762043188,
+          "shade": 0.038333741241066165
+        },
+        "pred_bbox_ratios": [
+          1.0,
+          0.7,
+          0.14
+        ],
+        "target_bbox_ratios": [
+          1.0,
+          0.7777777777777778,
+          0.08888888888888889
+        ],
+        "pred_solid_fraction": 0.5318282162940846,
+        "target_solid_fraction": 0.5913554722946048,
+        "voxel_norm": {
+          "160": 0.5867150592416064,
+          "256": 0.5674952489079924
+        }
+      }
+    },
+    {
+      "id": "6caf23ff-91b2-7777-5c5a-960ee9c7cf42",
+      "largest_contributor": "edge",
+      "delta": 0.49245612516630083,
+      "old": {
+        "official": 0.3410144289725185,
+        "judge_score": 0.6590284354303582,
+        "view_means": {
+          "sil": 0.9390490700776981,
+          "aspect": 0.9890356072935573,
+          "edge": 0.5954300674751039,
+          "shade": 0.04916850847041897
+        },
+        "voxel_norm": {
+          "160": 0.3360477741585233,
+          "256": 0.3596237766167218
+        }
+      },
+      "new": {
+        "official": 0.8334705541388193,
+        "judge_score": 0.6903777145764851,
+        "view_means": {
+          "sil": 0.9248298489732768,
+          "aspect": 0.9910005426424988,
+          "edge": 0.6195403860633308,
+          "shade": 0.1813387218401838
+        },
+        "voxel_norm": {
+          "160": 0.8109975158598984,
+          "256": 0.8428900061718908
+        }
+      }
+    }
+  ]
+}

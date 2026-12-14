@@ -1,0 +1,86 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/rank_geometry_mine_stable/report.json",
+  "sha256": "b8aca9f381b15c919631d9025bdf9e87487d03f749edc7b05f924c8a45319daf",
+  "data": {
+    "n": 200,
+    "methods": {
+      "original": {
+        "mean": {
+          "iou_paper_normalized": 0.6701847721385235,
+          "iou_scale_aligned": 0.6067619901835601,
+          "iou_raw": 0.4321025181145511,
+          "iou_translation_aligned": 0.5577282056014357,
+          "valid_single": 1
+        },
+        "delta": 0,
+        "gain": 0,
+        "hurt": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "severe": 0,
+        "severe_sum": 0
+      },
+      "vision": {
+        "mean": {
+          "iou_paper_normalized": 0.6730867430476024,
+          "iou_scale_aligned": 0.6104721696287317,
+          "iou_raw": 0.45253377579837034,
+          "iou_translation_aligned": 0.5487581962157242,
+          "valid_single": 1
+        },
+        "delta": 0.0029019709090791295,
+        "gain": 55,
+        "hurt": 47,
+        "ci95": [
+          -0.022226007547261954,
+          0.027301764846078685
+        ],
+        "severe": 8,
+        "severe_sum": -4.63496589999318
+      },
+      "matched": {
+        "mean": {
+          "iou_paper_normalized": 0.7092077608724507,
+          "iou_scale_aligned": 0.6454897572535185,
+          "iou_raw": 0.46241021668924875,
+          "iou_translation_aligned": 0.5654621320416138,
+          "valid_single": 1
+        },
+        "delta": 0.03902298873392733,
+        "gain": 62,
+        "hurt": 35,
+        "ci95": [
+          0.01497917338468318,
+          0.0636459431154038
+        ],
+        "severe": 3,
+        "severe_sum": -1.6110882546928456
+      },
+      "shuffled": {
+        "mean": {
+          "iou_paper_normalized": 0.6874849235041783,
+          "iou_scale_aligned": 0.6219212762363184,
+          "iou_raw": 0.45726232239044373,
+          "iou_translation_aligned": 0.557495007105338,
+          "valid_single": 1
+        },
+        "delta": 0.017300151365654912,
+        "gain": 61,
+        "hurt": 43,
+        "ci95": [
+          -0.006056895854120611,
+          0.04065539953105129
+        ],
+        "severe": 5,
+        "severe_sum": -2.842579279278739
+      }
+    },
+    "passed": true,
+    "scorer": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+    "protocol": "b222c818d476b4a6f491675b0a27e9aec799c90444d71e21474ec1ec018ec02e",
+    "seal": "d3fa1e6781b2a3ed61d5dd63bb6c9ecdfc09348d7ddbd066c41d7c5ee4a5779c",
+    "pairs": "42007613b0383d3c5432c21269816e0de2428120515f8d9309b042f13822c550"
+  }
+}

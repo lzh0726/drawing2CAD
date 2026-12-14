@@ -1,0 +1,160 @@
+{
+  "bins": {
+    "unscored_or_zero": {
+      "available": 359,
+      "screened": 52,
+      "remaining": 307,
+      "primary": 27,
+      "anchor": 5
+    },
+    "0to50": {
+      "available": 166,
+      "screened": 29,
+      "remaining": 137,
+      "primary": 3,
+      "anchor": 0
+    },
+    "50to70": {
+      "available": 194,
+      "screened": 26,
+      "remaining": 168,
+      "primary": 14,
+      "anchor": 2
+    },
+    "70to80": {
+      "available": 70,
+      "screened": 13,
+      "remaining": 57,
+      "primary": 13,
+      "anchor": 2
+    },
+    "80plus": {
+      "available": 61,
+      "screened": 24,
+      "remaining": 37,
+      "primary": 21,
+      "anchor": 20
+    }
+  },
+  "counts": {
+    "available": 850,
+    "screened": 144,
+    "remaining": 706,
+    "primary": 78,
+    "anchor": 29
+  },
+  "seconds_per_batch": [
+    2531.6,
+    2524.7,
+    2786.6
+  ],
+  "rest": [
+    [
+      22,
+      9,
+      7,
+      2,
+      8
+    ],
+    [
+      19,
+      6,
+      11,
+      4,
+      8
+    ],
+    [
+      22,
+      11,
+      6,
+      1,
+      8
+    ],
+    [
+      18,
+      11,
+      6,
+      5,
+      8
+    ],
+    [
+      18,
+      9,
+      9,
+      7,
+      5
+    ],
+    [
+      25,
+      7,
+      13,
+      3,
+      0
+    ],
+    [
+      19,
+      16,
+      12,
+      1,
+      0
+    ],
+    [
+      20,
+      8,
+      16,
+      4,
+      0
+    ],
+    [
+      21,
+      9,
+      13,
+      5,
+      0
+    ],
+    [
+      22,
+      7,
+      14,
+      5,
+      0
+    ],
+    [
+      19,
+      7,
+      18,
+      4,
+      0
+    ],
+    [
+      20,
+      13,
+      9,
+      6,
+      0
+    ],
+    [
+      25,
+      8,
+      13,
+      2,
+      0
+    ],
+    [
+      23,
+      6,
+      12,
+      7,
+      0
+    ],
+    [
+      14,
+      10,
+      9,
+      1,
+      0
+    ]
+  ],
+  "prior_ge_80_min_seen": 0.8789810934472275,
+  "prior_ge_80_max_rest": 0.8778235717285297
+}

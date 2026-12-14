@@ -1,0 +1,35 @@
+{
+  "split": "calibration_only_120",
+  "metrics": {
+    "silhouette": {
+      "top1": 0.49166666666666664,
+      "within_case_spearman": 0.32565101630408494,
+      "selected_mean_iou": 0.5465350175791528
+    },
+    "aspect": {
+      "top1": 0.5166666666666667,
+      "within_case_spearman": 0.37258114059841246,
+      "selected_mean_iou": 0.5411121986806456
+    },
+    "edge": {
+      "top1": 0.5666666666666667,
+      "within_case_spearman": 0.37281537176274004,
+      "selected_mean_iou": 0.5521585071133043
+    },
+    "shade": {
+      "top1": 0.4583333333333333,
+      "within_case_spearman": 0.1740902108077177,
+      "selected_mean_iou": 0.5297348615811142
+    },
+    "legacy_silhouette": {
+      "top1": 0.5,
+      "within_case_spearman": 0.3314843496374183,
+      "selected_mean_iou": 0.547503819690581
+    },
+    "three_signal": {
+      "top1": 0.5333333333333333,
+      "within_case_spearman": 0.4062621832358673,
+      "selected_mean_iou": 0.5523584453363651
+    }
+  }
+}

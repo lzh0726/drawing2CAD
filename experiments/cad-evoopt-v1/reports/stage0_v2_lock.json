@@ -1,0 +1,50 @@
+{
+  "aggregation": "eight view mean",
+  "best_per_band": [
+    {
+      "calibration_mean": 0.5593319851251849,
+      "tau": 0.015
+    },
+    {
+      "calibration_mean": 0.560520251283532,
+      "tau": 0.02
+    },
+    {
+      "calibration_mean": 0.5616798845637099,
+      "tau": 0.025
+    },
+    {
+      "calibration_mean": 0.5610881304778272,
+      "tau": 0.03
+    },
+    {
+      "calibration_mean": 0.560786175764007,
+      "tau": 0.035
+    }
+  ],
+  "calibration_mean": 0.5616798845637099,
+  "calibration_top1": 140,
+  "candidate_count": 1049,
+  "feature_sha256": "f205e1994dee661d0bf15c5c907f6dd1bc2febb372f66124ad899d7a0f03aaa6",
+  "grid_size": 8855,
+  "implementation_sha256": "75ad2b8bb217dd21e1d5d872ce5ee5c59475f6c6ae26d89b993dfcfd7cf4e78b",
+  "judge_sha256": "18feda8960499acc0b545b689e647300760a1c1f06602fb57796ecc46a4936d0",
+  "n_calibration": 260,
+  "objective": "maximize mean selected Norm IoU, then top1, then narrower band",
+  "primary_sha256": "7606949381bb1e8bf681b1032c02e0b4a91e8734404bb27ea2b5765064729e38",
+  "rule": "hard silhouette band, then weighted score, ascending SHA256 to resolve ties",
+  "tau_sil": 0.025,
+  "version": "v2",
+  "weight_keys": [
+    "sil",
+    "aspect",
+    "edge",
+    "shade"
+  ],
+  "weights": [
+    0.2,
+    0.55,
+    0.25,
+    0.0
+  ]
+}

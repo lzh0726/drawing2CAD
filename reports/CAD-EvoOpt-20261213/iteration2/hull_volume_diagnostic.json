@@ -1,0 +1,46 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/hull_volume_diagnostic/report.json",
+  "sha256": "1ab19f1b7bf4cf05b095ce4b246930e945ec76f9e86e572d939cceb4c14559ff",
+  "data": {
+    "diagnostic_effect": true,
+    "first_error_log": 0.4430118403492843,
+    "known": 199,
+    "known_vs_estimated": {
+      "ci95": [
+        0.009352097084734856,
+        0.02549375660924134
+      ],
+      "delta": 0.017032877792380656,
+      "gains": 26,
+      "large_losses": 1,
+      "losses": 6,
+      "n": 200,
+      "new": 0.7256835955324615,
+      "old": 0.7086507177400807,
+      "sum_losses": -0.22121641563113636
+    },
+    "known_vs_old": {
+      "ci95": [
+        0.005399100600475266,
+        0.028678963034738065
+      ],
+      "delta": 0.016475834660010666,
+      "gains": 38,
+      "large_losses": 3,
+      "losses": 15,
+      "n": 200,
+      "new": 0.7256835955324615,
+      "old": 0.7092077608724507,
+      "sum_losses": -1.271125997565723
+    },
+    "mean_error_log": 0.370839118868898,
+    "median_error_log": 0.22611378880877753,
+    "metric": "iou_paper_normalized",
+    "n": 200,
+    "protocol": "0d57645db44b052f8b70d2501f090b22afaf3630d3862906c4e1891ac15e24f8",
+    "r": 0.7977406174669791,
+    "scope": "Dev-Mine diagnostic only",
+    "truth_best": 0.759634543929766,
+    "within_factor2": 164
+  }
+}

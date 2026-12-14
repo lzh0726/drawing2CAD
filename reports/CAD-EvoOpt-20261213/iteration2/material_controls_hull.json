@@ -1,0 +1,23 @@
+{
+  "sha256": "4242579e033f577f919884c8e9ade02ef436bd640a475d71ef94aa798092097f",
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/material_controls/hull.json",
+  "protocol": "c96130d2802d6f36a96090a0661fe39f482afd07c4897a01bed84380883d0e48",
+  "data": {
+    "camera": {
+      "ci95": [
+        0.08378736316515836,
+        0.10874514440570111
+      ],
+      "delta": 0.09581629668816738,
+      "gains": 328,
+      "large_losses": 0,
+      "losses": 34,
+      "n": 384,
+      "new": 0.3432932229582883,
+      "old": 0.24747692627012088,
+      "sum_losses": -0.028519494415178523
+    },
+    "median_excess": 1.9375937671712904,
+    "median_missing": 0.00026722077729780276
+  }
+}

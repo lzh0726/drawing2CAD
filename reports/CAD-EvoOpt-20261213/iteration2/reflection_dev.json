@@ -1,0 +1,21 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/reflection_dev/report.json",
+  "sha256": "6f051b8b13081eef2af0a384f2e18a1702e4b12c935f3091671851a43c8310dd",
+  "data": {
+    "advance": false,
+    "all48": 0.9117703100045522,
+    "bank": 80698,
+    "delta": 0.000263291597366333,
+    "excluded": 0,
+    "gain_ge_02": 0,
+    "gain_ge_05": 0,
+    "max_gain": 0.006804049015045166,
+    "metric": "Image similarity only",
+    "n": 60,
+    "original24": 0.9115070184071858,
+    "proper24": 0.9115070184071858,
+    "protocol": "0ec045573c5817f23ddbde8b901d1383671f132c82179b8def26296b9ee6283c",
+    "seal": "8d73afebb3d04a11a9828cb8e3f602616a66918bbc61a38d6ccc00ca8067e6cb",
+    "wins": 10
+  }
+}

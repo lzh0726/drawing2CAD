@@ -1,0 +1,88 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/rank_disagreement_val/report.json",
+  "sha256": "0b38a7751d42ce57c484b60a40d1603e665ce286604353611454abbd824c712c",
+  "data": {
+    "baseline": "815f52ea01bc1532639f8fc84cfe0d29dc386fa68b6c55a2fa162bb46303eafe",
+    "high_eligible": 10,
+    "metrics": {
+      "iou_paper_normalized": {
+        "ci95": [
+          -0.004798370072417328,
+          0.01078011517054394
+        ],
+        "delta": 0.0018868080399162734,
+        "gains": 2,
+        "large_losses": 0,
+        "losses": 3,
+        "n": 60,
+        "new": 0.7246930580696795,
+        "old": 0.7228062500297633,
+        "sum_losses": -0.16955838327291642
+      },
+      "iou_raw": {
+        "ci95": [
+          -0.002516784003445247,
+          0.031277877535722524
+        ],
+        "delta": 0.010910038960720429,
+        "gains": 3,
+        "large_losses": 1,
+        "losses": 2,
+        "n": 60,
+        "new": 0.4100587632797626,
+        "old": 0.39914872431904214,
+        "sum_losses": -0.12761363767666775
+      },
+      "iou_scale_aligned": {
+        "ci95": [
+          -0.002189774484110995,
+          0.022525452033259803
+        ],
+        "delta": 0.00872687511197822,
+        "gains": 4,
+        "large_losses": 1,
+        "losses": 1,
+        "n": 60,
+        "new": 0.6873913295154637,
+        "old": 0.6786644544034854,
+        "sum_losses": -0.1313864690466597
+      },
+      "iou_translation_aligned": {
+        "ci95": [
+          -0.005615379585791081,
+          0.00870245622486195
+        ],
+        "delta": 0.0004090040612644998,
+        "gains": 1,
+        "large_losses": 0,
+        "losses": 4,
+        "n": 60,
+        "new": 0.49558804180098465,
+        "old": 0.4951790377397202,
+        "sum_losses": -0.16894399902246443
+      },
+      "valid_single": {
+        "ci95": [
+          0,
+          0
+        ],
+        "delta": 0,
+        "gains": 0,
+        "large_losses": 0,
+        "losses": 0,
+        "n": 60,
+        "new": 1,
+        "old": 1,
+        "sum_losses": 0
+      }
+    },
+    "n": 60,
+    "paired": "f39f8a36829df0540ee078f79351683e066aace5d52a154948590b0ebe117a0d",
+    "passed": false,
+    "protocol": "b98612da3ebf84a6c804c9ea2c3f72894ac1a95ef568b1070a846042c627cfce",
+    "scoring": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+    "seal": "f4a9d37e9c4135617123f78b03c1d9fc6aa7c2935ef5ce29cd23e67fd0d05222",
+    "switched": 5,
+    "timeouts": 0
+  }
+}

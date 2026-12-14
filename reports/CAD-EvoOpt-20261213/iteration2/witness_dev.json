@@ -1,0 +1,12 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/witness_dev/report.json",
+  "sha256": "31d689f58aaba12a02ad2690f233289121889eaefd4bd0baa607475626740414",
+  "data": {
+    "count": 332,
+    "n": 60,
+    "protocol": "9676f2959266156c5a7851be9bcdb7128910fa25bd10ca4ac1c4e6016d08264a",
+    "seal": "33b7592c28e331d2b790c06acc281624aa342e1301bb0ad8079978a9ff9a5ead",
+    "status": "completed",
+    "usable": 332
+  }
+}

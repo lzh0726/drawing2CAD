@@ -1,0 +1,37 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/cut_screen_dev/report.json",
+  "sha256": "8402a6e5f3f10ae7b5467e6231604c1c10aa94f92744691dcb7ac130b2055cae",
+  "data": {
+    "covered": 1,
+    "covered_by_arm": {
+      "joint": 1
+    },
+    "datum_adjusted": 10,
+    "inputs": [
+      "9c3770017c0705127e84e7f5195258a18c4a33f66a5cae975ae10681b7740064",
+      "7f7deae17b2605b2acdae64bcba531306cda6d299d1d003d5c9cec6f21895c16",
+      "34ac92636a53ec60b8dc139c88e5c5ab79b4cb1b3ee16cdc5fba4c36d86683de"
+    ],
+    "n": 60,
+    "programs_with_operation": {
+      "cut": 26,
+      "cutBlind": 18,
+      "cutThruAll": 1,
+      "hole": 25,
+      "shell": 4
+    },
+    "protocol": "2ba49707edee01c65a1ea86674c95c6f311407deb95196185a8acf1fc5ccde4b",
+    "scope": "Dev60 AST only. No execution, geometry or score.",
+    "script": "92318a879f996f441dd7e617c74f6e1bec22a7db5868bd73836e00feb8d00e61",
+    "seal": "4c29d7cf4c5f96b04b7f583fb23392dddfdc103598bf35d1f64eeac2222e90d5",
+    "source": "4bebe16ddba2affe8e99ba0fa87900b97c24d0ec91ba3eebd91940409cd5fc13",
+    "status": "completed",
+    "variants_by_operation": {
+      "cut": 2
+    },
+    "variants_per_program": {
+      "0": 59,
+      "2": 1
+    }
+  }
+}

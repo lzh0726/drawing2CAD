@@ -1,0 +1,25 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/field_sparse/report.json",
+  "sha256": "a053289529f12fa9bb5864bff9cd8895acd8f937952387b8d4a1483424a8fb73",
+  "data": {
+    "changed": 5,
+    "dense": {
+      "hit": 10,
+      "mean_error": 0.1073674028287037,
+      "n": 36,
+      "off": 12,
+      "untouched": 116
+    },
+    "n": 24,
+    "passed": false,
+    "protocol": "d4755611dc6dfeda0b29959ab42d790b89d20e507f3237250f897fa10e5eb753",
+    "seal": "c02800518f1f6444f094d6cfe23b49dd68cab2e6b8472d938bd073ca1f4bd738",
+    "sparse": {
+      "hit": 9,
+      "mean_error": 0.11126395327893518,
+      "n": 36,
+      "off": 12,
+      "untouched": 116
+    }
+  }
+}

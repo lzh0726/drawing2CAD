@@ -1,0 +1,11 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/learned_material/report.json",
+  "sha256": "b88120dc414c9368fe825ad782103df01dde3e9e423981faf24a1117464a698a",
+  "data": {
+    "passed": false,
+    "protocol": "c47949a618b27e67639aa8eed152d3705c4fd3b588952d4c66bb92ac697cb293",
+    "screen": "c0165c7ba77658d650756a841fc410eade7d853ca2fa7c094d55a4c520bef2cd",
+    "status": "completed",
+    "stop": "real_material_screen"
+  }
+}

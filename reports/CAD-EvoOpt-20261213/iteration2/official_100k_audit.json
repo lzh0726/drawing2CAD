@@ -1,0 +1,16 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/official_100k_audit/report.json",
+  "sha256": "b86347ef0e8b417fe0d4231ab56d06a35020ea1e035de8ada4ac57650c27f388",
+  "data": {
+    "fixed": 500,
+    "full_train": 81015,
+    "method": "uuid only, local train and val columns, 100k release",
+    "retrieval": 80698,
+    "retrieval_bank_sha": "793e7f819297f7c9cdce490bdc465bb6ef86ec518cff374a3afd07a9b37e2807",
+    "retrieval_intersection": 0,
+    "source": "c0c3a4020fa7a2a6464403609867d4f3ffdfb0d492dfdf4108952a99b764b936",
+    "train_intersection": 0,
+    "val": 9734,
+    "val_intersection": 40
+  }
+}

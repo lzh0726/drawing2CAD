@@ -1,0 +1,16 @@
+{
+  "n": 500,
+  "training_ids": 80698,
+  "selected_unique_source": 361,
+  "max_use": 3,
+  "selected_source_count": 366,
+  "arm": {
+    "joint": 47,
+    "direct_train": 276,
+    "pose_nontrivial": 90,
+    "base": 87
+  },
+  "train_test_id_overlap": 0,
+  "admitted_exact_ordered_rgb_matches": 0,
+  "protocol": "eff535ce1b46708f738f92f049c2ae77f3d37030ac4ecd4a1c06ac2c888e24b0"
+}

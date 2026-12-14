@@ -1,0 +1,31 @@
+{
+  "install_sha": "c9198e566c309cddc08b6abb05789044f4a5cd26e8de67b131913ca593d9632d",
+  "verified_source_digest": "80504595fb2988a5d3523f60906f21845925e555cf9b5b68e6a602e0ffdbaeac",
+  "prior_evidence": {
+    "historical_topics": 596,
+    "with_candidates": 589,
+    "unique_candidates": 2070,
+    "selected_ge_080": 94,
+    "selected_with_another_ge_080": 50,
+    "scope": "Historical 596 RFT sample only. Counts use scored candidate keys, not native label eligibility. Not a projection of the 850 new training examples."
+  },
+  "test_count": 6,
+  "passed": true,
+  "changed_functions": [
+    "select_batch",
+    "assemble"
+  ],
+  "original_source_sha": "56b5707118cc9ab0c12b620efea2a513e1f3c5c768f0b0b9ce05cd23d9b9aecd",
+  "new_source_sha": "38ced9ca3c64c76b16c755915e12f7279f52cb3a47d683fc858ddb99fd9b7798",
+  "unchanged": [
+    "training_pool",
+    "prior_score",
+    "geometry",
+    "native",
+    "train",
+    "frozen scorer",
+    "A/B/C scoring and selection"
+  ],
+  "criteria": "Only if anchor quota is still short, corroborate an existing eligible winner at >=0.80 with a different nontruncated response and distinct code from cached A, valid single and >=0.80. Do not replace training answers.",
+  "evidence_before": "e66c05b4f9cbe6064cf1b087d813036a92aff55b76c801a44ec6ae6dde8b0cb3"
+}

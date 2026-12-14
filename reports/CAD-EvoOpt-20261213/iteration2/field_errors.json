@@ -1,0 +1,75 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/field_errors/report.json",
+  "sha256": "8715283546ff4d6bd0cfd98c1fa77723185fb6cd8211c6cba289e099a586522d",
+  "data": {
+    "error": "absolute relative error of the extracted CAD parameters, all 24, invalid perturbation unchanged",
+    "groups": {
+      "all": {
+        "changed_other_cases": 8,
+        "closer": 25,
+        "delta": 0.055529392621504324,
+        "mean_error_after": 0.1073674028287037,
+        "mean_error_before": 0.1608121050601852,
+        "median_after": 0.11307956333333335,
+        "n": 24,
+        "other": 116,
+        "perturbed": 36,
+        "unperturbed_off_over_5pct": 12,
+        "within_5pct": 10
+      },
+      "higher": {
+        "changed_other_cases": 5,
+        "closer": 17,
+        "delta": 0.13570278258106333,
+        "mean_error_after": 0.08236079291250001,
+        "mean_error_before": 0.15812348528749995,
+        "median_after": 0.06385073250000006,
+        "n": 13,
+        "other": 61,
+        "perturbed": 20,
+        "unperturbed_off_over_5pct": 8,
+        "within_5pct": 9
+      },
+      "lower": {
+        "changed_other_cases": 3,
+        "closer": 8,
+        "delta": -0.04793675007085775,
+        "mean_error_after": 0.14341189727564102,
+        "mean_error_before": 0.1748546228782051,
+        "median_after": 0.137780638625,
+        "n": 9,
+        "other": 47,
+        "perturbed": 13,
+        "unperturbed_off_over_5pct": 4,
+        "within_5pct": 1
+      },
+      "one": {
+        "changed_other_cases": 6,
+        "closer": 9,
+        "delta": 0.08299519372040724,
+        "mean_error_after": 0.08556901706250002,
+        "mean_error_before": 0.16081210480902777,
+        "median_after": 0.10332213737499996,
+        "n": 12,
+        "other": 65,
+        "perturbed": 12,
+        "unperturbed_off_over_5pct": 9,
+        "within_5pct": 5
+      },
+      "two": {
+        "changed_other_cases": 2,
+        "closer": 16,
+        "delta": 0.028063591522601402,
+        "mean_error_after": 0.11826659571180553,
+        "mean_error_before": 0.16081210518576386,
+        "median_after": 0.11307956366666672,
+        "n": 12,
+        "other": 51,
+        "perturbed": 24,
+        "unperturbed_off_over_5pct": 3,
+        "within_5pct": 5
+      }
+    },
+    "source": "1c20ad495ca1a3f7d4883ef5c4d002bd965054f8009d527ea85c5a42df293f61"
+  }
+}

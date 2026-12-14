@@ -1,0 +1,300 @@
+{
+  "rows": [
+    {
+      "id": "a0b711b5-640a-a9a6-2d57-904f8357d6a1",
+      "norm": 0.39820600310620574,
+      "pred": {
+        "shells": 1,
+        "faces": 19,
+        "enclosed_fraction": 0.0
+      },
+      "ref": {
+        "shells": 1,
+        "faces": 23,
+        "enclosed_fraction": 0.0
+      }
+    },
+    {
+      "id": "ece63f2b-836d-dcb0-0dd6-0ae37ee83975",
+      "norm": 0.5605413217427886,
+      "pred": {
+        "shells": 1,
+        "faces": 9,
+        "enclosed_fraction": 0.0
+      },
+      "ref": {
+        "shells": 1,
+        "faces": 31,
+        "enclosed_fraction": 0.0
+      }
+    },
+    {
+      "id": "fb4319c2-3216-683a-77bb-bedbc842a7dc",
+      "norm": 0.7830051601183513,
+      "pred": {
+        "shells": 1,
+        "faces": 12,
+        "enclosed_fraction": 0.0
+      },
+      "ref": {
+        "shells": 1,
+        "faces": 19,
+        "enclosed_fraction": 0.0
+      }
+    },
+    {
+      "id": "2249a9d5-5fb1-7ee5-2bb0-40d8eac5a1e1",
+      "norm": 0.36560819401158445,
+      "pred": {
+        "shells": 1,
+        "faces": 16,
+        "enclosed_fraction": 0.0
+      },
+      "ref": {
+        "shells": 1,
+        "faces": 30,
+        "enclosed_fraction": 0.0
+      }
+    },
+    {
+      "id": "6e75283c-f9bb-7522-4858-a8665fa37b63",
+      "norm": 0.595860520020636,
+      "pred": {
+        "shells": 1,
+        "faces": 4,
+        "enclosed_fraction": 0.0
+      },
+      "ref": {
+        "shells": 1,
+        "faces": 10,
+        "enclosed_fraction": 0.0
+      }
+    },
+    {
+      "id": "d5b4b173-3b6f-4db9-f031-bf20ce18d435",
+      "norm": 0.11124608662783386,
+      "pred": {
+        "shells": 1,
+        "faces": 8,
+        "enclosed_fraction": 0.0
+      },
+      "ref": {
+        "shells": 2,
+        "faces": 21,
+        "enclosed_fraction": 0.8185970276168445
+      }
+    },
+    {
+      "id": "203a1f35-e02a-5ae1-c524-1a7589d3481c",
+      "norm": 0.6918811475966102,
+      "pred": {
+        "shells": 1,
+        "faces": 16,
+        "enclosed_fraction": 0.0
+      },
+      "ref": {
+        "shells": 1,
+        "faces": 15,
+        "enclosed_fraction": 0.0
+      }
+    },
+    {
+      "id": "2be0a1b2-bcf5-cb3d-be02-5517ac4ea835",
+      "norm": 0.1287094153685742,
+      "pred": {
+        "shells": 1,
+        "faces": 17,
+        "enclosed_fraction": 0.0
+      },
+      "ref": {
+        "shells": 1,
+        "faces": 22,
+        "enclosed_fraction": 0.0
+      }
+    },
+    {
+      "id": "8903649c-c28b-9008-c558-78b29b238b60",
+      "norm": 0.7798552029804637,
+      "pred": {
+        "shells": 1,
+        "faces": 57,
+        "enclosed_fraction": 0.0
+      },
+      "ref": {
+        "shells": 1,
+        "faces": 89,
+        "enclosed_fraction": 0.0
+      }
+    },
+    {
+      "id": "2556b0f0-9b81-2e13-a7d3-3b7c8c06142e",
+      "norm": 0.4954175310233963,
+      "pred": {
+        "shells": 1,
+        "faces": 16,
+        "enclosed_fraction": 0.0
+      },
+      "ref": {
+        "shells": 1,
+        "faces": 36,
+        "enclosed_fraction": 0.0
+      }
+    },
+    {
+      "id": "d6968646-cbbf-2340-667b-2517e0db7a9a",
+      "norm": 0.6204118909214033,
+      "pred": {
+        "shells": 1,
+        "faces": 10,
+        "enclosed_fraction": 0.0
+      },
+      "ref": {
+        "shells": 1,
+        "faces": 74,
+        "enclosed_fraction": 0.0
+      }
+    },
+    {
+      "id": "198dd5c0-5b52-b4b4-c239-1d41d67239ce",
+      "norm": 0.21464289630443772,
+      "pred": {
+        "shells": 1,
+        "faces": 22,
+        "enclosed_fraction": 0.0
+      },
+      "ref": {
+        "shells": 1,
+        "faces": 46,
+        "enclosed_fraction": 0.0
+      }
+    },
+    {
+      "id": "b3401b24-cb51-41be-0c3e-bfd9b022807f",
+      "norm": 0.8453614894002363,
+      "pred": {
+        "shells": 1,
+        "faces": 8,
+        "enclosed_fraction": 0.0
+      },
+      "ref": {
+        "shells": 1,
+        "faces": 10,
+        "enclosed_fraction": 0.0
+      }
+    },
+    {
+      "id": "a3774146-7751-8b0d-280f-8556b4a8f5fc",
+      "norm": 0.49659857924620454,
+      "pred": {
+        "shells": 1,
+        "faces": 54,
+        "enclosed_fraction": 0.0
+      },
+      "ref": {
+        "shells": 1,
+        "faces": 106,
+        "enclosed_fraction": 0.0
+      }
+    },
+    {
+      "id": "8d3decf5-ca02-802f-1950-40b0406be6c1",
+      "norm": 0.7589442069585289,
+      "pred": {
+        "shells": 1,
+        "faces": 7,
+        "enclosed_fraction": 0.0
+      },
+      "ref": {
+        "shells": 1,
+        "faces": 12,
+        "enclosed_fraction": 0.0
+      }
+    },
+    {
+      "id": "017147fe-fbd1-d03b-8fb1-a44f97184c6f",
+      "norm": 0.847774885629745,
+      "pred": {
+        "shells": 1,
+        "faces": 10,
+        "enclosed_fraction": 0.0
+      },
+      "ref": {
+        "shells": 1,
+        "faces": 26,
+        "enclosed_fraction": 0.0
+      }
+    },
+    {
+      "id": "44bb80b3-a129-4019-c4ae-d876da3a4799",
+      "norm": 0.9533918826712311,
+      "pred": {
+        "shells": 1,
+        "faces": 17,
+        "enclosed_fraction": 0.0
+      },
+      "ref": {
+        "shells": 1,
+        "faces": 21,
+        "enclosed_fraction": 0.0
+      }
+    },
+    {
+      "id": "a49f3c0d-e63e-051f-a9f1-cb468d95ec7c",
+      "norm": 0.21665640339651324,
+      "pred": {
+        "shells": 1,
+        "faces": 7,
+        "enclosed_fraction": 0.0
+      },
+      "ref": {
+        "shells": 1,
+        "faces": 20,
+        "enclosed_fraction": 0.0
+      }
+    },
+    {
+      "id": "715ff406-e0ac-afd0-e63b-e7e25d24c3cf",
+      "norm": 0.717546975674464,
+      "pred": {
+        "shells": 1,
+        "faces": 11,
+        "enclosed_fraction": 0.0
+      },
+      "ref": {
+        "shells": 1,
+        "faces": 23,
+        "enclosed_fraction": 0.0
+      }
+    },
+    {
+      "id": "9d92e846-330c-217f-ad54-abd21ca6a1ed",
+      "norm": 0.7403875142998753,
+      "pred": {
+        "shells": 1,
+        "faces": 10,
+        "enclosed_fraction": 0.0
+      },
+      "ref": {
+        "shells": 1,
+        "faces": 10,
+        "enclosed_fraction": 0.0
+      }
+    },
+    {
+      "id": "8011c0fe-de56-1b38-d5b0-099b5222ca58",
+      "norm": 0.7385400387015802,
+      "pred": {
+        "shells": 1,
+        "faces": 4,
+        "enclosed_fraction": 0.0
+      },
+      "ref": {
+        "shells": 1,
+        "faces": 8,
+        "enclosed_fraction": 0.0
+      }
+    }
+  ],
+  "worker": "ce472031c8c9e31fae1a3832d25a7b979241862d634254a2cf3090dab1b65a24",
+  "description": "Read-only auxiliary topology counts, no changes to official metrics or choices."
+}

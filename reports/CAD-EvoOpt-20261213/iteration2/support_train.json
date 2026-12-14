@@ -1,0 +1,48 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/support_train/report.json",
+  "sha256": "373a192f633ae99d85027ad08b6e6c5c8d5c058bd5dfbccb66652f1755c5607d",
+  "data": {
+    "methods": {
+      "blind": {
+        "ci95": [
+          -0.023727705560140745,
+          0.001325279275155999
+        ],
+        "delta": -0.011080229805365372,
+        "gain": 65,
+        "hurt": 94,
+        "mean": 0.5664692796175933,
+        "odd_above_limit": 1
+      },
+      "known_box": {
+        "ci95": [
+          -0.007782315601894471,
+          0.01959300983578609
+        ],
+        "delta": 0.006074138315583708,
+        "gain": 60,
+        "hurt": 60,
+        "mean": 0.5836236477385424,
+        "odd_above_limit": 1
+      },
+      "original": {
+        "ci95": [
+          0,
+          0
+        ],
+        "delta": 0,
+        "gain": 0,
+        "hurt": 0,
+        "mean": 0.5775495094229586,
+        "odd_above_limit": 1
+      }
+    },
+    "metric": "training mesh proxy, not OCCT",
+    "n": 160,
+    "pairs": "5c795cc036f51d2be607e072d7ecb47537cb12a1b0c6dcf76d8b227fc9583d4d",
+    "passed": false,
+    "protocol": "7bdd9d07bbd2f4762a6c291a5d3ba6c6bb6423d7a1fad330f86ce0533e70c6f9",
+    "reference_scores_verified": 160,
+    "seal": "1a3b976a0641cb3adbe9f1b324f7b971e0d136aa66830f7032774f7f05eb8c86"
+  }
+}

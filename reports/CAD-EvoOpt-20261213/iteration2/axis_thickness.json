@@ -1,0 +1,67 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/axis_thickness/report.json",
+  "sha256": "27fec79c5c9c5427b6867c92ce1a350d0aae2ccf2039bcd0b913e023f65e6427",
+  "data": {
+    "changes": {
+      "x_minus": 4786,
+      "x_plus": 5229,
+      "y_minus": 4329,
+      "y_plus": 4617,
+      "z_minus": 2470,
+      "z_plus": 2539
+    },
+    "limits": {
+      "any": {
+        "aligned": 0.01777001102754902,
+        "both_gain": 2461,
+        "common_upper": 0.010462552895555451,
+        "fixed": 0.01048419816193061,
+        "weight": 0.945770725607872
+      },
+      "less": {
+        "aligned": 0.0054199427561821825,
+        "both_gain": 796,
+        "common_upper": 0.0029839610500948057,
+        "fixed": 0.003070173840224061,
+        "weight": 0.8506652265787125
+      },
+      "more": {
+        "aligned": 0.013267500753566195,
+        "both_gain": 1733,
+        "common_upper": 0.007569117148703653,
+        "fixed": 0.007569117148703653,
+        "weight": 1
+      }
+    },
+    "metrics": {
+      "aligned": {
+        "always_delta": {
+          "x_minus": -0.04660670429744631,
+          "x_plus": -0.01812108402044089,
+          "y_minus": -0.04497602810579814,
+          "y_plus": -0.01890483268502352,
+          "z_minus": -0.017422419158614165,
+          "z_plus": -0.006627037392251407
+        },
+        "best": 0.6232232677572549,
+        "original": 0.605453256729706
+      },
+      "fixed": {
+        "always_delta": {
+          "x_minus": -0.03765040793543321,
+          "x_plus": -0.023443640161637663,
+          "y_minus": -0.039902836782668885,
+          "y_plus": -0.026059297862153608,
+          "z_minus": -0.01819825746793017,
+          "z_plus": -0.010173095502949108
+        },
+        "best": 0.6532503582877621,
+        "original": 0.6427661601258317
+      }
+    },
+    "n": 7714,
+    "passed": true,
+    "protocol": "dbe925c2134f03fd65d8ad9e5e0f2fbc3e1d85c2444e1bfeb60efe5ff20caba5",
+    "status": "completed"
+  }
+}

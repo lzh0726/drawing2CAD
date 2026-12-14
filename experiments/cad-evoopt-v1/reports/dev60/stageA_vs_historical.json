@@ -1,0 +1,50 @@
+{
+  "paired": false,
+  "scope": "Val-Gate 60. Stage A versus historical G0 gen_014. Different generation budgets, no per-case historical comparison.",
+  "stageA_sha256": "11185567b62b254ac1a97c3a35f4bae6aeaf98e038b03bb777222ec3989e6efb",
+  "n": 60,
+  "norm_percentile95": [
+    0.5459933453308347,
+    0.6545580865313072
+  ],
+  "norm_ge_060": 30,
+  "norm_median": 0.5952928215187557,
+  "metrics": {
+    "iou_paper_normalized": {
+      "previous": 0.523129089435724,
+      "current": 0.6001653182534937,
+      "change": 0.07703622881776973
+    },
+    "iou_scale_aligned": {
+      "previous": 0.4761483683071839,
+      "current": 0.5401081804759956,
+      "change": 0.06395981216881175
+    },
+    "iou_raw": {
+      "previous": 0.20403988468892753,
+      "current": 0.2599174758146105,
+      "change": 0.05587759112568297
+    },
+    "valid_single": {
+      "previous": 1,
+      "current": 1,
+      "change": 0
+    },
+    "gate_score": {
+      "previous": 0.505323,
+      "current": 0.569946,
+      "change": 0.06462299999999999
+    },
+    "avg_generated_tokens": {
+      "previous": 11612.183333333332,
+      "current": 24172.166666666668,
+      "change": 12559.983333333335
+    },
+    "scoring_timeout_count": {
+      "previous": 0,
+      "current": 0,
+      "change": 0
+    }
+  },
+  "token_ratio": 2.0816211708679537
+}

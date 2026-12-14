@@ -1,0 +1,22 @@
+{
+  "n": 512,
+  "status": "prediction_only",
+  "model": "qwen4-35b",
+  "topology": "A_mtp",
+  "lora": false,
+  "report": "687069907a5edefb9a65e05402b9f3eddf0d7d5ecca0f2faa2c2136077e04e6a",
+  "policy": "ed135fbe315b0ebb209c0896b8b86f4b859123ddf7a55f1918afbf4421375762",
+  "protocol": "a2c47936bb4714d9bdcc4c578e3c8ddda8dd36b6e18414744752ac321e53868f",
+  "sealed": {
+    "A": "86ccd5b93208405eb4a49964110f6aae565637ae2d4cfd02c3dfd7febf6191d2",
+    "B": "6cb286c10479b234a8102a2f5dd30ed69437ac414198bfa685aff07ae23f6478",
+    "C": "b8f0666fe3448e0e363164bb2d7543cc250bfdab01c1d4ccb1cf9950c76a25d4"
+  },
+  "single": 512,
+  "truncated": 0,
+  "shape_code_edited": 370,
+  "additional_calls": 0,
+  "parameter_trials": 14388,
+  "maximum_trials": 32,
+  "elapsed_seconds": 6187
+}

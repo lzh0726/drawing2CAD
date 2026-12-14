@@ -1,0 +1,24 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/interval_ranking/report.json",
+  "sha256": "ec88e97411c25fdb51f02245959259109d86d93a29a2f3fd9b40ca1674a2d419",
+  "data": {
+    "metric": "training mesh overlap proxy, not OCCT",
+    "held_out": 1982,
+    "fit": 8129,
+    "first": 0.6295695957268228,
+    "prediction": 0.6420606784887676,
+    "oracle": 0.7140775004674016,
+    "delta": 0.012491082761944805,
+    "gain": 491,
+    "hurt": 422,
+    "switched": 914,
+    "ci95": [
+      0.005793391360540126,
+      0.01906114147086636
+    ],
+    "advance": true,
+    "seal": "27915ed65e28029de52aa17cd03b46f038e6c714aa3bc005c4418e5b1cdb68c3",
+    "weights": "8be6f249304f25f278786204feb0c029aca6322285c04f01180c453fa1b419ff",
+    "protocol": "50a90a2f377466c1b3ec802892789594ab75ac47ff073c0ac851830694596a7f"
+  }
+}

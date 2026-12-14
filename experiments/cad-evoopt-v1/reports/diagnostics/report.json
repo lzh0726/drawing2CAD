@@ -1,0 +1,90 @@
+{
+  "status": "completed",
+  "n": 11,
+  "scope": "Dev-only A winners with >=5 eligible parameters. No B step. No GPU requests.",
+  "means": {
+    "initial": 0.5767991341573395,
+    "original": 0.60034610727187,
+    "balanced": 0.6051047149603647
+  },
+  "cases": [
+    {
+      "id": "198dd5c0-5b52-b4b4-c239-1d41d67239ce",
+      "dimensions": 8,
+      "initial": 0.21464289630443772,
+      "original": 0.31339713223122856,
+      "balanced": 0.2819897085372927
+    },
+    {
+      "id": "203a1f35-e02a-5ae1-c524-1a7589d3481c",
+      "dimensions": 8,
+      "initial": 0.6918811475966102,
+      "original": 0.6918811475966102,
+      "balanced": 0.6918811475966102
+    },
+    {
+      "id": "2be0a1b2-bcf5-cb3d-be02-5517ac4ea835",
+      "dimensions": 5,
+      "initial": 0.1287094153685742,
+      "original": 0.10880126657264617,
+      "balanced": 0.11974527117073107
+    },
+    {
+      "id": "44bb80b3-a129-4019-c4ae-d876da3a4799",
+      "dimensions": 8,
+      "initial": 0.9533918826712311,
+      "original": 0.9576257827992027,
+      "balanced": 0.9576257827992027
+    },
+    {
+      "id": "715ff406-e0ac-afd0-e63b-e7e25d24c3cf",
+      "dimensions": 8,
+      "initial": 0.717546975674464,
+      "original": 0.6668587554481952,
+      "balanced": 0.732457123482382
+    },
+    {
+      "id": "8903649c-c28b-9008-c558-78b29b238b60",
+      "dimensions": 8,
+      "initial": 0.7798552029804637,
+      "original": 0.7798552029804637,
+      "balanced": 0.7900996043099918
+    },
+    {
+      "id": "a0b711b5-640a-a9a6-2d57-904f8357d6a1",
+      "dimensions": 8,
+      "initial": 0.39820600310620574,
+      "original": 0.3215565319048317,
+      "balanced": 0.32078729075639945
+    },
+    {
+      "id": "a3774146-7751-8b0d-280f-8556b4a8f5fc",
+      "dimensions": 8,
+      "initial": 0.49659857924620454,
+      "original": 0.49659857924620454,
+      "balanced": 0.49659857924620454
+    },
+    {
+      "id": "d6968646-cbbf-2340-667b-2517e0db7a9a",
+      "dimensions": 5,
+      "initial": 0.6204118909214033,
+      "original": 0.88728003311639,
+      "balanced": 0.88728003311639
+    },
+    {
+      "id": "ece63f2b-836d-dcb0-0dd6-0ae37ee83975",
+      "dimensions": 8,
+      "initial": 0.5605413217427886,
+      "original": 0.5989923779836438,
+      "balanced": 0.5989923779836438
+    },
+    {
+      "id": "fb4319c2-3216-683a-77bb-bedbc842a7dc",
+      "dimensions": 8,
+      "initial": 0.7830051601183513,
+      "original": 0.7809603701111529,
+      "balanced": 0.7786949455651628
+    }
+  ],
+  "cohort_sha256": "0a27de8fa72c90a0ab863ce5c5ab05e4ec7d87efa4ebdc51cb50956507ef5ff4"
+}

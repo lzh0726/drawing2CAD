@@ -1,0 +1,78 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/wide_rank_train_v2/report.json",
+  "sha256": "03d0b0440b7a3d7d7e4ca003619964bef93214f88b6d853803a5475fa8c250fa",
+  "data": {
+    "all": {
+      "k24": {
+        "ci95": [
+          -0.014559850442595765,
+          -0.001684980819233189
+        ],
+        "delta": -0.008012706777216768,
+        "gains": 407,
+        "large_losses": 217,
+        "losses": 537,
+        "n": 1840,
+        "new": 0.651389442481897,
+        "old": 0.6594021492591138,
+        "sum_losses": -66.00231021892182
+      },
+      "k24_beyond8": 570,
+      "k24_extra": 944,
+      "k8": {
+        "ci95": [
+          -0.004047355403754472,
+          0.006247555552659607
+        ],
+        "delta": 0.0011878730157189534,
+        "gains": 322,
+        "large_losses": 132,
+        "losses": 344,
+        "n": 1840,
+        "new": 0.6605900222748328,
+        "old": 0.6594021492591138,
+        "sum_losses": -38.972983539525615
+      },
+      "k8_extra": 666
+    },
+    "consistent_rays": {
+      "k24": {
+        "ci95": [
+          -0.013932239231435639,
+          -0.0014294628398802247
+        ],
+        "delta": -0.007695683038229065,
+        "gains": 405,
+        "large_losses": 213,
+        "losses": 533,
+        "n": 1829,
+        "new": 0.6518954069462012,
+        "old": 0.6595910899844302,
+        "sum_losses": -64.42607125442316
+      },
+      "k24_beyond8": 568,
+      "k24_extra": 938,
+      "k8": {
+        "ci95": [
+          -0.004005575744949777,
+          0.0061720002731019226
+        ],
+        "delta": 0.0010992697541156358,
+        "gains": 320,
+        "large_losses": 129,
+        "losses": 341,
+        "n": 1829,
+        "new": 0.660690359738546,
+        "old": 0.6595910899844302,
+        "sum_losses": -38.23984273683021
+      },
+      "k8_extra": 661
+    },
+    "metric": "96-grid interval IoU proxy, not official OCCT",
+    "new_pairs": 1236,
+    "pairs": "83eaca99c9d35cdbb31e646f890f2ba43f1a6272f232bdfb913fdc18ad244193",
+    "passed": false,
+    "protocol": "b968faffd33e9bfe1e738c5daeda264765c3aa424e7ce36d9a11bd59bc0c2303",
+    "seal": "f0971a4651a3920ff2fda6d7aeb14222b376dbeb6376790d82230c70c8fd7aa6"
+  }
+}

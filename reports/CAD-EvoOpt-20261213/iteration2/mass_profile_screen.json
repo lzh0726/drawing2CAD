@@ -1,0 +1,41 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/mass_profile_screen/report.json",
+  "sha256": "4eaa4c49e3a88ab5ee79fd838fe9f7383a1f7a5f8c0119a91de8f786363e9594",
+  "data": {
+    "gallery": "01c0bcb42c0eca6878a816fd1dd32493f6bd2e280895c598f54cc5dc680ba953",
+    "known": {
+      "ci95": [
+        0.008044231904226097,
+        0.010603896607141956
+      ],
+      "delta": 0.009331214194971746,
+      "gains": 1042,
+      "large_losses": 95,
+      "losses": 407,
+      "n": 7985,
+      "new": 0.6981645069258529,
+      "old": 0.688833292730881,
+      "sum_losses": -27.9464034894942
+    },
+    "metric": "Train mesh proxy, true geometry diagnostic only",
+    "n": 7985,
+    "passed": false,
+    "profiles": 17801,
+    "protocol": "823761f1087a022e6e3be1cf4b7bf1f1004de443fb1ea8a14cac5e2ea837887d",
+    "similar_volumes": {
+      "ci95": [
+        0.006278034601886755,
+        0.010554236597840884
+      ],
+      "delta": 0.008368894466438553,
+      "gains": 376,
+      "large_losses": 21,
+      "losses": 136,
+      "n": 2118,
+      "new": 0.8035732653420635,
+      "old": 0.7952043708756249,
+      "sum_losses": -6.242148720776019
+    },
+    "usable": 7906
+  }
+}

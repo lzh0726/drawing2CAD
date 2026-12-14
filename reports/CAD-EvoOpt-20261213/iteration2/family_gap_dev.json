@@ -1,0 +1,39 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/family_gap_dev/report.json",
+  "sha256": "cb14c0564a17d0edf9907a1712b99123a180e2ed64aba0a7dff3817a3be982e2",
+  "data": {
+    "all": {
+      "n": 60,
+      "switch_gt_010": 4,
+      "switch_n": 12,
+      "switch_to_mean": 0.02211980382705187,
+      "within_gt_010": 3,
+      "within_n": 19,
+      "within_to_mean": 0.020942154142901556
+    },
+    "generation": {
+      "n": 16,
+      "switch_gt_010": 1,
+      "switch_n": 6,
+      "switch_to_mean": 0.009331584551996699,
+      "within_gt_010": 0,
+      "within_n": 4,
+      "within_to_mean": 0.0014080832903447715
+    },
+    "n": 60,
+    "oracle": 0.7385885775098081,
+    "retrieval": {
+      "n": 44,
+      "switch_gt_010": 3,
+      "switch_n": 6,
+      "switch_to_mean": 0.01278821927505517,
+      "within_gt_010": 3,
+      "within_n": 15,
+      "within_to_mean": 0.019534070852556783
+    },
+    "scope": "Retrospective Dev60, first correct within type then compare type maxima",
+    "script": "688555b964f88a799e95991096182e5d8c91f113b191301602840f9564791e18",
+    "selected": 0.6955266195398547,
+    "source": "aea376167093fca92eaa67850e625fefe0756254d94d249d30f8279ba9fe6cba"
+  }
+}

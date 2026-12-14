@@ -1,0 +1,57 @@
+{
+  "parent": "f4444ac38668fe93186f49d464d70a2b943791d0cd3a2c7948b56a4309459c09",
+  "details": [
+    {
+      "dev": "44bb80b3",
+      "source": "neighbor0",
+      "rotation": 1,
+      "gain32": 0.01535280213906176,
+      "delta_reg": 0,
+      "delta_visual": 0,
+      "delta_fill": 0,
+      "regained": true,
+      "old": 0.9431287202906684,
+      "rotated": 0.9431287202906684,
+      "selected": false
+    },
+    {
+      "dev": "8903649c",
+      "source": "neighbor0",
+      "rotation": 4,
+      "gain32": 0.040261344119143505,
+      "delta_reg": -0.005007877501150393,
+      "delta_visual": -0.05943624210449072,
+      "delta_fill": 0.14661240129918074,
+      "regained": true,
+      "old": 0.8211707561577234,
+      "rotated": 0.780503122884036,
+      "selected": false
+    },
+    {
+      "dev": "d381b17f",
+      "source": "base",
+      "rotation": 2,
+      "gain32": 0.12518006965277573,
+      "delta_reg": -0.007164497063994912,
+      "delta_visual": -0.012549322152710207,
+      "delta_fill": -0.2112442901234567,
+      "regained": true,
+      "old": 0.7380196023973468,
+      "rotated": 0.7044788185480086,
+      "selected": false
+    },
+    {
+      "dev": "d381b17f",
+      "source": "joint",
+      "rotation": 2,
+      "gain32": 0.16575019752512077,
+      "delta_reg": 0.041816485540630666,
+      "delta_visual": 0.14257125461759657,
+      "delta_fill": -0.23617386037008192,
+      "regained": true,
+      "old": 0.7380196023973468,
+      "rotated": 0.8545825930154327,
+      "selected": false
+    }
+  ]
+}

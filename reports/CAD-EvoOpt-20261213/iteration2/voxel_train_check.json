@@ -1,0 +1,42 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/voxel_train_check/report.json",
+  "sha256": "d86cd23dddb5a0ed3f202bc476700dba95e11e4d0e11cca43a294fdd546f9cb1",
+  "data": {
+    "n": 120,
+    "queries": 40,
+    "grid": 72,
+    "full": {
+      "mae": 0.0589662723590474,
+      "correlation": 0.9358832590567168,
+      "ordered": 0.9090909090909091,
+      "meaningful_pairs": 55,
+      "top1": 0.6795818610048829
+    },
+    "bbox": {
+      "mae": 0.06523327871571892,
+      "correlation": 0.9293548335510491,
+      "ordered": 0.9090909090909091,
+      "meaningful_pairs": 55,
+      "top1": 0.681712092992632
+    },
+    "scale": {
+      "mae": 0.07683531210158655,
+      "correlation": 0.8999207460694687,
+      "ordered": 0.7636363636363637,
+      "meaningful_pairs": 55,
+      "top1": 0.646326076048687
+    },
+    "first": 0.5893406184880484,
+    "oracle": 0.7032712001978247,
+    "passed": true,
+    "gate": {
+      "pairs": 120,
+      "mae": 0.06,
+      "correlation": 0.9,
+      "ordered": 0.9,
+      "margin": 0.1
+    },
+    "protocol": "3b48b5e53241296a2c6f7e0ae0c4bb0a62b563245618b6b94340434a430b38c2",
+    "surrogate": "b764eedd2f36166b22291bb36c914a007dc3e1becf39066e9f57bdaee93a79dc"
+  }
+}

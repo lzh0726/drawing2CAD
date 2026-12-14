@@ -1,0 +1,271 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/peer_physical/report.json",
+  "sha256": "7462675613074ccefa7f02aa183e9a06de9f026c1faafc8b56e6a9644a4d4392",
+  "data": {
+    "n": 128,
+    "pairs": "3bbd573e8929093d9aafcf332f6c10a915b18da946a9a27160592ae0c820edb0",
+    "passed": false,
+    "population": 7650,
+    "protocol": "70ec3e1fb6b9f32855d0d59d4edca054652927a80869f396d0c6828d3e5bf716",
+    "scoring": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+    "seal": "b76642564240a2445ec68ed6223e1adbbc47034f8771d066d3aa016f691e5841",
+    "status": "completed",
+    "strata": {
+      "both": {
+        "means": {
+          "cut": {
+            "iou_paper_normalized": 0.6643497266634053,
+            "iou_raw": 0.4076047019590893,
+            "iou_scale_aligned": 0.614359407013753,
+            "iou_translation_aligned": 0.4396437905891477,
+            "valid_single": 0.975
+          },
+          "final": {
+            "iou_paper_normalized": 0.6707893253010881,
+            "iou_raw": 0.4026540667806652,
+            "iou_scale_aligned": 0.6269200447450272,
+            "iou_translation_aligned": 0.45328995864831895,
+            "valid_single": 0.975
+          },
+          "original": {
+            "iou_paper_normalized": 0.6529403658564751,
+            "iou_raw": 0.4063950827938906,
+            "iou_scale_aligned": 0.5897418932272138,
+            "iou_translation_aligned": 0.44770136538234573,
+            "valid_single": 0.975
+          }
+        },
+        "n": 40,
+        "norm": [
+          {
+            "gains": 24,
+            "losses": 15
+          },
+          {
+            "gains": 16,
+            "losses": 11
+          },
+          {
+            "gains": 7,
+            "losses": 8
+          }
+        ],
+        "outcomes": {
+          "added_volume": 10,
+          "baseline": 1,
+          "intersection_or_fuse": 2,
+          "merged": 27
+        },
+        "population": 1178
+      },
+      "cut": {
+        "means": {
+          "cut": {
+            "iou_paper_normalized": 0.5347351785261327,
+            "iou_raw": 0.28735858462462105,
+            "iou_scale_aligned": 0.4884470644842686,
+            "iou_translation_aligned": 0.3474545612188146,
+            "valid_single": 1
+          },
+          "final": {
+            "iou_paper_normalized": 0.5347351785261327,
+            "iou_raw": 0.28735858462462105,
+            "iou_scale_aligned": 0.4884470644842686,
+            "iou_translation_aligned": 0.3474545612188146,
+            "valid_single": 1
+          },
+          "original": {
+            "iou_paper_normalized": 0.491381101611692,
+            "iou_raw": 0.27877207021606826,
+            "iou_scale_aligned": 0.4443998726016195,
+            "iou_translation_aligned": 0.34812229992495974,
+            "valid_single": 1
+          }
+        },
+        "n": 40,
+        "norm": [
+          {
+            "gains": 34,
+            "losses": 5
+          },
+          {
+            "gains": 0,
+            "losses": 0
+          },
+          {
+            "gains": 0,
+            "losses": 0
+          }
+        ],
+        "outcomes": {
+          "cut_failed": 1,
+          "cut_only": 38,
+          "cut_volume": 1
+        },
+        "population": 1240
+      },
+      "fill": {
+        "means": {
+          "cut": {
+            "iou_paper_normalized": 0.6567742694264597,
+            "iou_raw": 0.40026628279380133,
+            "iou_scale_aligned": 0.624534452068974,
+            "iou_translation_aligned": 0.4606041158733048,
+            "valid_single": 0.9583333333333334
+          },
+          "final": {
+            "iou_paper_normalized": 0.6503348826998733,
+            "iou_raw": 0.3948887338150116,
+            "iou_scale_aligned": 0.6185821638633046,
+            "iou_translation_aligned": 0.4800565473257951,
+            "valid_single": 0.9583333333333334
+          },
+          "original": {
+            "iou_paper_normalized": 0.6567742694264597,
+            "iou_raw": 0.40026628279380133,
+            "iou_scale_aligned": 0.624534452068974,
+            "iou_translation_aligned": 0.4606041158733048,
+            "valid_single": 0.9583333333333334
+          }
+        },
+        "n": 48,
+        "norm": [
+          {
+            "gains": 14,
+            "losses": 16
+          },
+          {
+            "gains": 14,
+            "losses": 16
+          },
+          {
+            "gains": 9,
+            "losses": 4
+          }
+        ],
+        "outcomes": {
+          "added_volume": 10,
+          "baseline": 2,
+          "intersection_or_fuse": 6,
+          "merged": 30
+        },
+        "population": 2657
+      }
+    },
+    "timeouts": 0,
+    "unchanged": 2575,
+    "weighted": {
+      "approval_minus_primary": {
+        "iou_paper_normalized": {
+          "ci95": [
+            -0.0019739076643221537,
+            0.003812417407918178
+          ],
+          "delta": 0.0009318695251117487
+        },
+        "iou_raw": {
+          "ci95": [
+            -0.0012318895838164356,
+            0.001946533866414621
+          ],
+          "delta": 0.0004487646427548147
+        },
+        "iou_scale_aligned": {
+          "ci95": [
+            -0.0014958546962335264,
+            0.003676184369503376
+          ],
+          "delta": 0.0010335062035462328
+        },
+        "iou_translation_aligned": {
+          "ci95": [
+            -0.005284012945791841,
+            0.0020724532435905663
+          ],
+          "delta": -0.0011211116465225089
+        },
+        "valid_single": {
+          "ci95": [
+            0,
+            0
+          ],
+          "delta": 0
+        }
+      },
+      "over_cut": {
+        "iou_paper_normalized": {
+          "ci95": [
+            -0.005285059688155897,
+            0.002874907455885067
+          ],
+          "delta": -0.001244915468934644
+        },
+        "iou_raw": {
+          "ci95": [
+            -0.005279274383913558,
+            0.00005136440917984242
+          ],
+          "delta": -0.0026300648205004194
+        },
+        "iou_scale_aligned": {
+          "ci95": [
+            -0.003789114421405982,
+            0.0035843676450221054
+          ],
+          "delta": -0.00013317627647360924
+        },
+        "iou_translation_aligned": {
+          "ci95": [
+            -0.0011597423190490004,
+            0.025099571270368756
+          ],
+          "delta": 0.00885755507751244
+        },
+        "valid_single": {
+          "ci95": [
+            0,
+            0
+          ],
+          "delta": 0
+        }
+      },
+      "over_original": {
+        "iou_paper_normalized": {
+          "ci95": [
+            0.002315890740514616,
+            0.012949834701520942
+          ],
+          "delta": 0.007539304453218352
+        },
+        "iou_raw": {
+          "ci95": [
+            -0.004794653662445163,
+            0.0027381660950034532
+          ],
+          "delta": -0.0010519982527605917
+        },
+        "iou_scale_aligned": {
+          "ci95": [
+            0.003643992278263792,
+            0.018014599046669313
+          ],
+          "delta": 0.010797274596079133
+        },
+        "iou_translation_aligned": {
+          "ci95": [
+            -0.002813766812303125,
+            0.023684280520257964
+          ],
+          "delta": 0.007508559116465779
+        },
+        "valid_single": {
+          "ci95": [
+            0,
+            0
+          ],
+          "delta": 0
+        }
+      }
+    }
+  }
+}

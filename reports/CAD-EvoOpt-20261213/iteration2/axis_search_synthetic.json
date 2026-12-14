@@ -1,0 +1,15 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/axis_search/synthetic.json",
+  "sha256": "b62ee0a7117ac2d7376638059bb3132e05b126c49912780bf84c3f15ae10014b",
+  "data": {
+    "min_per_object": 0.9789090698612588,
+    "model": "1780aff9fb7fa61dd670e6badac925dcc5837a38b89b5d1d7b92db9895f13be8",
+    "n": 24,
+    "passed": true,
+    "script": "e1e8fe1b16d78b06b6b46a69b6fdf0cfaa58adb7ede4667b9d249c1d346ae0ad",
+    "sil_mean": 0.9867394612948113,
+    "sil_min": 0.9746446920664577,
+    "views": 192,
+    "volume_constant": true
+  }
+}

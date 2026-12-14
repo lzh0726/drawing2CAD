@@ -1,0 +1,47 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/train_intersection_bound/report.json",
+  "sha256": "ede844c9fa6db3651b0d76966125c3ac1ab0d7f31cb2288e19ee1da24bde9ed6",
+  "data": {
+    "official": {
+      "iou_paper_normalized": 1,
+      "iou_raw": 1,
+      "iou_scale_aligned": 0.0010508452624784755,
+      "iou_translation_aligned": 0
+    },
+    "pair_index": 7,
+    "prediction": {
+      "bbox": [
+        43.79263278955584,
+        40.0000002,
+        22.56104038688242
+      ],
+      "center": [
+        1.8963162947779182,
+        0,
+        11.28052009344121
+      ],
+      "id": 393,
+      "solids": 1,
+      "v": 6211.52790711964
+    },
+    "raw_impossible": true,
+    "raw_upper": 0.22728916164520457,
+    "source": "3b48b5e53241296a2c6f7e0ae0c4bb0a62b563245618b6b94340434a430b38c2",
+    "split": "train pilot",
+    "truth": {
+      "bbox": [
+        66.0125553490083,
+        59.9999297551862,
+        59.267291203565
+      ],
+      "center": [
+        -0.0014891071897906727,
+        4.162004074714787e-12,
+        19.902046460984
+      ],
+      "id": 4109,
+      "solids": 1,
+      "v": 1411.812970545015
+    }
+  }
+}

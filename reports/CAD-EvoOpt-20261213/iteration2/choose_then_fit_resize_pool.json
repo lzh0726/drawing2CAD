@@ -1,0 +1,51 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/choose_then_fit/resize_pool/report.json",
+  "sha256": "51222c3f79e04e9bc694d6b7969fde0e71c96841230559679de580ab2ad0d087",
+  "data": {
+    "n": 2048,
+    "passed": false,
+    "primary": "coarse",
+    "protocol": "5e30677faf6e764581f63210f95cd47f25b02ae6b7d4857e9f3212e9d480dbdc",
+    "results": {
+      "coarse": {
+        "actual_resize_if_chosen_first": 157,
+        "both": {
+          "ci95": [
+            0.0026019190450005635,
+            0.008469486635531367
+          ],
+          "delta": 0.005478176188252298,
+          "down": 109,
+          "severe": 39,
+          "up": 195
+        },
+        "change_order": {
+          "ci95": [
+            -0.001876790493515886,
+            0.0035574810293726757
+          ],
+          "delta": 0.0007523835122064137,
+          "down": 78,
+          "severe": 36,
+          "up": 78
+        },
+        "changed_winner": 156,
+        "fit_then_rank": 0.6834940250504409,
+        "rank_only": 0.6780158488621886,
+        "rank_then_fit": 0.6827416415382345,
+        "resize_winner": {
+          "ci95": [
+            0.0036172077770213317,
+            0.0059059631631676116
+          ],
+          "delta": 0.004725792676045884,
+          "down": 34,
+          "severe": 2,
+          "up": 123
+        }
+      }
+    },
+    "source": "a3c85c880530d714573d57089c9da640a35adcd2519ee2eab2933d79f186370e",
+    "status": "completed"
+  }
+}

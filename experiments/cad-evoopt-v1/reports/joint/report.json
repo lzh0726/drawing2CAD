@@ -1,0 +1,223 @@
+{
+  "n": 21,
+  "means": {
+    "before": 0.574313683133365,
+    "after": 0.6209243836519233,
+    "delta": 0.04661070051855834,
+    "delta_j": 0.026338781851023157
+  },
+  "cases": [
+    {
+      "id": "017147fe-fbd1-d03b-8fb1-a44f97184c6f",
+      "before": 0.847774885629745,
+      "after": 0.7851375117770611,
+      "delta": -0.06263737385268386,
+      "probes": 32,
+      "accepted": 4,
+      "accepted_joint": 0,
+      "delta_j": 0.01734233592682799
+    },
+    {
+      "id": "198dd5c0-5b52-b4b4-c239-1d41d67239ce",
+      "before": 0.21464289630443772,
+      "after": 0.3022555345330308,
+      "delta": 0.08761263822859305,
+      "probes": 32,
+      "accepted": 3,
+      "accepted_joint": 2,
+      "delta_j": 0.008068795511854354
+    },
+    {
+      "id": "203a1f35-e02a-5ae1-c524-1a7589d3481c",
+      "before": 0.6918811475966102,
+      "after": 0.6918811475966102,
+      "delta": 0.0,
+      "probes": 32,
+      "accepted": 0,
+      "accepted_joint": 0,
+      "delta_j": 0.0
+    },
+    {
+      "id": "2249a9d5-5fb1-7ee5-2bb0-40d8eac5a1e1",
+      "before": 0.36560819401158445,
+      "after": 0.3537297452684845,
+      "delta": -0.011878448743099956,
+      "probes": 32,
+      "accepted": 4,
+      "accepted_joint": 1,
+      "delta_j": 0.010309073272733449
+    },
+    {
+      "id": "2556b0f0-9b81-2e13-a7d3-3b7c8c06142e",
+      "before": 0.4954175310233963,
+      "after": 0.554088342729853,
+      "delta": 0.05867081170645666,
+      "probes": 32,
+      "accepted": 2,
+      "accepted_joint": 0,
+      "delta_j": 0.027117357360140537
+    },
+    {
+      "id": "2be0a1b2-bcf5-cb3d-be02-5517ac4ea835",
+      "before": 0.1287094153685742,
+      "after": 0.1287094153685742,
+      "delta": 0.0,
+      "probes": 28,
+      "accepted": 0,
+      "accepted_joint": 0,
+      "delta_j": 0.0
+    },
+    {
+      "id": "44bb80b3-a129-4019-c4ae-d876da3a4799",
+      "before": 0.9533918826712311,
+      "after": 0.9656335529455298,
+      "delta": 0.012241670274298677,
+      "probes": 32,
+      "accepted": 2,
+      "accepted_joint": 1,
+      "delta_j": 0.0180485513884443
+    },
+    {
+      "id": "6e75283c-f9bb-7522-4858-a8665fa37b63",
+      "before": 0.595860520020636,
+      "after": 0.595860520020636,
+      "delta": 0.0,
+      "probes": 28,
+      "accepted": 0,
+      "accepted_joint": 0,
+      "delta_j": 0.0
+    },
+    {
+      "id": "715ff406-e0ac-afd0-e63b-e7e25d24c3cf",
+      "before": 0.717546975674464,
+      "after": 0.7372877907585844,
+      "delta": 0.0197408150841204,
+      "probes": 32,
+      "accepted": 4,
+      "accepted_joint": 0,
+      "delta_j": 0.08831585948999854
+    },
+    {
+      "id": "8011c0fe-de56-1b38-d5b0-099b5222ca58",
+      "before": 0.7385400387015802,
+      "after": 0.8998402442689858,
+      "delta": 0.16130020556740554,
+      "probes": 26,
+      "accepted": 2,
+      "accepted_joint": 1,
+      "delta_j": 0.011437375266482253
+    },
+    {
+      "id": "8903649c-c28b-9008-c558-78b29b238b60",
+      "before": 0.7798552029804637,
+      "after": 0.7449489758745647,
+      "delta": -0.03490622710589908,
+      "probes": 32,
+      "accepted": 1,
+      "accepted_joint": 1,
+      "delta_j": 0.0035187483835084077
+    },
+    {
+      "id": "8d3decf5-ca02-802f-1950-40b0406be6c1",
+      "before": 0.7589442069585289,
+      "after": 0.7399660368963811,
+      "delta": -0.01897817006214786,
+      "probes": 32,
+      "accepted": 4,
+      "accepted_joint": 1,
+      "delta_j": 0.02686267998584202
+    },
+    {
+      "id": "9d92e846-330c-217f-ad54-abd21ca6a1ed",
+      "before": 0.7403875142998753,
+      "after": 0.909124243939677,
+      "delta": 0.16873672963980169,
+      "probes": 32,
+      "accepted": 6,
+      "accepted_joint": 2,
+      "delta_j": 0.03564268912481683
+    },
+    {
+      "id": "a0b711b5-640a-a9a6-2d57-904f8357d6a1",
+      "before": 0.39820600310620574,
+      "after": 0.3282648158648404,
+      "delta": -0.06994118724136533,
+      "probes": 32,
+      "accepted": 3,
+      "accepted_joint": 2,
+      "delta_j": 0.037325950233023986
+    },
+    {
+      "id": "a3774146-7751-8b0d-280f-8556b4a8f5fc",
+      "before": 0.49659857924620454,
+      "after": 0.5437440807404821,
+      "delta": 0.04714550149427754,
+      "probes": 32,
+      "accepted": 1,
+      "accepted_joint": 1,
+      "delta_j": 0.0050183978856170874
+    },
+    {
+      "id": "a49f3c0d-e63e-051f-a9f1-cb468d95ec7c",
+      "before": 0.21665640339651324,
+      "after": 0.2389980669173654,
+      "delta": 0.02234166352085215,
+      "probes": 32,
+      "accepted": 1,
+      "accepted_joint": 0,
+      "delta_j": 0.024742342015236618
+    },
+    {
+      "id": "b3401b24-cb51-41be-0c3e-bfd9b022807f",
+      "before": 0.8453614894002363,
+      "after": 0.8983948148150338,
+      "delta": 0.05303332541479755,
+      "probes": 32,
+      "accepted": 3,
+      "accepted_joint": 0,
+      "delta_j": 0.03585845024936929
+    },
+    {
+      "id": "d5b4b173-3b6f-4db9-f031-bf20ce18d435",
+      "before": 0.11124608662783386,
+      "after": 0.12687897163058026,
+      "delta": 0.0156328850027464,
+      "probes": 32,
+      "accepted": 2,
+      "accepted_joint": 1,
+      "delta_j": 0.028442420388968825
+    },
+    {
+      "id": "d6968646-cbbf-2340-667b-2517e0db7a9a",
+      "before": 0.6204118909214033,
+      "after": 0.8737291433526666,
+      "delta": 0.25331725243126335,
+      "probes": 9,
+      "accepted": 3,
+      "accepted_joint": 2,
+      "delta_j": 0.0259679875759814
+    },
+    {
+      "id": "ece63f2b-836d-dcb0-0dd6-0ae37ee83975",
+      "before": 0.5605413217427886,
+      "after": 0.7402615114542931,
+      "delta": 0.1797201897115045,
+      "probes": 32,
+      "accepted": 3,
+      "accepted_joint": 2,
+      "delta_j": 0.07108634478656073
+    },
+    {
+      "id": "fb4319c2-3216-683a-77bb-bedbc842a7dc",
+      "before": 0.7830051601183513,
+      "after": 0.8806775899371551,
+      "delta": 0.09767242981880375,
+      "probes": 32,
+      "accepted": 2,
+      "accepted_joint": 0,
+      "delta_j": 0.07800906002607966
+    }
+  ],
+  "plan_sha256": "16c0091782d1a3f75177e18b65ef1f250f73687ba72e547341889da48b546a74",
+  "scope": "Retrospective development only. Same A winner, different slot extraction and 32-probe optimizer. No B or model calls."
+}

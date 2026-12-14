@@ -1,0 +1,49 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/prism_train/report.json",
+  "sha256": "8110ba5695c5781c5cd5d0dc3b298d815cf3ec65d97ce151b6c430686a08a675",
+  "data": {
+    "complex": {
+      "accepted": 5,
+      "correct": 0,
+      "new": {},
+      "norm": 0.8484168429007821,
+      "old": {},
+      "outcomes": {
+        "abstain": 48,
+        "accepted": 5,
+        "reprojection": 8,
+        "topology": 3
+      },
+      "scale": 0.8480324936600473,
+      "valid_single": 5
+    },
+    "n": 128,
+    "passed": true,
+    "prism": {
+      "accepted": 41,
+      "correct": 39,
+      "new": {
+        "median": 0.018614157260543718,
+        "within5": 38
+      },
+      "norm": 0.9611748936338449,
+      "old": {
+        "median": 0.019991289130027567,
+        "within5": 35
+      },
+      "outcomes": {
+        "abstain": 1,
+        "accepted": 41,
+        "reprojection": 7,
+        "topology": 15
+      },
+      "scale": 0.9603180444419852,
+      "valid_single": 41
+    },
+    "protocol": "deebe89e2aaf8cf70dd2964df5842ff8dc8290d7fdccb94224acc8a33da8c95d",
+    "scoring": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+    "seal": "54f53535b60266b0484114ff9551dd79555630bd5d92d42cba44d5a4b57fae39",
+    "status": "completed",
+    "timeouts": 0
+  }
+}

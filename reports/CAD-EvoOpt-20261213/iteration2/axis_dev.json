@@ -1,0 +1,103 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/axis_dev/report.json",
+  "sha256": "6715e512c11dc5c849a481068a708ee28123025bda76a91ae80bb9dad97c43b1",
+  "data": {
+    "ceiling": {
+      "ci95": [
+        0.008496147588877824,
+        0.046406513812852435
+      ],
+      "delta": 0.025482654164405583,
+      "gains": 13,
+      "large_losses": 0,
+      "losses": 0,
+      "n": 60,
+      "new": 0.7432254998202578,
+      "old": 0.7177428456558523,
+      "sum_losses": 0
+    },
+    "extra": 81,
+    "metrics": {
+      "iou_paper_normalized": {
+        "ci95": [
+          0.007509815152068491,
+          0.04657247726304506
+        ],
+        "delta": 0.024870838740768432,
+        "gains": 10,
+        "large_losses": 0,
+        "losses": 1,
+        "n": 60,
+        "new": 0.6582200854811878,
+        "old": 0.6333492467404191,
+        "sum_losses": -0.021042495961563712
+      },
+      "iou_raw": {
+        "ci95": [
+          -0.05361568237761471,
+          0.03044711749629765
+        ],
+        "delta": -0.011990687489228078,
+        "gains": 3,
+        "large_losses": 5,
+        "losses": 8,
+        "n": 60,
+        "new": 0.35233301482626705,
+        "old": 0.36432370231549516,
+        "sum_losses": -1.9727681572817652
+      },
+      "iou_scale_aligned": {
+        "ci95": [
+          -0.020614391920405952,
+          0.03787374260587606
+        ],
+        "delta": 0.009215453564732254,
+        "gains": 8,
+        "large_losses": 1,
+        "losses": 3,
+        "n": 60,
+        "new": 0.562274571805641,
+        "old": 0.5530591182409089,
+        "sum_losses": -0.741385553833
+      },
+      "iou_translation_aligned": {
+        "ci95": [
+          0.00666507399111025,
+          0.10433445213865694
+        ],
+        "delta": 0.04988479787546937,
+        "gains": 8,
+        "large_losses": 2,
+        "losses": 3,
+        "n": 60,
+        "new": 0.4605333007781292,
+        "old": 0.41064850290265986,
+        "sum_losses": -0.26063438221639335
+      },
+      "valid_single": {
+        "ci95": [
+          0,
+          0
+        ],
+        "delta": 0,
+        "gains": 0,
+        "large_losses": 0,
+        "losses": 0,
+        "n": 60,
+        "new": 1,
+        "old": 1,
+        "sum_losses": 0
+      }
+    },
+    "n": 60,
+    "novel": 10,
+    "pairs": "8e7b64e6de60d5748ddbc611817610ce028942455afb288d292ae17e755297ce",
+    "passed": false,
+    "protocol": "7aa42fdfb980d77dc0299862564e437bce2d42be15f1d0676cc3587a231cd54e",
+    "scoring": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+    "seal": "7f7deae17b2605b2acdae64bcba531306cda6d299d1d003d5c9cec6f21895c16",
+    "switches": 11,
+    "timeouts": 0,
+    "valid": 79
+  }
+}

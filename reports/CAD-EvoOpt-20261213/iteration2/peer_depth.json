@@ -1,0 +1,46 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/peer_depth/report.json",
+  "sha256": "439d9aeee338458d9166d872efdbfea21461fb73ac6ff61d496e6fac209a452e",
+  "data": {
+    "ci95": [
+      0.01122201775210131,
+      0.031930932350713585
+    ],
+    "fallback": 6,
+    "mae_reduction": 0.020039591856080202,
+    "metrics": {
+      "coarse": {
+        "lost": 2,
+        "mae": 0.003795991760191185,
+        "rescued": 18,
+        "within": 73
+      },
+      "fine": {
+        "lost": 0,
+        "mae": 0.0022993185724368573,
+        "rescued": 20,
+        "within": 77
+      },
+      "old": {
+        "lost": 0,
+        "mae": 0.023111823921363638,
+        "rescued": 0,
+        "within": 57
+      },
+      "proposed": {
+        "lost": 0,
+        "mae": 0.0030722320652834287,
+        "rescued": 18,
+        "within": 75
+      }
+    },
+    "n": 77,
+    "pairs": "bbd8e92330dc8bcbfb22925b2707c07474df39123cbf632bb4042b8128e4859e",
+    "passed": true,
+    "protocol": "218e2c1cd963ec5dfcc35d21eab4d725b803de5ed27e1c0a5ea3043fcc509012",
+    "scope": 88,
+    "seal": "e6a77b81964111d2f62200dba30a1937193eba5e8d28ae59667704b02aca9ee3",
+    "status": "completed",
+    "unmeasured": 11
+  }
+}

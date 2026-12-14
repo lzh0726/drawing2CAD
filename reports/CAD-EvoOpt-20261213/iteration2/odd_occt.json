@@ -1,0 +1,118 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/odd_occt/report.json",
+  "sha256": "6e0d33a53d3e672d86111de98290abbf3fb00c1453f99c52f55d86c3f1ff75b9",
+  "data": {
+    "audit": [
+      {
+        "after": 0.25855903373687017,
+        "approx": [
+          0.2704544064923798,
+          0.3140202915824012
+        ],
+        "before": 0.27148837434240647,
+        "index": 557,
+        "peer": {
+          "degenerate": 0,
+          "nonmanifold": 27,
+          "open": 14
+        },
+        "selected": false,
+        "status": "adjusted",
+        "target": {
+          "degenerate": 0,
+          "nonmanifold": 0,
+          "open": 0
+        },
+        "timeout": false,
+        "valid": [
+          true,
+          true
+        ]
+      },
+      {
+        "after": 0.490620766296327,
+        "approx": [
+          0.4255005043096014,
+          0.48774620400488666
+        ],
+        "before": 0.42862588934235946,
+        "index": 752,
+        "peer": {
+          "degenerate": 0,
+          "nonmanifold": 0,
+          "open": 609
+        },
+        "selected": false,
+        "status": "adjusted",
+        "target": {
+          "degenerate": 0,
+          "nonmanifold": 0,
+          "open": 0
+        },
+        "timeout": false,
+        "valid": [
+          true,
+          true
+        ]
+      },
+      {
+        "after": 0.8424709884624828,
+        "approx": [
+          0.7185624982928835,
+          0.822050151097594
+        ],
+        "before": 0.73400255277939,
+        "index": 1494,
+        "peer": {
+          "degenerate": 4,
+          "nonmanifold": 145,
+          "open": 54
+        },
+        "selected": true,
+        "status": "adjusted",
+        "target": {
+          "degenerate": 4,
+          "nonmanifold": 4,
+          "open": 4
+        },
+        "timeout": false,
+        "valid": [
+          true,
+          true
+        ]
+      },
+      {
+        "after": 0.6141773782815485,
+        "approx": [
+          0.4985493759081073,
+          0.6155084277070796
+        ],
+        "before": 0.5000803276776878,
+        "index": 1528,
+        "peer": {
+          "degenerate": 0,
+          "nonmanifold": 0,
+          "open": 199
+        },
+        "selected": false,
+        "status": "adjusted",
+        "target": {
+          "degenerate": 0,
+          "nonmanifold": 0,
+          "open": 0
+        },
+        "timeout": false,
+        "valid": [
+          true,
+          true
+        ]
+      }
+    ],
+    "n": 4,
+    "pairs": "172085f2a470b3e95b1e29e73030cb39036b04c61c195cbd37a0d6fec87e2420",
+    "protocol": "08bcde3701af0ea288828d4404f70d8bb215b17e870197985bc2d7938dc75c4c",
+    "scoring": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+    "seal": "4e393c5a87fa34e1fd236440d7b549aa137c51fd83a348f03634eae2cb63af4f",
+    "status": "completed"
+  }
+}

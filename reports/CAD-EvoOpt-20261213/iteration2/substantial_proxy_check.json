@@ -1,0 +1,25 @@
+{
+  "official": "00f0f3895b9ac798f00bf0a05e34bd548b35f4c254fdbeecad9fa8964b913900",
+  "surrogate": "3c4f699c958314825bd6615a1b972d8396a2c952932b56e996f2cebc2870e1b7",
+  "n": 231,
+  "unchanged": 351,
+  "applied": 224,
+  "denominator": 582,
+  "paired_delta_582": [
+    0.021028516832851896,
+    0.02022935481496612,
+    0.021397232897991576
+  ],
+  "mae_gain_applied": 0.008808626281418968,
+  "corr_gain_applied": 0.8593333655649859,
+  "errors_gt_0p1": 2,
+  "large": 143,
+  "same_sign": 141,
+  "metric_check": true,
+  "metric": "paper_normalized",
+  "delta_order": [
+    "mesh_as_planned",
+    "mesh_with_actual_fallback",
+    "OCCT"
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/choose_then_fit/held_rerank/report.json",
+  "sha256": "c894c03698cd2fe4cb9f99b3c525832a946a8c0837f6ce67db37177671ba63e5",
+  "data": {
+    "n": 2000,
+    "passed": false,
+    "primary": "geometry",
+    "protocol": "5e30677faf6e764581f63210f95cd47f25b02ae6b7d4857e9f3212e9d480dbdc",
+    "results": {
+      "coarse": {
+        "actual_resize_if_chosen_first": 86,
+        "both": {
+          "ci95": [
+            0.005082835183220944,
+            0.009880814717523806
+          ],
+          "delta": 0.0074759098370513555,
+          "down": 49,
+          "severe": 12,
+          "up": 141
+        },
+        "change_order": {
+          "ci95": [
+            0.0027306630132766683,
+            0.006930435056408404
+          ],
+          "delta": 0.0048029624183721946,
+          "down": 29,
+          "severe": 7,
+          "up": 80
+        },
+        "changed_winner": 109,
+        "fit_then_rank": 0.6501895575847563,
+        "rank_only": 0.642713647747705,
+        "rank_then_fit": 0.6453865951663841,
+        "resize_winner": {
+          "ci95": [
+            0.0016406348349307213,
+            0.0037655255131421534
+          ],
+          "delta": 0.002672947418679161,
+          "down": 21,
+          "severe": 5,
+          "up": 65
+        }
+      },
+      "geometry": {
+        "actual_resize_if_chosen_first": 94,
+        "both": {
+          "ci95": [
+            0.003419846524467134,
+            0.006871791220705838
+          ],
+          "delta": 0.005072348105234969,
+          "down": 52,
+          "severe": 8,
+          "up": 130
+        },
+        "change_order": {
+          "ci95": [
+            0.0012582459399733382,
+            0.004030934008567623
+          ],
+          "delta": 0.0025156444466861096,
+          "down": 28,
+          "severe": 3,
+          "up": 62
+        },
+        "changed_winner": 90,
+        "fit_then_rank": 0.6621844302818325,
+        "rank_only": 0.6571120821765976,
+        "rank_then_fit": 0.6596687858351463,
+        "resize_winner": {
+          "ci95": [
+            0.0015500186574270596,
+            0.003606000342829534
+          ],
+          "delta": 0.0025567036585488587,
+          "down": 24,
+          "severe": 5,
+          "up": 70
+        }
+      },
+      "volume": {
+        "actual_resize_if_chosen_first": 95,
+        "both": {
+          "ci95": [
+            0.003151360664972575,
+            0.006437799752333713
+          ],
+          "delta": 0.0047202375692200855,
+          "down": 55,
+          "severe": 11,
+          "up": 121
+        },
+        "change_order": {
+          "ci95": [
+            0.0010327543209453624,
+            0.0033376435296439025
+          ],
+          "delta": 0.0021281547915676367,
+          "down": 29,
+          "severe": 3,
+          "up": 56
+        },
+        "changed_winner": 85,
+        "fit_then_rank": 0.6701739960945934,
+        "rank_only": 0.6654537585253734,
+        "rank_then_fit": 0.6680458413030258,
+        "resize_winner": {
+          "ci95": [
+            0.0015473103476998534,
+            0.0037311429132280923
+          ],
+          "delta": 0.0025920827776524497,
+          "down": 27,
+          "severe": 8,
+          "up": 68
+        }
+      }
+    },
+    "source": "22291f3964d8dea43126c0a17d2f043dc89c2c351aa7d4470b157ec0c50240f8",
+    "status": "completed"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/material_stable/report.json",
+  "sha256": "de0efac99829b482326cd18f0a858e62bc5b50b857944cb4e07c14f75075aa5e",
+  "data": {
+    "fit_library": 17996,
+    "external": 772,
+    "prior_unstable": 91,
+    "missing": 131,
+    "external_missing": 3,
+    "n": 179,
+    "within02": 176,
+    "median_abs": [
+      0.000009163703855952221,
+      2.7755575615628914e-17
+    ],
+    "p95_abs": [
+      0.0005505273303375801,
+      0.0001756541869219474
+    ],
+    "passed": true,
+    "gallery": "f5711d3ada35d11cea5878f31a8e2af565904382503dc6f8c17f66d9fef2ebda",
+    "retrieved": "51352e37b638a4d7f02434ce97f52974a1b44b123eac69588eed4284f4bb8184",
+    "protocol": "06f63d0d8f3991703fc9ee0c3247723d5147f931f8552b861bf5e264bc42885f"
+  }
+}

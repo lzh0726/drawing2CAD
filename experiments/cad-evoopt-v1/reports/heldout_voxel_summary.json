@@ -1,0 +1,26 @@
+{
+  "official": {
+    "n": 37,
+    "mean_change_on_checked": -0.016958181125485323,
+    "net_impact_all_80": -0.007843158770536962,
+    "gains": 14,
+    "losses": 23
+  },
+  "160": {
+    "n": 37,
+    "mean_change_on_checked": -0.004605630575499346,
+    "net_impact_all_80": -0.002130104141168448,
+    "gains": 17,
+    "losses": 20
+  },
+  "256": {
+    "n": 37,
+    "mean_change_on_checked": -0.00031326540480214175,
+    "net_impact_all_80": -0.00014488524972099056,
+    "gains": 16,
+    "losses": 21
+  },
+  "closed_mesh_pairs": 36,
+  "rank_flip_160_to_256": 5,
+  "n_diffs_exceed_0p1": 1
+}

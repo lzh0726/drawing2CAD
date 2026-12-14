@@ -1,0 +1,87 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/rank_geometry_all_dev/report.json",
+  "sha256": "6fcd3606b8eeefbd2587f1d07456c4c8cf8f110862970acf4dc73ebd644ea20a",
+  "data": {
+    "methods": {
+      "matched": {
+        "changes": 23,
+        "ci95": [
+          -0.022484708765073566,
+          0.06980843474809818
+        ],
+        "delta": 0.022563387415247358,
+        "gain": 12,
+        "hurt": 11,
+        "mean": {
+          "iou_paper_normalized": 0.6559126341556668,
+          "iou_raw": 0.37134761242147774,
+          "iou_scale_aligned": 0.5755706657123566,
+          "iou_translation_aligned": 0.41768493975744964,
+          "valid_single": 1
+        },
+        "severe": 1
+      },
+      "original": {
+        "changes": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "delta": 0,
+        "gain": 0,
+        "hurt": 0,
+        "mean": {
+          "iou_paper_normalized": 0.6333492467404191,
+          "iou_raw": 0.36432370231549505,
+          "iou_scale_aligned": 0.5530591182409086,
+          "iou_translation_aligned": 0.41064850290265975,
+          "valid_single": 1
+        },
+        "severe": 0
+      },
+      "shuffled": {
+        "changes": 22,
+        "ci95": [
+          -0.039169060842710976,
+          0.024784500504161196
+        ],
+        "delta": -0.007313916206277923,
+        "gain": 9,
+        "hurt": 13,
+        "mean": {
+          "iou_paper_normalized": 0.6260353305341414,
+          "iou_raw": 0.32882321960832395,
+          "iou_scale_aligned": 0.5435798648874316,
+          "iou_translation_aligned": 0.3961206098839591,
+          "valid_single": 1
+        },
+        "severe": 2
+      },
+      "vision": {
+        "changes": 21,
+        "ci95": [
+          -0.02704689561431089,
+          0.045242816309750813
+        ],
+        "delta": 0.006592352484280123,
+        "gain": 10,
+        "hurt": 11,
+        "mean": {
+          "iou_paper_normalized": 0.6399415992246996,
+          "iou_raw": 0.34899162459078875,
+          "iou_scale_aligned": 0.5545541780046094,
+          "iou_translation_aligned": 0.4194196566445968,
+          "valid_single": 1
+        },
+        "severe": 1
+      }
+    },
+    "n": 60,
+    "pairs": "c5ce92d5b5d77cee726d4501b5f4c96dcc776ee8bfde2c19e961dd7415950ffd",
+    "passed": false,
+    "protocol": "af21a39a26c308f88d8fccefdb8a7ce58027248187d3c6424b11a26ccbc2d5e9",
+    "scorer": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+    "seal": "86d1cfe7fac3acfc7a5d26b7fb6557ba8e9b5bbb9da3f4ac551e5e1e09d546dc",
+    "timeouts": 0
+  }
+}

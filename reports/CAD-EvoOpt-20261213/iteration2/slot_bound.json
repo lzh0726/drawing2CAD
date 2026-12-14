@@ -1,0 +1,34 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/slot_bound/report.json",
+  "sha256": "6d3412d8e82b886a0ea5a0fa5e9685bc46472810f1facf907fdc07689b830fbc",
+  "data": {
+    "arms": {
+      "permuted": {
+        "can_exclude": false,
+        "changed": 2938,
+        "fraction": 0.38086595799844436,
+        "max_average_gain": 0.048382070287803065,
+        "mean_removed_if_changed": 0.1270317529612365
+      },
+      "predicted": {
+        "can_exclude": false,
+        "changed": 1357,
+        "fraction": 0.17591392273787917,
+        "max_average_gain": 0.012370732681433143,
+        "mean_removed_if_changed": 0.07032264694515494
+      },
+      "visible": {
+        "can_exclude": true,
+        "changed": 394,
+        "fraction": 0.05107596577651024,
+        "max_average_gain": 0.002373662612580051,
+        "mean_removed_if_changed": 0.046473181201630735
+      }
+    },
+    "n": 7714,
+    "scope": "Fixed-grid soft IoU only. Absence of cut counted zero. Does not bound OCCT.",
+    "script": "30cd78091074bc2f429818c0eaf33db806eddaef9da4107a6474268f59fb2ca2",
+    "source": "db52822674ca9cf5e8e0a709a90cc22574398467328b4c4f70062469929d5923",
+    "status": "completed"
+  }
+}

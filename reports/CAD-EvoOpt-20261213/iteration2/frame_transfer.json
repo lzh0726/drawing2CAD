@@ -1,0 +1,1211 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/frame_transfer/report.json",
+  "sha256": "cfa5ce3eb37100fc4a25ab802c46f083a8bf39eb8f5cb3d60bb5a2f6ee8d7c35",
+  "data": {
+    "groups": {
+      "original_generation": {
+        "full": {
+          "both": {
+            "iou_paper_normalized": {
+              "ci95": [
+                -0.0003542086941100563,
+                0.0048619803055986975
+              ],
+              "delta": 0.001556485012707843,
+              "gains": 3,
+              "large_losses": 0,
+              "losses": 1,
+              "n": 60,
+              "new": 0.6970831045525625,
+              "old": 0.6955266195398547,
+              "sum_losses": -0.012664501228463076
+            },
+            "iou_raw": {
+              "ci95": [
+                -0.010429115215131173,
+                0.04417393054492586
+              ],
+              "delta": 0.015378326102868444,
+              "gains": 9,
+              "large_losses": 3,
+              "losses": 6,
+              "n": 60,
+              "new": 0.4225412412727993,
+              "old": 0.40716291516993086,
+              "sum_losses": -0.836034718075876
+            },
+            "iou_scale_aligned": {
+              "ci95": [
+                -2.1279274638648835e-17,
+                2.3083377917454404e-12
+              ],
+              "delta": 7.698106041509333e-13,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 60,
+              "new": 0.601028439360114,
+              "old": 0.6010284393593442,
+              "sum_losses": 0
+            },
+            "iou_translation_aligned": {
+              "ci95": [
+                0.007629223454024818,
+                0.08386911960299179
+              ],
+              "delta": 0.04148955274257511,
+              "gains": 10,
+              "large_losses": 1,
+              "losses": 5,
+              "n": 60,
+              "new": 0.5272084073979115,
+              "old": 0.4857188546553363,
+              "sum_losses": -0.4256200298774725
+            },
+            "valid_single": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 60,
+              "new": 1,
+              "old": 1,
+              "sum_losses": 0
+            }
+          },
+          "center": {
+            "iou_paper_normalized": {
+              "ci95": [
+                -1.4405143744511406e-15,
+                9.732924892887535e-10
+              ],
+              "delta": 3.244307711369743e-10,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 60,
+              "new": 0.6955266198642853,
+              "old": 0.6955266195398547,
+              "sum_losses": 0
+            },
+            "iou_raw": {
+              "ci95": [
+                -0.020328520495563114,
+                0.003955649185352495
+              ],
+              "delta": -0.006498049937301683,
+              "gains": 6,
+              "large_losses": 2,
+              "losses": 6,
+              "n": 60,
+              "new": 0.4006648652326292,
+              "old": 0.40716291516993086,
+              "sum_losses": -0.6482884632790594
+            },
+            "iou_scale_aligned": {
+              "ci95": [
+                -2.346757047947771e-15,
+                5.4239020682208166e-15
+              ],
+              "delta": 1.052398908759263e-15,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 60,
+              "new": 0.6010284393593451,
+              "old": 0.6010284393593442,
+              "sum_losses": 0
+            },
+            "iou_translation_aligned": {
+              "ci95": [
+                -3.053113317719181e-17,
+                6.534125092845973e-18
+              ],
+              "delta": -8.500145032286355e-18,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 60,
+              "new": 0.4857188546553363,
+              "old": 0.4857188546553363,
+              "sum_losses": 0
+            },
+            "valid_single": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 60,
+              "new": 1,
+              "old": 1,
+              "sum_losses": 0
+            }
+          },
+          "length": {
+            "iou_paper_normalized": {
+              "ci95": [
+                -0.0003542064376144879,
+                0.004862000784434307
+              ],
+              "delta": 0.0015564954857438366,
+              "gains": 3,
+              "large_losses": 0,
+              "losses": 1,
+              "n": 60,
+              "new": 0.6970831150255986,
+              "old": 0.6955266195398547,
+              "sum_losses": -0.01266450122850643
+            },
+            "iou_raw": {
+              "ci95": [
+                -0.00991440581210117,
+                0.053312966896172105
+              ],
+              "delta": 0.01646261607019048,
+              "gains": 6,
+              "large_losses": 2,
+              "losses": 10,
+              "n": 60,
+              "new": 0.42362553124012137,
+              "old": 0.40716291516993086,
+              "sum_losses": -0.5605964173718668
+            },
+            "iou_scale_aligned": {
+              "ci95": [
+                9.52941429469926e-17,
+                2.3045871461180312e-12
+              ],
+              "delta": 7.683575997674552e-13,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 60,
+              "new": 0.6010284393601124,
+              "old": 0.6010284393593442,
+              "sum_losses": 0
+            },
+            "iou_translation_aligned": {
+              "ci95": [
+                0.0076292234540248196,
+                0.08386911960299175
+              ],
+              "delta": 0.04148955274257509,
+              "gains": 10,
+              "large_losses": 1,
+              "losses": 5,
+              "n": 60,
+              "new": 0.5272084073979115,
+              "old": 0.4857188546553363,
+              "sum_losses": -0.42562002987747255
+            },
+            "valid_single": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 60,
+              "new": 1,
+              "old": 1,
+              "sum_losses": 0
+            }
+          },
+          "same": {
+            "iou_paper_normalized": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 60,
+              "new": 0.6955266195398547,
+              "old": 0.6955266195398547,
+              "sum_losses": 0
+            },
+            "iou_raw": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 60,
+              "new": 0.40716291516993086,
+              "old": 0.40716291516993086,
+              "sum_losses": 0
+            },
+            "iou_scale_aligned": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 60,
+              "new": 0.6010284393593442,
+              "old": 0.6010284393593442,
+              "sum_losses": 0
+            },
+            "iou_translation_aligned": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 60,
+              "new": 0.4857188546553363,
+              "old": 0.4857188546553363,
+              "sum_losses": 0
+            },
+            "valid_single": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 60,
+              "new": 1,
+              "old": 1,
+              "sum_losses": 0
+            }
+          }
+        },
+        "max_scale_shift": 4.612377146884228e-11,
+        "n": 16,
+        "scale_changes_over_001": 0,
+        "status": {
+          "both": {
+            "validated": 16
+          },
+          "center": {
+            "validated": 16
+          },
+          "length": {
+            "validated": 16
+          }
+        },
+        "subset_vs_generation": {
+          "both": {
+            "iou_paper_normalized": {
+              "ci95": [
+                -0.0014196453463256407,
+                0.01746558454212839
+              ],
+              "delta": 0.005836818797654412,
+              "gains": 3,
+              "large_losses": 0,
+              "losses": 1,
+              "n": 16,
+              "new": 0.6131677083635139,
+              "old": 0.6073308895658593,
+              "sum_losses": -0.012664501228463076
+            },
+            "iou_raw": {
+              "ci95": [
+                -0.039864827444357105,
+                0.15635712007573865
+              ],
+              "delta": 0.05766872288575667,
+              "gains": 9,
+              "large_losses": 3,
+              "losses": 6,
+              "n": 16,
+              "new": 0.22110720670806938,
+              "old": 0.16343848382231274,
+              "sum_losses": -0.836034718075876
+            },
+            "iou_scale_aligned": {
+              "ci95": [
+                -6.245004513516506e-17,
+                8.656190868261415e-12
+              ],
+              "delta": 2.886789765566e-12,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 16,
+              "new": 0.6048330069692344,
+              "old": 0.6048330069663476,
+              "sum_losses": 0
+            },
+            "iou_translation_aligned": {
+              "ci95": [
+                0.03720675826204718,
+                0.2892152965249541
+              ],
+              "delta": 0.15558582278465666,
+              "gains": 10,
+              "large_losses": 1,
+              "losses": 5,
+              "n": 16,
+              "new": 0.3641331159360547,
+              "old": 0.20854729315139808,
+              "sum_losses": -0.4256200298774725
+            },
+            "valid_single": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 16,
+              "new": 1,
+              "old": 1,
+              "sum_losses": 0
+            }
+          },
+          "center": {
+            "iou_paper_normalized": {
+              "ci95": [
+                -5.398459457239824e-15,
+                3.6498431952962375e-9
+              ],
+              "delta": 1.2166153917636535e-9,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 16,
+              "new": 0.6073308907824747,
+              "old": 0.6073308895658593,
+              "sum_losses": 0
+            },
+            "iou_raw": {
+              "ci95": [
+                -0.07399553362420701,
+                0.015461043983367827
+              ],
+              "delta": -0.02436768726488131,
+              "gains": 6,
+              "large_losses": 2,
+              "losses": 6,
+              "n": 16,
+              "new": 0.1390707965574314,
+              "old": 0.16343848382231274,
+              "sum_losses": -0.6482884632790594
+            },
+            "iou_scale_aligned": {
+              "ci95": [
+                -8.949525148738147e-15,
+                2.0261656935582904e-14
+              ],
+              "delta": 3.946495907847236e-15,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 16,
+              "new": 0.6048330069663514,
+              "old": 0.6048330069663476,
+              "sum_losses": 0
+            },
+            "iou_translation_aligned": {
+              "ci95": [
+                -1.1449174941446927e-16,
+                2.3635607360183997e-17
+              ],
+              "delta": -3.187554387107383e-17,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 16,
+              "new": 0.20854729315139803,
+              "old": 0.20854729315139808,
+              "sum_losses": 0
+            },
+            "valid_single": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 16,
+              "new": 1,
+              "old": 1,
+              "sum_losses": 0
+            }
+          },
+          "length": {
+            "iou_paper_normalized": {
+              "ci95": [
+                -0.0014196103033786768,
+                0.01746562381601591
+              ],
+              "delta": 0.005836858071539388,
+              "gains": 3,
+              "large_losses": 0,
+              "losses": 1,
+              "n": 16,
+              "new": 0.6131677476373987,
+              "old": 0.6073308895658593,
+              "sum_losses": -0.01266450122850643
+            },
+            "iou_raw": {
+              "ci95": [
+                -0.03663896978603143,
+                0.19361482685990292
+              ],
+              "delta": 0.061734810263214285,
+              "gains": 6,
+              "large_losses": 2,
+              "losses": 10,
+              "n": 16,
+              "new": 0.22517329408552703,
+              "old": 0.16343848382231274,
+              "sum_losses": -0.5605964173718668
+            },
+            "iou_scale_aligned": {
+              "ci95": [
+                4.3368086899420177e-16,
+                8.641969171524488e-12
+              ],
+              "delta": 2.881340999127957e-12,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 16,
+              "new": 0.6048330069692289,
+              "old": 0.6048330069663476,
+              "sum_losses": 0
+            },
+            "iou_translation_aligned": {
+              "ci95": [
+                0.03720675826204719,
+                0.2892152965249539
+              ],
+              "delta": 0.1555858227846566,
+              "gains": 10,
+              "large_losses": 1,
+              "losses": 5,
+              "n": 16,
+              "new": 0.3641331159360547,
+              "old": 0.20854729315139808,
+              "sum_losses": -0.42562002987747255
+            },
+            "valid_single": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 16,
+              "new": 1,
+              "old": 1,
+              "sum_losses": 0
+            }
+          },
+          "same": {
+            "iou_paper_normalized": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 16,
+              "new": 0.6073308895658593,
+              "old": 0.6073308895658593,
+              "sum_losses": 0
+            },
+            "iou_raw": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 16,
+              "new": 0.16343848382231274,
+              "old": 0.16343848382231274,
+              "sum_losses": 0
+            },
+            "iou_scale_aligned": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 16,
+              "new": 0.6048330069663476,
+              "old": 0.6048330069663476,
+              "sum_losses": 0
+            },
+            "iou_translation_aligned": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 16,
+              "new": 0.20854729315139808,
+              "old": 0.20854729315139808,
+              "sum_losses": 0
+            },
+            "valid_single": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 16,
+              "new": 1,
+              "old": 1,
+              "sum_losses": 0
+            }
+          }
+        }
+      },
+      "retrieval_to_generation": {
+        "full": {
+          "both": {
+            "iou_paper_normalized": {
+              "ci95": [
+                -0.002551943737733982,
+                0.013676220379992386
+              ],
+              "delta": 0.0041659413758509236,
+              "gains": 3,
+              "large_losses": 0,
+              "losses": 2,
+              "n": 60,
+              "new": 0.6996925609157056,
+              "old": 0.6955266195398547,
+              "sum_losses": -0.10815798225305695
+            },
+            "iou_raw": {
+              "ci95": [
+                -0.005398594707391652,
+                0.004226336263662494
+              ],
+              "delta": -0.000585816078678623,
+              "gains": 2,
+              "large_losses": 0,
+              "losses": 3,
+              "n": 60,
+              "new": 0.4065770990912522,
+              "old": 0.40716291516993086,
+              "sum_losses": -0.170867953124608
+            },
+            "iou_scale_aligned": {
+              "ci95": [
+                -0.0008870107240944188,
+                0.02142758666803229
+              ],
+              "delta": 0.008390004271751959,
+              "gains": 3,
+              "large_losses": 0,
+              "losses": 2,
+              "n": 60,
+              "new": 0.6094184436310962,
+              "old": 0.6010284393593442,
+              "sum_losses": -0.04514259418054434
+            },
+            "iou_translation_aligned": {
+              "ci95": [
+                -0.003503223382808951,
+                0.004917492299928783
+              ],
+              "delta": 0.0007033243459346287,
+              "gains": 3,
+              "large_losses": 0,
+              "losses": 2,
+              "n": 60,
+              "new": 0.486422179001271,
+              "old": 0.4857188546553363,
+              "sum_losses": -0.1219088991049101
+            },
+            "valid_single": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 60,
+              "new": 1,
+              "old": 1,
+              "sum_losses": 0
+            }
+          },
+          "center": {
+            "iou_paper_normalized": {
+              "ci95": [
+                -0.00889682566413166,
+                0.01189369863818392
+              ],
+              "delta": 0.0011279921856742815,
+              "gains": 3,
+              "large_losses": 2,
+              "losses": 2,
+              "n": 60,
+              "new": 0.696654611725529,
+              "old": 0.6955266195398547,
+              "sum_losses": -0.29043493363360817
+            },
+            "iou_raw": {
+              "ci95": [
+                -0.06970090363066661,
+                0.0016565362855782324
+              ],
+              "delta": -0.02920987982004231,
+              "gains": 2,
+              "large_losses": 3,
+              "losses": 3,
+              "n": 60,
+              "new": 0.3779530353498886,
+              "old": 0.40716291516993086,
+              "sum_losses": -1.8662799503704603
+            },
+            "iou_scale_aligned": {
+              "ci95": [
+                -0.0008870107245951849,
+                0.021427586667531497
+              ],
+              "delta": 0.008390004271251163,
+              "gains": 3,
+              "large_losses": 0,
+              "losses": 2,
+              "n": 60,
+              "new": 0.6094184436305953,
+              "old": 0.6010284393593442,
+              "sum_losses": -0.04514259418054478
+            },
+            "iou_translation_aligned": {
+              "ci95": [
+                -0.06875348015301416,
+                0.0016565362855782213
+              ],
+              "delta": -0.028365586933372898,
+              "gains": 2,
+              "large_losses": 3,
+              "losses": 3,
+              "n": 60,
+              "new": 0.4573532677219634,
+              "old": 0.4857188546553363,
+              "sum_losses": -1.8106512324936839
+            },
+            "valid_single": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 60,
+              "new": 1,
+              "old": 1,
+              "sum_losses": 0
+            }
+          },
+          "length": {
+            "iou_paper_normalized": {
+              "ci95": [
+                -0.002551943737733982,
+                0.013676220379482573
+              ],
+              "delta": 0.004165941375341111,
+              "gains": 3,
+              "large_losses": 0,
+              "losses": 2,
+              "n": 60,
+              "new": 0.6996925609151958,
+              "old": 0.6955266195398547,
+              "sum_losses": -0.10815798225305695
+            },
+            "iou_raw": {
+              "ci95": [
+                -0.04511963946699527,
+                -0.0015121787124899699
+              ],
+              "delta": -0.020148783803364104,
+              "gains": 1,
+              "large_losses": 4,
+              "losses": 4,
+              "n": 60,
+              "new": 0.38701413136656676,
+              "old": 0.40716291516993086,
+              "sum_losses": -1.258623116769193
+            },
+            "iou_scale_aligned": {
+              "ci95": [
+                -0.0008870107246042869,
+                0.021427586667522477
+              ],
+              "delta": 0.008390004271242098,
+              "gains": 3,
+              "large_losses": 0,
+              "losses": 2,
+              "n": 60,
+              "new": 0.6094184436305863,
+              "old": 0.6010284393593442,
+              "sum_losses": -0.045142594180547224
+            },
+            "iou_translation_aligned": {
+              "ci95": [
+                -0.0035032233828095173,
+                0.004917492299927941
+              ],
+              "delta": 0.0007033243459343474,
+              "gains": 3,
+              "large_losses": 0,
+              "losses": 2,
+              "n": 60,
+              "new": 0.4864221790012707,
+              "old": 0.4857188546553363,
+              "sum_losses": -0.12190889910492708
+            },
+            "valid_single": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 60,
+              "new": 1,
+              "old": 1,
+              "sum_losses": 0
+            }
+          },
+          "same": {
+            "iou_paper_normalized": {
+              "ci95": [
+                -0.008896825663408192,
+                0.011893698638220113
+              ],
+              "delta": 0.001127992186397725,
+              "gains": 3,
+              "large_losses": 2,
+              "losses": 2,
+              "n": 60,
+              "new": 0.6966546117262524,
+              "old": 0.6955266195398547,
+              "sum_losses": -0.2904349336336063
+            },
+            "iou_raw": {
+              "ci95": [
+                -0.08136962908031603,
+                -0.005719486165509511
+              ],
+              "delta": -0.038306150336434065,
+              "gains": 1,
+              "large_losses": 4,
+              "losses": 4,
+              "n": 60,
+              "new": 0.36885676483349683,
+              "old": 0.40716291516993086,
+              "sum_losses": -2.348065108753391
+            },
+            "iou_scale_aligned": {
+              "ci95": [
+                -0.0008870107238717229,
+                0.021427586668254936
+              ],
+              "delta": 0.008390004271974607,
+              "gains": 3,
+              "large_losses": 0,
+              "losses": 2,
+              "n": 60,
+              "new": 0.6094184436313188,
+              "old": 0.6010284393593442,
+              "sum_losses": -0.045142594180542894
+            },
+            "iou_translation_aligned": {
+              "ci95": [
+                -0.06875348015301416,
+                0.0016565362855782213
+              ],
+              "delta": -0.028365586933372895,
+              "gains": 2,
+              "large_losses": 3,
+              "losses": 3,
+              "n": 60,
+              "new": 0.4573532677219634,
+              "old": 0.4857188546553363,
+              "sum_losses": -1.8106512324936839
+            },
+            "valid_single": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 60,
+              "new": 1,
+              "old": 1,
+              "sum_losses": 0
+            }
+          }
+        },
+        "max_scale_shift": 1.3357426276172646e-11,
+        "n": 5,
+        "scale_changes_over_001": 0,
+        "status": {
+          "both": {
+            "same": 1,
+            "validated": 4
+          },
+          "center": {
+            "same": 1,
+            "validated": 4
+          },
+          "length": {
+            "same": 1,
+            "validated": 4
+          }
+        },
+        "subset_vs_generation": {
+          "both": {
+            "iou_paper_normalized": {
+              "ci95": [
+                -5.342970510469058e-12,
+                0.08037639721200071
+              ],
+              "delta": 0.03645539027343838,
+              "gains": 2,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 5,
+              "new": 0.8439573705187003,
+              "old": 0.8075019802452619,
+              "sum_losses": 0
+            },
+            "iou_raw": {
+              "ci95": [
+                0.19568289601515618,
+                0.6754732293072466
+              ],
+              "delta": 0.4526440110930654,
+              "gains": 4,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 5,
+              "new": 0.7126167404154072,
+              "old": 0.25997272932234183,
+              "sum_losses": 0
+            },
+            "iou_scale_aligned": {
+              "ci95": [
+                -8.01474442368999e-12,
+                0
+              ],
+              "delta": -2.671773913220932e-12,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 5,
+              "new": 0.8070811930066123,
+              "old": 0.807081193009284,
+              "sum_losses": 0
+            },
+            "iou_translation_aligned": {
+              "ci95": [
+                0.07586914659877772,
+                0.6217847241046028
+              ],
+              "delta": 0.3488269353516903,
+              "gains": 4,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 5,
+              "new": 0.7107421953567148,
+              "old": 0.3619152600050244,
+              "sum_losses": 0
+            },
+            "valid_single": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 5,
+              "new": 1,
+              "old": 1,
+              "sum_losses": 0
+            }
+          },
+          "center": {
+            "iou_paper_normalized": {
+              "ci95": [
+                -2.604281235107919e-11,
+                -3.108624468950438e-16
+              ],
+              "delta": -8.681322327674933e-12,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 5,
+              "new": 0.8075019802365807,
+              "old": 0.8075019802452619,
+              "sum_losses": 0
+            },
+            "iou_raw": {
+              "ci95": [
+                0.0022109922886923926,
+                0.3113148828576546
+              ],
+              "delta": 0.1091552461967011,
+              "gains": 3,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 5,
+              "new": 0.369127975519043,
+              "old": 0.25997272932234183,
+              "sum_losses": 0
+            },
+            "iou_scale_aligned": {
+              "ci95": [
+                -2.604281235107919e-11,
+                -3.108624468950438e-16
+              ],
+              "delta": -8.681322327674933e-12,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 5,
+              "new": 0.8070811930006029,
+              "old": 0.807081193009284,
+              "sum_losses": 0
+            },
+            "iou_translation_aligned": {
+              "ci95": [
+                -6.661338147750939e-17,
+                0
+              ],
+              "delta": -2.2204460492503132e-17,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 5,
+              "new": 0.36191526000502433,
+              "old": 0.3619152600050244,
+              "sum_losses": 0
+            },
+            "valid_single": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 5,
+              "new": 1,
+              "old": 1,
+              "sum_losses": 0
+            }
+          },
+          "length": {
+            "iou_paper_normalized": {
+              "ci95": [
+                -1.7578472011336997e-11,
+                0.08037639721200071
+              ],
+              "delta": 0.03645539026732063,
+              "gains": 2,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 5,
+              "new": 0.8439573705125827,
+              "old": 0.8075019802452619,
+              "sum_losses": 0
+            },
+            "iou_raw": {
+              "ci95": [
+                0.03617941489905474,
+                0.43518605839400537
+              ],
+              "delta": 0.2178883983968396,
+              "gains": 3,
+              "large_losses": 0,
+              "losses": 1,
+              "n": 5,
+              "new": 0.4778611277191815,
+              "old": 0.25997272932234183,
+              "sum_losses": -0.0109226420592759
+            },
+            "iou_scale_aligned": {
+              "ci95": [
+                -2.6368240924057318e-11,
+                -3.3306690738754696e-16
+              ],
+              "delta": -8.790101979627707e-12,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 5,
+              "new": 0.807081193000494,
+              "old": 0.807081193009284,
+              "sum_losses": 0
+            },
+            "iou_translation_aligned": {
+              "ci95": [
+                0.07586914659877776,
+                0.6217847241045961
+              ],
+              "delta": 0.34882693535168696,
+              "gains": 4,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 5,
+              "new": 0.7107421953567113,
+              "old": 0.3619152600050244,
+              "sum_losses": 0
+            },
+            "valid_single": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 5,
+              "new": 1,
+              "old": 1,
+              "sum_losses": 0
+            }
+          },
+          "same": {
+            "iou_paper_normalized": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 5,
+              "new": 0.8075019802452619,
+              "old": 0.8075019802452619,
+              "sum_losses": 0
+            },
+            "iou_raw": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 5,
+              "new": 0.25997272932234183,
+              "old": 0.25997272932234183,
+              "sum_losses": 0
+            },
+            "iou_scale_aligned": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 5,
+              "new": 0.807081193009284,
+              "old": 0.807081193009284,
+              "sum_losses": 0
+            },
+            "iou_translation_aligned": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 5,
+              "new": 0.3619152600050244,
+              "old": 0.3619152600050244,
+              "sum_losses": 0
+            },
+            "valid_single": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 5,
+              "new": 1,
+              "old": 1,
+              "sum_losses": 0
+            }
+          }
+        }
+      }
+    },
+    "n": 60,
+    "pairs": "df243c0d9be80e9c6c68c80e574c4d6739b82b7a429aa337c95da3da073c032a",
+    "passed": false,
+    "protocol": "9f6b49bc567641fa1db1c1dc4f816fe533b0366b1fc82ab5aa6b05371c2e954d",
+    "scoring": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+    "seal": "986d1241b18d2399afba53cc29c0f425f52bb3080d8aae0cf87e832969db8f40",
+    "status": "completed",
+    "timeouts": 0
+  }
+}

@@ -1,0 +1,2790 @@
+{
+  "status": "completed",
+  "gate_passed": false,
+  "protocol_sha256": "a58efc478c1067921607f4bbbacddaed444584e198832c78484e11c0a31c08c9",
+  "weights": [
+    0.1,
+    0.3,
+    0.5,
+    0.1
+  ],
+  "weight_keys": [
+    "sil",
+    "aspect",
+    "edge",
+    "shade"
+  ],
+  "candidate_rows": 1049,
+  "distinct_cases": 260,
+  "partitions": {
+    "calibration": {
+      "total": 120,
+      "eligible": 120,
+      "eligible_ids": [
+        "67a619a3-fea6-5ec3-ce93-f2d86407e9ed",
+        "9a5a44bf-a816-cd7f-17fe-75d4466661dd",
+        "12bb0767-92c4-491b-328a-634774a9cc85",
+        "29a9265e-b672-6358-e4f8-16663aa9d045",
+        "d12dbece-2ae6-8dc7-6ed4-80ff0e98f271",
+        "e8726220-5671-3005-5350-0589ca5e1632",
+        "8b2b9f0d-863f-4be5-01f0-d5ddb6055d53",
+        "1c91a3c6-0025-eb42-4baf-085dfa2e5fd2",
+        "8bb8c57c-e7b5-6633-127c-225a94c3a70d",
+        "777d8e36-3767-dae3-ffce-cb32770fa431",
+        "333e744c-eaa1-146d-c68b-4968810cc08e",
+        "5ad6e2ee-bb02-d3ef-7b30-96608ad8f540",
+        "d64964c3-0faf-07f9-b817-f9aebcddcf75",
+        "df5e9c76-e0a6-6cc9-d12a-e6661c85e823",
+        "66314eb7-422a-3d88-ed83-935f8053b159",
+        "1c6cb254-e7a8-daa6-8a0f-755038b16905",
+        "64fa6723-69c7-755f-8e3a-ddc4ab7432ff",
+        "2f22140b-c38f-5672-5a42-5df57c813eb6",
+        "d2d85940-d0de-a27a-70cf-2196bdb5baba",
+        "861f4627-a9f9-5941-193a-d5f59d3feab5",
+        "71935f93-2a88-a5ab-a920-cd2626d68fe9",
+        "80e33c9a-c76e-2ee7-cd90-7d5b44083dd1",
+        "ba40195e-c2ba-3c7c-1004-701ecba04fd4",
+        "ef53bf4c-fad2-3277-60a5-d69f1125c646",
+        "5e128fb7-3dba-9908-0fa2-24260c9b2199",
+        "571bb32a-e3c2-12e7-31cf-102c111d6e77",
+        "257ca749-6804-bf96-1648-5711ac2dfddd",
+        "3ac678bb-65b0-998f-eb38-7d8fa8692fa9",
+        "e5933574-8762-3a6b-a920-9b5488cad5d4",
+        "795a7085-45cc-d40d-3db2-213a7e9e9b60",
+        "fa17ca58-6fe0-acd5-14db-02e67d635bc5",
+        "9c6b47d5-c972-1d84-2a0a-ecafef9417f8",
+        "5e8183ba-bb17-432a-7c06-bf1de73ef3f3",
+        "a4c5ce8f-7986-7ad7-a514-16a3572ae104",
+        "df65eede-d83c-980f-7433-216a1ab49953",
+        "07f7d504-986c-5fe8-1855-fe47a48f2a6c",
+        "38cf5490-70ab-c169-101a-e8907025eac6",
+        "e1d0e77b-db76-195c-5108-dfc6e549e20f",
+        "db0aa427-71d6-46dc-4e0e-1162eaa39964",
+        "576c1824-a085-87f8-3c71-112344283a7a",
+        "6e2e7dfe-b552-22c7-bc01-1479685ec172",
+        "e2009bf7-082a-ad48-1b1a-766f390060c0",
+        "ae87d528-4446-e99e-eea7-68c643d8d32d",
+        "82781b60-5543-3296-8570-d5258d68ce20",
+        "f6cee398-6473-788f-004b-627bec5eeb22",
+        "6c61273d-1058-fab7-ce06-b6e58783488c",
+        "96c4b713-2ecc-93a4-904d-b7156666e4b2",
+        "3feb451b-4a42-a656-8d24-530f7a862db1",
+        "e8641649-374d-e860-18d3-dc9d38988a53",
+        "f3d45150-7c49-63fd-cdc1-37e0c749f170",
+        "72b66386-3e39-fc4a-e7e0-cceaeca10917",
+        "945926d7-9c04-26c3-1174-42a287c88962",
+        "a4f279a9-5184-d536-c954-ed78093e883f",
+        "d2243686-37d0-9195-71b1-26fcc78f85b9",
+        "ae381ca1-4dc8-789a-87f6-d56bfb2a3a6c",
+        "86127be4-4321-dbe2-3ef7-ad068510d386",
+        "33a1cf9a-89e5-b804-dd20-97ccd331ce27",
+        "b0cf10cd-5c03-a76d-9eea-74d8073cca22",
+        "2be6c79a-9c0f-8931-164a-f4173a7820cf",
+        "20cdeae3-c6e3-cbe3-30b9-8086615056af",
+        "da86a068-11e7-6d47-9767-d0802d4e7c5e",
+        "bb249ccc-de97-0a6c-072e-c755153aa63b",
+        "394adbe5-c526-876a-18d2-bfc6f3c50285",
+        "6d2c1695-3b48-1240-4669-ccf5585b0b12",
+        "6501da02-f2d4-9bde-74fc-abdad570c679",
+        "1a025c8b-c111-cb3d-0b3d-d1ec06a23412",
+        "5665e6f6-b5d9-6ab1-3894-f065a7945fe8",
+        "c8f8f508-b5e3-8716-58a9-32632789b17b",
+        "5e76b283-a49c-3096-631f-2642267148ef",
+        "1d1bad53-ed62-c578-cd7e-d14aa8d543a6",
+        "aec26c02-cd8e-10b5-1570-c9950a65c493",
+        "2dd94064-a426-ddaa-b024-3ce5acf8d692",
+        "04d0056a-8a21-9423-b9cb-46dc41f0fa17",
+        "31d1c5ab-0272-58e8-0e17-fb2fdfbcc439",
+        "57b77bc8-043d-58d3-6d28-e6db95943ad1",
+        "f8144b4f-d787-04cd-e44e-6cd0bb29db52",
+        "41127214-3ef4-4cce-613d-66ee85ffb615",
+        "5efbf300-858b-32d0-07e9-e744ebbb43d4",
+        "ad444e78-eea4-3f64-406e-65e9147096e5",
+        "bd8c480e-b959-00a3-2286-7c8e71bf1f10",
+        "df31f4f7-a4c0-62f0-64fc-e8dcc4c83a28",
+        "16da1f21-2a72-ca35-1e76-78ce92f9624c",
+        "3ee18aa7-6071-6d6e-b5b4-d48f694dacf3",
+        "a35ff706-370d-4022-92d3-344347620a9b",
+        "5a824e48-3b44-92e2-b501-0da89449ea61",
+        "f41ed2de-f078-e61e-0594-bf9c6f68a941",
+        "53270af4-dc2d-cc58-662e-8162f7e53250",
+        "b36756d2-64c3-6322-2576-375ce23120a0",
+        "7b4d5a95-9367-b77f-3860-8dd61806cc41",
+        "8e21d72d-9415-3c40-286d-9faae5516d39",
+        "db7de832-5eb4-d832-b3ae-89069bd474e1",
+        "440bc80b-5e5c-48e4-1ee7-66ed3d01ffa6",
+        "34b20e02-130a-8c20-3781-88173c88d57d",
+        "5af2b192-a227-b995-252d-5a780a3706d0",
+        "4f6b5b1d-d52a-1b7b-65f7-c8fec27bd053",
+        "523dc50d-bea6-97e7-e648-83f5f2f64e3c",
+        "0cd5a9e4-56c7-a30c-6c78-0a923e753279",
+        "f234e8e2-7070-7643-4c24-028d5651a69d",
+        "ae56879d-e58c-2236-8c44-e6455e7e2085",
+        "f3c7c7f6-45f8-8b3f-0631-9756192f7b7e",
+        "9ccc3574-5c48-bb3e-4b60-1b98fc4ef99f",
+        "72d34cd0-e136-8e6b-b492-ff9b31b24d0c",
+        "b4b9db09-0826-443a-6d62-1e83cd15388a",
+        "2a4214cc-08e5-e5d0-d556-a936d7ab5c58",
+        "de02c136-a07f-1be3-f45f-60c0c0ba1038",
+        "9efe8243-4aac-404f-c2fe-dc40f77d1d75",
+        "cc380eb6-1408-4542-a066-55597b67705b",
+        "9d16ce83-742e-1138-2f2c-e391849c29cc",
+        "262cac5a-2b9e-534c-71a0-280f1fb09d36",
+        "015842ca-81bc-c1fc-229d-6029266e5eb2",
+        "6d55a641-0bd3-1917-706b-c19d4272600d",
+        "180786a0-f0ed-094e-21b6-9d9290706557",
+        "2df20bdc-04bd-ebd6-f969-66b271fb5736",
+        "eaf1019f-92b7-0fab-f339-84c9c67ba93b",
+        "1d48745c-5978-0ec3-164a-0623e827d6cb",
+        "a5ac0aaa-40ba-96b3-c909-30b6c6927b4b",
+        "92e5b617-1d50-f91d-b218-9f8186f7899d",
+        "bd5914d5-1922-4b64-8d5c-5471c66c82da",
+        "206e39d2-8dfa-a109-e7d7-2be974b3b520",
+        "0a563a7d-890b-791c-9d88-f8c48b8ac1aa"
+      ],
+      "excluded_single_or_tied_truth": 0,
+      "metrics": {
+        "vista": {
+          "top1": 0.5916666666666667,
+          "mean_case_spearman": 0.4126897103870785,
+          "selected_mean_iou": 0.551947290639222
+        },
+        "gen014_silhouette": {
+          "top1": 0.5,
+          "mean_case_spearman": 0.3314843496374183,
+          "selected_mean_iou": 0.547503819690581
+        },
+        "prior_three_signal": {
+          "top1": 0.5333333333333333,
+          "mean_case_spearman": 0.4062621832358673,
+          "selected_mean_iou": 0.5523584453363651
+        }
+      },
+      "delta_vista_minus_silhouette": {
+        "top1": 0.09166666666666666,
+        "mean_case_spearman": 0.08120536074966055,
+        "selected_mean_iou": 0.004443470948641066
+      },
+      "paired_bootstrap_95": {
+        "top1": [
+          -0.025,
+          0.20833333333333334
+        ],
+        "mean_case_spearman": [
+          -0.04029946561998838,
+          0.2053040985310669
+        ],
+        "selected_mean_iou": [
+          -0.007300343763368095,
+          0.016561968779270395
+        ]
+      },
+      "all_case_selected_iou": {
+        "vista": 0.551947290639222,
+        "silhouette_rank": 0.547503819690581,
+        "three_signal": 0.5523584453363651,
+        "production_gen014_actual_final": 0.5173792866667017,
+        "same_pool_oracle": 0.5865509922494486
+      },
+      "all_case_details": [
+        {
+          "id": "67a619a3-fea6-5ec3-ce93-f2d86407e9ed",
+          "count": 3,
+          "oracle": 0.5756512517194793,
+          "production": 0.5756512517194793,
+          "selected_iou": 0.23055022299650074,
+          "legacy_rank_iou": 0.23055022299650074,
+          "three_signal_iou": 0.22653287610369674
+        },
+        {
+          "id": "9a5a44bf-a816-cd7f-17fe-75d4466661dd",
+          "count": 3,
+          "oracle": 0.9400167138227584,
+          "production": 0.7836989073249709,
+          "selected_iou": 0.9400167138227584,
+          "legacy_rank_iou": 0.9400167138227584,
+          "three_signal_iou": 0.9400167138227584
+        },
+        {
+          "id": "12bb0767-92c4-491b-328a-634774a9cc85",
+          "count": 5,
+          "oracle": 0.7383625272497409,
+          "production": 0.6542566636875502,
+          "selected_iou": 0.7383625272497409,
+          "legacy_rank_iou": 0.7283796312944479,
+          "three_signal_iou": 0.7383625272497409
+        },
+        {
+          "id": "29a9265e-b672-6358-e4f8-16663aa9d045",
+          "count": 5,
+          "oracle": 0.3547165429661165,
+          "production": 0.12641838796211616,
+          "selected_iou": 0.3547165429661165,
+          "legacy_rank_iou": 0.2925753170503282,
+          "three_signal_iou": 0.2925753170503282
+        },
+        {
+          "id": "d12dbece-2ae6-8dc7-6ed4-80ff0e98f271",
+          "count": 2,
+          "oracle": 0.6262545751664549,
+          "production": 0.6262545751664549,
+          "selected_iou": 0.6262545751664549,
+          "legacy_rank_iou": 0.6262545751664549,
+          "three_signal_iou": 0.6262545751664549
+        },
+        {
+          "id": "e8726220-5671-3005-5350-0589ca5e1632",
+          "count": 5,
+          "oracle": 0.8390731548461721,
+          "production": 0.8390731548461721,
+          "selected_iou": 0.8390731548461721,
+          "legacy_rank_iou": 0.8390731548461721,
+          "three_signal_iou": 0.8390731548461721
+        },
+        {
+          "id": "8b2b9f0d-863f-4be5-01f0-d5ddb6055d53",
+          "count": 3,
+          "oracle": 0.16059552167365698,
+          "production": 0.16059552167365698,
+          "selected_iou": 0.16059552167365698,
+          "legacy_rank_iou": 0.16059552167365698,
+          "three_signal_iou": 0.16059552167365698
+        },
+        {
+          "id": "1c91a3c6-0025-eb42-4baf-085dfa2e5fd2",
+          "count": 3,
+          "oracle": 0.43933724788837075,
+          "production": 0.25554208114118226,
+          "selected_iou": 0.43933724788837075,
+          "legacy_rank_iou": 0.43933724788837075,
+          "three_signal_iou": 0.43933724788837075
+        },
+        {
+          "id": "8bb8c57c-e7b5-6633-127c-225a94c3a70d",
+          "count": 5,
+          "oracle": 0.8149660488677507,
+          "production": 0.5063422381197188,
+          "selected_iou": 0.40879875609872024,
+          "legacy_rank_iou": 0.5063422381197188,
+          "three_signal_iou": 0.5063422381197188
+        },
+        {
+          "id": "777d8e36-3767-dae3-ffce-cb32770fa431",
+          "count": 4,
+          "oracle": 0.21482150019044544,
+          "production": 0.13983112426123886,
+          "selected_iou": 0.13983112426123886,
+          "legacy_rank_iou": 0.1941418712241476,
+          "three_signal_iou": 0.1941418712241476
+        },
+        {
+          "id": "333e744c-eaa1-146d-c68b-4968810cc08e",
+          "count": 4,
+          "oracle": 0.4350110224659512,
+          "production": 0.38595048191203163,
+          "selected_iou": 0.4350110224659512,
+          "legacy_rank_iou": 0.38595048191203163,
+          "three_signal_iou": 0.38595048191203163
+        },
+        {
+          "id": "5ad6e2ee-bb02-d3ef-7b30-96608ad8f540",
+          "count": 5,
+          "oracle": 0.6951855767638644,
+          "production": 0.6951855767638644,
+          "selected_iou": 0.6951855767638644,
+          "legacy_rank_iou": 0.5107821691305295,
+          "three_signal_iou": 0.5107821691305295
+        },
+        {
+          "id": "d64964c3-0faf-07f9-b817-f9aebcddcf75",
+          "count": 5,
+          "oracle": 0.21801089741079818,
+          "production": 0.2112187147634391,
+          "selected_iou": 0.21801089741079818,
+          "legacy_rank_iou": 0.21801089741079818,
+          "three_signal_iou": 0.21801089741079818
+        },
+        {
+          "id": "df5e9c76-e0a6-6cc9-d12a-e6661c85e823",
+          "count": 4,
+          "oracle": 0.9734470180466603,
+          "production": 0.7808934177296767,
+          "selected_iou": 0.9734470180466603,
+          "legacy_rank_iou": 0.8338650107950909,
+          "three_signal_iou": 0.9734470180466603
+        },
+        {
+          "id": "66314eb7-422a-3d88-ed83-935f8053b159",
+          "count": 3,
+          "oracle": 0.9967484400407116,
+          "production": 0.9967484400407116,
+          "selected_iou": 0.9967484400407116,
+          "legacy_rank_iou": 0.9967484400407116,
+          "three_signal_iou": 0.9967484400407116
+        },
+        {
+          "id": "1c6cb254-e7a8-daa6-8a0f-755038b16905",
+          "count": 4,
+          "oracle": 0.8471457996427896,
+          "production": 0.8471457996427896,
+          "selected_iou": 0.8471457996427896,
+          "legacy_rank_iou": 0.8471457996427896,
+          "three_signal_iou": 0.8471457996427896
+        },
+        {
+          "id": "64fa6723-69c7-755f-8e3a-ddc4ab7432ff",
+          "count": 5,
+          "oracle": 0.872745672957374,
+          "production": 0.872745672957374,
+          "selected_iou": 0.872745672957374,
+          "legacy_rank_iou": 0.8596415892068987,
+          "three_signal_iou": 0.8596415892068987
+        },
+        {
+          "id": "2f22140b-c38f-5672-5a42-5df57c813eb6",
+          "count": 5,
+          "oracle": 0.8951810965267665,
+          "production": 0.8860579971775331,
+          "selected_iou": 0.8860579971775331,
+          "legacy_rank_iou": 0.8860579971775331,
+          "three_signal_iou": 0.8860579971775331
+        },
+        {
+          "id": "d2d85940-d0de-a27a-70cf-2196bdb5baba",
+          "count": 3,
+          "oracle": 0.192222071504331,
+          "production": 0.192222071504331,
+          "selected_iou": 0.192222071504331,
+          "legacy_rank_iou": 0.1531681828536692,
+          "three_signal_iou": 0.192222071504331
+        },
+        {
+          "id": "861f4627-a9f9-5941-193a-d5f59d3feab5",
+          "count": 2,
+          "oracle": 0.8174912151296152,
+          "production": 0.8174912151296152,
+          "selected_iou": 0.8174912151296152,
+          "legacy_rank_iou": 0.8174912151296152,
+          "three_signal_iou": 0.8174912151296152
+        },
+        {
+          "id": "71935f93-2a88-a5ab-a920-cd2626d68fe9",
+          "count": 5,
+          "oracle": 0.16296190695074475,
+          "production": 0.16250249778841105,
+          "selected_iou": 0.16296190695074475,
+          "legacy_rank_iou": 0.16296190695074475,
+          "three_signal_iou": 0.16296190695074475
+        },
+        {
+          "id": "80e33c9a-c76e-2ee7-cd90-7d5b44083dd1",
+          "count": 3,
+          "oracle": 0.7823554595904495,
+          "production": 0.7823554595904495,
+          "selected_iou": 0.7792898505626688,
+          "legacy_rank_iou": 0.7823554595904495,
+          "three_signal_iou": 0.7792898505626688
+        },
+        {
+          "id": "ba40195e-c2ba-3c7c-1004-701ecba04fd4",
+          "count": 5,
+          "oracle": 0.35679354282345643,
+          "production": 0.28583552467366136,
+          "selected_iou": 0.35679354282345643,
+          "legacy_rank_iou": 0.28455644868925517,
+          "three_signal_iou": 0.35679354282345643
+        },
+        {
+          "id": "ef53bf4c-fad2-3277-60a5-d69f1125c646",
+          "count": 4,
+          "oracle": 0.2511702317737196,
+          "production": 0.23445429931630538,
+          "selected_iou": 0.22681337601081797,
+          "legacy_rank_iou": 0.2511702317737196,
+          "three_signal_iou": 0.22681337601081797
+        },
+        {
+          "id": "5e128fb7-3dba-9908-0fa2-24260c9b2199",
+          "count": 4,
+          "oracle": 0.6098055447067269,
+          "production": 0.6098055447067269,
+          "selected_iou": 0.6098055447067269,
+          "legacy_rank_iou": 0.6098055447067269,
+          "three_signal_iou": 0.6098055447067269
+        },
+        {
+          "id": "571bb32a-e3c2-12e7-31cf-102c111d6e77",
+          "count": 2,
+          "oracle": 0.81774865213356,
+          "production": 0.81774865213356,
+          "selected_iou": 0.81774865213356,
+          "legacy_rank_iou": 0.81774865213356,
+          "three_signal_iou": 0.81774865213356
+        },
+        {
+          "id": "257ca749-6804-bf96-1648-5711ac2dfddd",
+          "count": 4,
+          "oracle": 0.5743943484175978,
+          "production": 0.32858324678278233,
+          "selected_iou": 0.5743943484175978,
+          "legacy_rank_iou": 0.5743943484175978,
+          "three_signal_iou": 0.5743943484175978
+        },
+        {
+          "id": "3ac678bb-65b0-998f-eb38-7d8fa8692fa9",
+          "count": 5,
+          "oracle": 0.7147533939050994,
+          "production": 0.45893329692864515,
+          "selected_iou": 0.7059765477453729,
+          "legacy_rank_iou": 0.7147533939050994,
+          "three_signal_iou": 0.7059765477453729
+        },
+        {
+          "id": "e5933574-8762-3a6b-a920-9b5488cad5d4",
+          "count": 3,
+          "oracle": 0.2724478390461997,
+          "production": 0.1176956494314277,
+          "selected_iou": 0.1176956494314277,
+          "legacy_rank_iou": 0.1176956494314277,
+          "three_signal_iou": 0.1176956494314277
+        },
+        {
+          "id": "795a7085-45cc-d40d-3db2-213a7e9e9b60",
+          "count": 2,
+          "oracle": 0.4947855889924725,
+          "production": 0.42873390480375967,
+          "selected_iou": 0.4947855889924725,
+          "legacy_rank_iou": 0.4947855889924725,
+          "three_signal_iou": 0.4947855889924725
+        },
+        {
+          "id": "fa17ca58-6fe0-acd5-14db-02e67d635bc5",
+          "count": 7,
+          "oracle": 0.7974834477931277,
+          "production": 0.5796323961321537,
+          "selected_iou": 0.7974834477931277,
+          "legacy_rank_iou": 0.7917913820683661,
+          "three_signal_iou": 0.7974834477931277
+        },
+        {
+          "id": "9c6b47d5-c972-1d84-2a0a-ecafef9417f8",
+          "count": 2,
+          "oracle": 0.42644806032776195,
+          "production": 0.42644806032776195,
+          "selected_iou": 0.42644806032776195,
+          "legacy_rank_iou": 0.42644806032776195,
+          "three_signal_iou": 0.42644806032776195
+        },
+        {
+          "id": "5e8183ba-bb17-432a-7c06-bf1de73ef3f3",
+          "count": 4,
+          "oracle": 0.1290862797588336,
+          "production": 0.09149125101747015,
+          "selected_iou": 0.1290862797588336,
+          "legacy_rank_iou": 0.1290862797588336,
+          "three_signal_iou": 0.1290862797588336
+        },
+        {
+          "id": "a4c5ce8f-7986-7ad7-a514-16a3572ae104",
+          "count": 4,
+          "oracle": 0.550414488986294,
+          "production": 0.547379307884963,
+          "selected_iou": 0.550414488986294,
+          "legacy_rank_iou": 0.550414488986294,
+          "three_signal_iou": 0.5288478946256938
+        },
+        {
+          "id": "df65eede-d83c-980f-7433-216a1ab49953",
+          "count": 5,
+          "oracle": 0.1837543537470438,
+          "production": 0.18280598332162437,
+          "selected_iou": 0.18357954486531913,
+          "legacy_rank_iou": 0.1837543537470438,
+          "three_signal_iou": 0.1837543537470438
+        },
+        {
+          "id": "07f7d504-986c-5fe8-1855-fe47a48f2a6c",
+          "count": 3,
+          "oracle": 0.6759628733636984,
+          "production": 0.3177164238945637,
+          "selected_iou": 0.6759628733636984,
+          "legacy_rank_iou": 0.6759628733636984,
+          "three_signal_iou": 0.6759628733636984
+        },
+        {
+          "id": "38cf5490-70ab-c169-101a-e8907025eac6",
+          "count": 5,
+          "oracle": 0.5516361842388326,
+          "production": 0.5469965885417066,
+          "selected_iou": 0.5516361842388326,
+          "legacy_rank_iou": 0.46482691234072426,
+          "three_signal_iou": 0.46482691234072426
+        },
+        {
+          "id": "e1d0e77b-db76-195c-5108-dfc6e549e20f",
+          "count": 4,
+          "oracle": 0.2807610060424274,
+          "production": 0.16624416802029968,
+          "selected_iou": 0.16624416802029968,
+          "legacy_rank_iou": 0.2807610060424274,
+          "three_signal_iou": 0.2807610060424274
+        },
+        {
+          "id": "db0aa427-71d6-46dc-4e0e-1162eaa39964",
+          "count": 5,
+          "oracle": 0.46050576333487164,
+          "production": 0.431597764477253,
+          "selected_iou": 0.431597764477253,
+          "legacy_rank_iou": 0.46050576333487164,
+          "three_signal_iou": 0.431597764477253
+        },
+        {
+          "id": "576c1824-a085-87f8-3c71-112344283a7a",
+          "count": 5,
+          "oracle": 0.5117337196034516,
+          "production": 0.5117337196034516,
+          "selected_iou": 0.45447719695506117,
+          "legacy_rank_iou": 0.45447719695506117,
+          "three_signal_iou": 0.45447719695506117
+        },
+        {
+          "id": "6e2e7dfe-b552-22c7-bc01-1479685ec172",
+          "count": 3,
+          "oracle": 0.5314783529862149,
+          "production": 0.5314783529862149,
+          "selected_iou": 0.459730866693672,
+          "legacy_rank_iou": 0.459730866693672,
+          "three_signal_iou": 0.459730866693672
+        },
+        {
+          "id": "e2009bf7-082a-ad48-1b1a-766f390060c0",
+          "count": 3,
+          "oracle": 0.9235394314292514,
+          "production": 0.9235394314292514,
+          "selected_iou": 0.9235394314292514,
+          "legacy_rank_iou": 0.7254762479888337,
+          "three_signal_iou": 0.7195690478114954
+        },
+        {
+          "id": "ae87d528-4446-e99e-eea7-68c643d8d32d",
+          "count": 5,
+          "oracle": 0.5616388219674654,
+          "production": 0.5616388219674654,
+          "selected_iou": 0.47785023474765703,
+          "legacy_rank_iou": 0.47785023474765703,
+          "three_signal_iou": 0.49139574300427474
+        },
+        {
+          "id": "82781b60-5543-3296-8570-d5258d68ce20",
+          "count": 4,
+          "oracle": 0.5405923274057555,
+          "production": 0.40044840663192044,
+          "selected_iou": 0.5405923274057555,
+          "legacy_rank_iou": 0.5405923274057555,
+          "three_signal_iou": 0.5405923274057555
+        },
+        {
+          "id": "f6cee398-6473-788f-004b-627bec5eeb22",
+          "count": 4,
+          "oracle": 0.6216778141569198,
+          "production": 0.5419255276362916,
+          "selected_iou": 0.557095446981898,
+          "legacy_rank_iou": 0.557095446981898,
+          "three_signal_iou": 0.557095446981898
+        },
+        {
+          "id": "6c61273d-1058-fab7-ce06-b6e58783488c",
+          "count": 4,
+          "oracle": 0.26848822709050435,
+          "production": 0.1829090683397529,
+          "selected_iou": 0.26848822709050435,
+          "legacy_rank_iou": 0.26691191758602156,
+          "three_signal_iou": 0.26691191758602156
+        },
+        {
+          "id": "96c4b713-2ecc-93a4-904d-b7156666e4b2",
+          "count": 3,
+          "oracle": 0.09696992623205175,
+          "production": 0.07848702170885,
+          "selected_iou": 0.06602519962151389,
+          "legacy_rank_iou": 0.06602519962151389,
+          "three_signal_iou": 0.06602519962151389
+        },
+        {
+          "id": "3feb451b-4a42-a656-8d24-530f7a862db1",
+          "count": 4,
+          "oracle": 0.7487338916986623,
+          "production": 0.7487338916986623,
+          "selected_iou": 0.7487338916986623,
+          "legacy_rank_iou": 0.7073718601529148,
+          "three_signal_iou": 0.7487338916986623
+        },
+        {
+          "id": "e8641649-374d-e860-18d3-dc9d38988a53",
+          "count": 2,
+          "oracle": 0.4544195085358706,
+          "production": 0.4544195085358706,
+          "selected_iou": 0.4544195085358706,
+          "legacy_rank_iou": 0.4540816178133483,
+          "three_signal_iou": 0.4540816178133483
+        },
+        {
+          "id": "f3d45150-7c49-63fd-cdc1-37e0c749f170",
+          "count": 3,
+          "oracle": 0.6889288572214453,
+          "production": 0.6889288572214453,
+          "selected_iou": 0.6444953735945007,
+          "legacy_rank_iou": 0.6889288572214453,
+          "three_signal_iou": 0.6889288572214453
+        },
+        {
+          "id": "72b66386-3e39-fc4a-e7e0-cceaeca10917",
+          "count": 4,
+          "oracle": 0.858720710407789,
+          "production": 0.852480840525096,
+          "selected_iou": 0.858720710407789,
+          "legacy_rank_iou": 0.858720710407789,
+          "three_signal_iou": 0.858720710407789
+        },
+        {
+          "id": "945926d7-9c04-26c3-1174-42a287c88962",
+          "count": 4,
+          "oracle": 0.7142088559787103,
+          "production": 0.6170568164867655,
+          "selected_iou": 0.5963727030731104,
+          "legacy_rank_iou": 0.5963727030731104,
+          "three_signal_iou": 0.5963727030731104
+        },
+        {
+          "id": "a4f279a9-5184-d536-c954-ed78093e883f",
+          "count": 5,
+          "oracle": 0.8979012194355716,
+          "production": 0.8975917731514755,
+          "selected_iou": 0.8979012194355716,
+          "legacy_rank_iou": 0.8979012194355716,
+          "three_signal_iou": 0.8979012194355716
+        },
+        {
+          "id": "d2243686-37d0-9195-71b1-26fcc78f85b9",
+          "count": 4,
+          "oracle": 0.25037295220801015,
+          "production": 0.25037295220801015,
+          "selected_iou": 0.25037295220801015,
+          "legacy_rank_iou": 0.10048251981239213,
+          "three_signal_iou": 0.25037295220801015
+        },
+        {
+          "id": "ae381ca1-4dc8-789a-87f6-d56bfb2a3a6c",
+          "count": 3,
+          "oracle": 0.7151408594251866,
+          "production": 0.7151408594251866,
+          "selected_iou": 0.7151408594251866,
+          "legacy_rank_iou": 0.7151408594251866,
+          "three_signal_iou": 0.7151408594251866
+        },
+        {
+          "id": "86127be4-4321-dbe2-3ef7-ad068510d386",
+          "count": 5,
+          "oracle": 0.6224094052714207,
+          "production": 0.5746065483886423,
+          "selected_iou": 0.6224094052714207,
+          "legacy_rank_iou": 0.6224094052714207,
+          "three_signal_iou": 0.6224094052714207
+        },
+        {
+          "id": "33a1cf9a-89e5-b804-dd20-97ccd331ce27",
+          "count": 5,
+          "oracle": 0.6219074871731506,
+          "production": 0.5801289770624043,
+          "selected_iou": 0.5801289770624043,
+          "legacy_rank_iou": 0.5801289770624043,
+          "three_signal_iou": 0.5801289770624043
+        },
+        {
+          "id": "b0cf10cd-5c03-a76d-9eea-74d8073cca22",
+          "count": 2,
+          "oracle": 0.5993847193918403,
+          "production": 0.5993847193918403,
+          "selected_iou": 0.5993847193918403,
+          "legacy_rank_iou": 0.4194008017295627,
+          "three_signal_iou": 0.4194008017295627
+        },
+        {
+          "id": "2be6c79a-9c0f-8931-164a-f4173a7820cf",
+          "count": 5,
+          "oracle": 0.6187611344603222,
+          "production": 0.5234993775393538,
+          "selected_iou": 0.5234993775393538,
+          "legacy_rank_iou": 0.5622108846383091,
+          "three_signal_iou": 0.5622108846383091
+        },
+        {
+          "id": "20cdeae3-c6e3-cbe3-30b9-8086615056af",
+          "count": 5,
+          "oracle": 0.8446055706582807,
+          "production": 0.8446055706582807,
+          "selected_iou": 0.8446055706582807,
+          "legacy_rank_iou": 0.8446055706582807,
+          "three_signal_iou": 0.8446055706582807
+        },
+        {
+          "id": "da86a068-11e7-6d47-9767-d0802d4e7c5e",
+          "count": 3,
+          "oracle": 0.8789810934472275,
+          "production": 0.8789810934472275,
+          "selected_iou": 0.8789810934472275,
+          "legacy_rank_iou": 0.8789810934472275,
+          "three_signal_iou": 0.8789810934472275
+        },
+        {
+          "id": "bb249ccc-de97-0a6c-072e-c755153aa63b",
+          "count": 5,
+          "oracle": 0.606674020324484,
+          "production": 0.4150513071789338,
+          "selected_iou": 0.4150513071789338,
+          "legacy_rank_iou": 0.4150513071789338,
+          "three_signal_iou": 0.4150513071789338
+        },
+        {
+          "id": "394adbe5-c526-876a-18d2-bfc6f3c50285",
+          "count": 2,
+          "oracle": 0.5749927742979264,
+          "production": 0.5016692491133137,
+          "selected_iou": 0.5749927742979264,
+          "legacy_rank_iou": 0.5016692491133137,
+          "three_signal_iou": 0.5749927742979264
+        },
+        {
+          "id": "6d2c1695-3b48-1240-4669-ccf5585b0b12",
+          "count": 4,
+          "oracle": 0.5232356108474001,
+          "production": 0.3929896140775331,
+          "selected_iou": 0.3789424263786936,
+          "legacy_rank_iou": 0.5232356108474001,
+          "three_signal_iou": 0.5232356108474001
+        },
+        {
+          "id": "6501da02-f2d4-9bde-74fc-abdad570c679",
+          "count": 4,
+          "oracle": 0.6686392024826916,
+          "production": 0.6686392024826916,
+          "selected_iou": 0.5222534297872388,
+          "legacy_rank_iou": 0.5222534297872388,
+          "three_signal_iou": 0.5222534297872388
+        },
+        {
+          "id": "1a025c8b-c111-cb3d-0b3d-d1ec06a23412",
+          "count": 5,
+          "oracle": 0.32475006324700173,
+          "production": 0.31648249140544704,
+          "selected_iou": 0.274356322425887,
+          "legacy_rank_iou": 0.32475006324700173,
+          "three_signal_iou": 0.274356322425887
+        },
+        {
+          "id": "5665e6f6-b5d9-6ab1-3894-f065a7945fe8",
+          "count": 4,
+          "oracle": 0.38455099852032976,
+          "production": 0.3129857504524875,
+          "selected_iou": 0.3129857504524875,
+          "legacy_rank_iou": 0.3129857504524875,
+          "three_signal_iou": 0.3129857504524875
+        },
+        {
+          "id": "c8f8f508-b5e3-8716-58a9-32632789b17b",
+          "count": 4,
+          "oracle": 0.7126122263375191,
+          "production": 0.7126122263375191,
+          "selected_iou": 0.6708909689492526,
+          "legacy_rank_iou": 0.6708909689492526,
+          "three_signal_iou": 0.6708909689492526
+        },
+        {
+          "id": "5e76b283-a49c-3096-631f-2642267148ef",
+          "count": 5,
+          "oracle": 0.21825300517099808,
+          "production": 0.09637843254091201,
+          "selected_iou": 0.21825300517099808,
+          "legacy_rank_iou": 0.21825300517099808,
+          "three_signal_iou": 0.21825300517099808
+        },
+        {
+          "id": "1d1bad53-ed62-c578-cd7e-d14aa8d543a6",
+          "count": 5,
+          "oracle": 0.18974159365424706,
+          "production": 0.07618945654547751,
+          "selected_iou": 0.07618945654547751,
+          "legacy_rank_iou": 0.18974159365424706,
+          "three_signal_iou": 0.18974159365424706
+        },
+        {
+          "id": "aec26c02-cd8e-10b5-1570-c9950a65c493",
+          "count": 4,
+          "oracle": 0.7830871621763824,
+          "production": 0.7830871621763824,
+          "selected_iou": 0.7434296339299898,
+          "legacy_rank_iou": 0.7434296339299898,
+          "three_signal_iou": 0.7434296339299898
+        },
+        {
+          "id": "2dd94064-a426-ddaa-b024-3ce5acf8d692",
+          "count": 5,
+          "oracle": 0.7245869424982332,
+          "production": 0.6643364853335338,
+          "selected_iou": 0.7245869424982332,
+          "legacy_rank_iou": 0.7245869424982332,
+          "three_signal_iou": 0.7245869424982332
+        },
+        {
+          "id": "04d0056a-8a21-9423-b9cb-46dc41f0fa17",
+          "count": 5,
+          "oracle": 0.7113546776353797,
+          "production": 0.7110247313031355,
+          "selected_iou": 0.7110247313031355,
+          "legacy_rank_iou": 0.7100728445212215,
+          "three_signal_iou": 0.7110247313031355
+        },
+        {
+          "id": "31d1c5ab-0272-58e8-0e17-fb2fdfbcc439",
+          "count": 5,
+          "oracle": 0.6000029141412943,
+          "production": 0.4907785533107376,
+          "selected_iou": 0.4907785533107376,
+          "legacy_rank_iou": 0.6000029141412943,
+          "three_signal_iou": 0.6000029141412943
+        },
+        {
+          "id": "57b77bc8-043d-58d3-6d28-e6db95943ad1",
+          "count": 5,
+          "oracle": 0.8052711147940961,
+          "production": 0.8027213781041089,
+          "selected_iou": 0.8011918050259487,
+          "legacy_rank_iou": 0.8030646153867705,
+          "three_signal_iou": 0.8027213781041089
+        },
+        {
+          "id": "f8144b4f-d787-04cd-e44e-6cd0bb29db52",
+          "count": 5,
+          "oracle": 0.6122482957325429,
+          "production": 0.5933813151325845,
+          "selected_iou": 0.6122482957325429,
+          "legacy_rank_iou": 0.5793588498554194,
+          "three_signal_iou": 0.6122482957325429
+        },
+        {
+          "id": "41127214-3ef4-4cce-613d-66ee85ffb615",
+          "count": 3,
+          "oracle": 0.49148577833496987,
+          "production": 0.4730341260891157,
+          "selected_iou": 0.4730341260891157,
+          "legacy_rank_iou": 0.4730341260891157,
+          "three_signal_iou": 0.4730341260891157
+        },
+        {
+          "id": "5efbf300-858b-32d0-07e9-e744ebbb43d4",
+          "count": 5,
+          "oracle": 0.5529192572288196,
+          "production": 0.5529192572288196,
+          "selected_iou": 0.49677310418387094,
+          "legacy_rank_iou": 0.5529192572288196,
+          "three_signal_iou": 0.5529192572288196
+        },
+        {
+          "id": "ad444e78-eea4-3f64-406e-65e9147096e5",
+          "count": 4,
+          "oracle": 0.6154604632838396,
+          "production": 0.5444591084908696,
+          "selected_iou": 0.6154604632838396,
+          "legacy_rank_iou": 0.5606539086107187,
+          "three_signal_iou": 0.5606539086107187
+        },
+        {
+          "id": "bd8c480e-b959-00a3-2286-7c8e71bf1f10",
+          "count": 4,
+          "oracle": 0.9737144713654898,
+          "production": 0.9737144713654898,
+          "selected_iou": 0.9737144713654898,
+          "legacy_rank_iou": 0.9737144713654898,
+          "three_signal_iou": 0.9737144713654898
+        },
+        {
+          "id": "df31f4f7-a4c0-62f0-64fc-e8dcc4c83a28",
+          "count": 3,
+          "oracle": 0.7762593998365154,
+          "production": 0.5549652670272711,
+          "selected_iou": 0.5549652670272711,
+          "legacy_rank_iou": 0.5549652670272711,
+          "three_signal_iou": 0.5549652670272711
+        },
+        {
+          "id": "16da1f21-2a72-ca35-1e76-78ce92f9624c",
+          "count": 5,
+          "oracle": 0.8455065636683333,
+          "production": 0.6383236923087321,
+          "selected_iou": 0.8455065636683333,
+          "legacy_rank_iou": 0.8423914456323861,
+          "three_signal_iou": 0.8455065636683333
+        },
+        {
+          "id": "3ee18aa7-6071-6d6e-b5b4-d48f694dacf3",
+          "count": 4,
+          "oracle": 0.8148462819313466,
+          "production": 0.7658355051219679,
+          "selected_iou": 0.7658355051219679,
+          "legacy_rank_iou": 0.8148462819313466,
+          "three_signal_iou": 0.7658355051219679
+        },
+        {
+          "id": "a35ff706-370d-4022-92d3-344347620a9b",
+          "count": 4,
+          "oracle": 0.6104873116227117,
+          "production": 0.5483716409749573,
+          "selected_iou": 0.6104873116227117,
+          "legacy_rank_iou": 0.6104873116227117,
+          "three_signal_iou": 0.6104873116227117
+        },
+        {
+          "id": "5a824e48-3b44-92e2-b501-0da89449ea61",
+          "count": 5,
+          "oracle": 0.7059742651222254,
+          "production": 0.546775904882698,
+          "selected_iou": 0.7059742651222254,
+          "legacy_rank_iou": 0.7057513212082875,
+          "three_signal_iou": 0.7059742651222254
+        },
+        {
+          "id": "f41ed2de-f078-e61e-0594-bf9c6f68a941",
+          "count": 5,
+          "oracle": 0.8950922051797082,
+          "production": 0.6752021941921479,
+          "selected_iou": 0.6752021941921479,
+          "legacy_rank_iou": 0.8950922051797082,
+          "three_signal_iou": 0.6752021941921479
+        },
+        {
+          "id": "53270af4-dc2d-cc58-662e-8162f7e53250",
+          "count": 3,
+          "oracle": 0.7487856942686351,
+          "production": 0.7487856942686351,
+          "selected_iou": 0.6567960750040777,
+          "legacy_rank_iou": 0.6567960750040777,
+          "three_signal_iou": 0.6567960750040777
+        },
+        {
+          "id": "b36756d2-64c3-6322-2576-375ce23120a0",
+          "count": 3,
+          "oracle": 0.9030865323704184,
+          "production": 0.7525659100807323,
+          "selected_iou": 0.9030865323704184,
+          "legacy_rank_iou": 0.9030865323704184,
+          "three_signal_iou": 0.9030865323704184
+        },
+        {
+          "id": "7b4d5a95-9367-b77f-3860-8dd61806cc41",
+          "count": 5,
+          "oracle": 0.7331294912162449,
+          "production": 0.6573828671206161,
+          "selected_iou": 0.7331294912162449,
+          "legacy_rank_iou": 0.6573828671206161,
+          "three_signal_iou": 0.7181981039037224
+        },
+        {
+          "id": "8e21d72d-9415-3c40-286d-9faae5516d39",
+          "count": 2,
+          "oracle": 0.2968838508558002,
+          "production": 0.24278491082488202,
+          "selected_iou": 0.2968838508558002,
+          "legacy_rank_iou": 0.2968838508558002,
+          "three_signal_iou": 0.2968838508558002
+        },
+        {
+          "id": "db7de832-5eb4-d832-b3ae-89069bd474e1",
+          "count": 2,
+          "oracle": 0.638213565875169,
+          "production": 0.638213565875169,
+          "selected_iou": 0.638213565875169,
+          "legacy_rank_iou": 0.638213565875169,
+          "three_signal_iou": 0.638213565875169
+        },
+        {
+          "id": "440bc80b-5e5c-48e4-1ee7-66ed3d01ffa6",
+          "count": 4,
+          "oracle": 0.5859149829422502,
+          "production": 0.5859149829422502,
+          "selected_iou": 0.5534225939222313,
+          "legacy_rank_iou": 0.5534225939222313,
+          "three_signal_iou": 0.5534225939222313
+        },
+        {
+          "id": "34b20e02-130a-8c20-3781-88173c88d57d",
+          "count": 5,
+          "oracle": 0.7616771926124761,
+          "production": 0.6937265607365324,
+          "selected_iou": 0.7616771926124761,
+          "legacy_rank_iou": 0.7040097090231705,
+          "three_signal_iou": 0.7616771926124761
+        },
+        {
+          "id": "5af2b192-a227-b995-252d-5a780a3706d0",
+          "count": 4,
+          "oracle": 0.7317944748235186,
+          "production": 0.6126575300304187,
+          "selected_iou": 0.6162815840382079,
+          "legacy_rank_iou": 0.7317944748235186,
+          "three_signal_iou": 0.7317944748235186
+        },
+        {
+          "id": "4f6b5b1d-d52a-1b7b-65f7-c8fec27bd053",
+          "count": 4,
+          "oracle": 0.3341856989341395,
+          "production": 0.22914849828125003,
+          "selected_iou": 0.3341856989341395,
+          "legacy_rank_iou": 0.3341856989341395,
+          "three_signal_iou": 0.3341856989341395
+        },
+        {
+          "id": "523dc50d-bea6-97e7-e648-83f5f2f64e3c",
+          "count": 4,
+          "oracle": 0.08632373093795823,
+          "production": 0.07087693880014206,
+          "selected_iou": 0.07455644933882752,
+          "legacy_rank_iou": 0.07455644933882752,
+          "three_signal_iou": 0.07455644933882752
+        },
+        {
+          "id": "0cd5a9e4-56c7-a30c-6c78-0a923e753279",
+          "count": 5,
+          "oracle": 0.25171332095796417,
+          "production": 0.22918722021779966,
+          "selected_iou": 0.22798379206039263,
+          "legacy_rank_iou": 0.2248387445824187,
+          "three_signal_iou": 0.24072320231487163
+        },
+        {
+          "id": "f234e8e2-7070-7643-4c24-028d5651a69d",
+          "count": 4,
+          "oracle": 0.4466378888932148,
+          "production": 0.04366313607809127,
+          "selected_iou": 0.4466378888932148,
+          "legacy_rank_iou": 0.04366313607809127,
+          "three_signal_iou": 0.4466378888932148
+        },
+        {
+          "id": "ae56879d-e58c-2236-8c44-e6455e7e2085",
+          "count": 3,
+          "oracle": 0.9537759478598127,
+          "production": 0.9090593286346401,
+          "selected_iou": 0.9537759478598127,
+          "legacy_rank_iou": 0.9533676144160919,
+          "three_signal_iou": 0.9533676144160919
+        },
+        {
+          "id": "f3c7c7f6-45f8-8b3f-0631-9756192f7b7e",
+          "count": 3,
+          "oracle": 0.2736527570897493,
+          "production": 0.2736527570897493,
+          "selected_iou": 0.2736527570897493,
+          "legacy_rank_iou": 0.2736527570897493,
+          "three_signal_iou": 0.2736527570897493
+        },
+        {
+          "id": "9ccc3574-5c48-bb3e-4b60-1b98fc4ef99f",
+          "count": 5,
+          "oracle": 0.550573414552046,
+          "production": 0.3353149032510852,
+          "selected_iou": 0.38537856147325983,
+          "legacy_rank_iou": 0.38537856147325983,
+          "three_signal_iou": 0.38537856147325983
+        },
+        {
+          "id": "72d34cd0-e136-8e6b-b492-ff9b31b24d0c",
+          "count": 5,
+          "oracle": 0.686424469137073,
+          "production": 0.48176959813920006,
+          "selected_iou": 0.5626087711681655,
+          "legacy_rank_iou": 0.5626087711681655,
+          "three_signal_iou": 0.5626087711681655
+        },
+        {
+          "id": "b4b9db09-0826-443a-6d62-1e83cd15388a",
+          "count": 4,
+          "oracle": 0.30275735902819617,
+          "production": 0.18788052209272385,
+          "selected_iou": 0.1825417014176517,
+          "legacy_rank_iou": 0.30275735902819617,
+          "three_signal_iou": 0.1825417014176517
+        },
+        {
+          "id": "2a4214cc-08e5-e5d0-d556-a936d7ab5c58",
+          "count": 4,
+          "oracle": 0.8507514453108689,
+          "production": 0.5869212934705248,
+          "selected_iou": 0.8349148012123397,
+          "legacy_rank_iou": 0.8349148012123397,
+          "three_signal_iou": 0.8349148012123397
+        },
+        {
+          "id": "de02c136-a07f-1be3-f45f-60c0c0ba1038",
+          "count": 4,
+          "oracle": 0.9575084917090179,
+          "production": 0.9575084917090179,
+          "selected_iou": 0.9530900693055017,
+          "legacy_rank_iou": 0.9575084917090179,
+          "three_signal_iou": 0.9575084917090179
+        },
+        {
+          "id": "9efe8243-4aac-404f-c2fe-dc40f77d1d75",
+          "count": 4,
+          "oracle": 0.9517285543651961,
+          "production": 0.6283152183104275,
+          "selected_iou": 0.9517285543651961,
+          "legacy_rank_iou": 0.9517285543651961,
+          "three_signal_iou": 0.9517285543651961
+        },
+        {
+          "id": "cc380eb6-1408-4542-a066-55597b67705b",
+          "count": 5,
+          "oracle": 0.7261467812822143,
+          "production": 0.7041742824599904,
+          "selected_iou": 0.7261467812822143,
+          "legacy_rank_iou": 0.7038181991058948,
+          "three_signal_iou": 0.7038181991058948
+        },
+        {
+          "id": "9d16ce83-742e-1138-2f2c-e391849c29cc",
+          "count": 3,
+          "oracle": 0.5676022060662945,
+          "production": 0.5676022049278934,
+          "selected_iou": 0.5676022049278934,
+          "legacy_rank_iou": 0.5676022049278934,
+          "three_signal_iou": 0.5676022049278934
+        },
+        {
+          "id": "262cac5a-2b9e-534c-71a0-280f1fb09d36",
+          "count": 5,
+          "oracle": 0.41693682410586386,
+          "production": 0.35038352214860774,
+          "selected_iou": 0.41693682410586386,
+          "legacy_rank_iou": 0.41678179144236427,
+          "three_signal_iou": 0.41693682410586386
+        },
+        {
+          "id": "015842ca-81bc-c1fc-229d-6029266e5eb2",
+          "count": 3,
+          "oracle": 0.11671653407297336,
+          "production": 0.11671653407297336,
+          "selected_iou": 0.11671653407297336,
+          "legacy_rank_iou": 0.11644004514986277,
+          "three_signal_iou": 0.11653670033307974
+        },
+        {
+          "id": "6d55a641-0bd3-1917-706b-c19d4272600d",
+          "count": 5,
+          "oracle": 0.25409461209705625,
+          "production": 0.2534038595295672,
+          "selected_iou": 0.25409461209705625,
+          "legacy_rank_iou": 0.25409461209705625,
+          "three_signal_iou": 0.25409461209705625
+        },
+        {
+          "id": "180786a0-f0ed-094e-21b6-9d9290706557",
+          "count": 3,
+          "oracle": 0.6615883394062333,
+          "production": 0.6615883394062333,
+          "selected_iou": 0.6615883394062333,
+          "legacy_rank_iou": 0.6615883394062333,
+          "three_signal_iou": 0.6615883394062333
+        },
+        {
+          "id": "2df20bdc-04bd-ebd6-f969-66b271fb5736",
+          "count": 5,
+          "oracle": 0.7424930552151501,
+          "production": 0.7419110192251738,
+          "selected_iou": 0.7424930552151501,
+          "legacy_rank_iou": 0.7424930552151501,
+          "three_signal_iou": 0.7424930552151501
+        },
+        {
+          "id": "eaf1019f-92b7-0fab-f339-84c9c67ba93b",
+          "count": 3,
+          "oracle": 0.4588097311708322,
+          "production": 0.23516542409802244,
+          "selected_iou": 0.4588097311708322,
+          "legacy_rank_iou": 0.4588097311708322,
+          "three_signal_iou": 0.4588097311708322
+        },
+        {
+          "id": "1d48745c-5978-0ec3-164a-0623e827d6cb",
+          "count": 5,
+          "oracle": 0.6649224243349436,
+          "production": 0.6633874427159228,
+          "selected_iou": 0.6366706880385441,
+          "legacy_rank_iou": 0.6649224243349436,
+          "three_signal_iou": 0.6644869141043482
+        },
+        {
+          "id": "a5ac0aaa-40ba-96b3-c909-30b6c6927b4b",
+          "count": 3,
+          "oracle": 0.8405896281905585,
+          "production": 0.7855892548873324,
+          "selected_iou": 0.8405896281905585,
+          "legacy_rank_iou": 0.7855892548873324,
+          "three_signal_iou": 0.7855892548873324
+        },
+        {
+          "id": "92e5b617-1d50-f91d-b218-9f8186f7899d",
+          "count": 2,
+          "oracle": 0.5902268970727801,
+          "production": 0.5902268970727801,
+          "selected_iou": 0.49682440546381185,
+          "legacy_rank_iou": 0.5902268970727801,
+          "three_signal_iou": 0.5902268970727801
+        },
+        {
+          "id": "bd5914d5-1922-4b64-8d5c-5471c66c82da",
+          "count": 5,
+          "oracle": 0.5155783876402549,
+          "production": 0.5155783876402549,
+          "selected_iou": 0.5155783876402549,
+          "legacy_rank_iou": 0.5155783876402549,
+          "three_signal_iou": 0.5155783876402549
+        },
+        {
+          "id": "206e39d2-8dfa-a109-e7d7-2be974b3b520",
+          "count": 4,
+          "oracle": 0.35814710775879743,
+          "production": 0.0,
+          "selected_iou": 0.35814710775879743,
+          "legacy_rank_iou": 0.3202404840573307,
+          "three_signal_iou": 0.3202404840573307
+        },
+        {
+          "id": "0a563a7d-890b-791c-9d88-f8c48b8ac1aa",
+          "count": 2,
+          "oracle": 0.39415333134780955,
+          "production": 0.39415333134780955,
+          "selected_iou": 0.32351681326893766,
+          "legacy_rank_iou": 0.32351681326893766,
+          "three_signal_iou": 0.32351681326893766
+        }
+      ]
+    },
+    "heldout": {
+      "total": 80,
+      "eligible": 80,
+      "eligible_ids": [
+        "0d298778-8585-6dd1-c0ad-58f799b64dbc",
+        "eb0764f5-ff08-f1d4-ac8e-169a55536c15",
+        "43535de9-38ee-95b8-0cdd-5d7a82102c65",
+        "f96eddf5-9bc1-578d-1c9a-6d64415c8265",
+        "6023b9a3-c8b8-c657-7fc3-7e1cb9c73092",
+        "003c7577-7981-d7a8-9b25-b5c1e965882d",
+        "7f29fff5-e754-0367-fb8d-ab7086de9e07",
+        "41e37257-0466-4793-0bdc-c9e162e28e96",
+        "6010ddb9-2939-e565-ec6f-3bd1c24ec90a",
+        "e5497199-2b72-a2aa-7fd5-5e89fbb2e4f6",
+        "0307ad02-3559-198a-5f4a-730a8277c253",
+        "b94fc694-6034-2abf-7b29-048fad065419",
+        "f1be8634-4ea0-7f03-65bf-abe14b7b85e7",
+        "e6cc5e9d-418a-6cac-c17a-6d9f8a3f1f1c",
+        "2d2d28b6-7da5-3465-3c11-6951a82cbab7",
+        "72be4377-edac-3324-ecfb-40315d566245",
+        "9cfbd1d3-0311-d111-07b8-5998f89b9a23",
+        "fc448386-8d86-db4f-3d0b-f8a899bde43a",
+        "0b01cb52-c223-66a0-0708-3bda71f30f93",
+        "9602b97a-c913-5ff1-ebe7-97383c3da3d9",
+        "6f898262-3b87-9c7c-c48c-67e476293b04",
+        "6d68c566-a5b6-abf6-e9fb-1a8c427515f0",
+        "27c2b6c2-8ddd-cd8a-fbd3-4493d9ea34be",
+        "f70041e3-57e6-36ed-ecaa-2589e05a7ea7",
+        "2e0df2c0-6d8f-625c-fc35-d0659543dba2",
+        "baff697f-e84a-9a79-b8dc-33788424a6bf",
+        "793330ef-454a-49a3-91da-832893abee0c",
+        "206bfe1d-72bc-5650-66f5-d92884b99669",
+        "58e2b70a-c47f-89c2-5d20-ac1061eac529",
+        "ce99d9aa-2fab-444c-b8a5-80d7ebdb00d6",
+        "990aceb0-c9a5-9964-3b6f-dbc655c3f1f5",
+        "4304f715-f83c-786e-f751-8b894fccff3b",
+        "e4cb1300-871f-a135-1b4a-4aaa5331f969",
+        "6e7f82ef-9d22-2364-1a2a-4633fedc2477",
+        "d2249061-9887-ab29-28ab-00c138d6cc8a",
+        "f4a0416c-b723-3810-6d35-04cc54703348",
+        "2a22bd84-2f51-b8f6-fc72-bf8e8078ce10",
+        "3955d555-4572-d08b-d307-c68a4ad6c1d3",
+        "5a44bd04-57c4-cbff-232e-48edb26c5d69",
+        "49a1d715-ffaa-b173-c6f1-49cf5e3157b1",
+        "41b8f5ef-31ad-3cce-887e-6fbf3e556cf4",
+        "e3dbe1ab-be31-6326-bd3d-a2724ab01d03",
+        "269137b7-6dd7-757a-201f-bc14795a018d",
+        "4689f42e-7e47-537f-d30d-db26c13abe15",
+        "23d3c7e8-b287-ac21-69ee-9ea41c3fd587",
+        "1b1b77d9-374d-5dda-2edd-85ddb57e006b",
+        "5c24f937-36cf-9fb8-0f8c-9e6ef2a79f10",
+        "dd1022c6-bcf6-9871-188c-dd0cc7c5bcf5",
+        "fc4f0483-8cd3-9a5a-9ff6-3e7236519555",
+        "9573470b-ade0-29e2-2137-3ffdf38573d8",
+        "c47d97ab-aaeb-8503-a68c-cca6a37dc07d",
+        "0c435160-01f0-0f8a-aa36-3cfa4d3e1e4a",
+        "5aa11543-1837-16b1-f933-cfbf4fef3933",
+        "6e1eb74f-6c69-3ed6-6ecc-126a321a40fc",
+        "6caf23ff-91b2-7777-5c5a-960ee9c7cf42",
+        "1339ce36-b28c-3168-18eb-ec444b07ef33",
+        "bed4f083-b55d-15cf-7e48-6e867b234399",
+        "08a2cb7b-8432-6d20-0cd7-3ddcf4a7d182",
+        "3ee1bb83-fda2-8532-32b9-6c00794dfc2a",
+        "dc79b00f-b515-8492-95f1-baf9c90586cc",
+        "234ffc07-48e5-123b-6942-900196f6fb4c",
+        "8221982c-f40d-5a74-bf8d-ed7188e82e94",
+        "5cbcac0d-c23a-18ca-c388-19915ce1504a",
+        "8ca7f671-df6f-4e46-6569-98ea16891b40",
+        "0d0bfb94-d56b-e7b1-f8a8-68ba9e1e2c28",
+        "9dbf73de-e3a9-bad4-8a0d-53c600cfe566",
+        "65b3a198-ee02-344f-4274-495daea157fb",
+        "635eee8d-ff67-5c11-d269-6cdb72c10d66",
+        "62d97a11-2035-30bc-237d-905c079fc88b",
+        "1a342a13-6faf-8e53-a825-13e99ba3b087",
+        "c16abdbe-a5d3-bfb7-f976-aac07cd427e0",
+        "11bfe33f-be19-03bd-2f46-1a7af367c696",
+        "17a35be5-f41b-8416-8579-1a83f921c848",
+        "02b39066-d8b4-7fc3-dcb2-c41ed512c85a",
+        "9a8d86c0-803f-d41f-3e65-abb5f4601a1b",
+        "cf24ee7c-8652-3a91-9978-e71d996024f1",
+        "ca1659a2-237c-6400-c9e9-9a66bb1a46d7",
+        "5243f063-53ab-c0f8-08f4-4ae810cb2419",
+        "8ca10d67-d68b-4ad1-c34c-a1da5000a0db",
+        "de538332-3af1-128a-9b96-65a1a3e0d4da"
+      ],
+      "excluded_single_or_tied_truth": 0,
+      "metrics": {
+        "vista": {
+          "top1": 0.4375,
+          "mean_case_spearman": 0.2681334277804107,
+          "selected_mean_iou": 0.5719461668656283
+        },
+        "gen014_silhouette": {
+          "top1": 0.5,
+          "mean_case_spearman": 0.31701692685933625,
+          "selected_mean_iou": 0.5797893256361654
+        },
+        "prior_three_signal": {
+          "top1": 0.525,
+          "mean_case_spearman": 0.39491184785015687,
+          "selected_mean_iou": 0.5775794555870857
+        }
+      },
+      "delta_vista_minus_silhouette": {
+        "top1": -0.0625,
+        "mean_case_spearman": -0.048883499078925474,
+        "selected_mean_iou": -0.007843158770536962
+      },
+      "paired_bootstrap_95": {
+        "top1": [
+          -0.175,
+          0.0375
+        ],
+        "mean_case_spearman": [
+          -0.1802173923290892,
+          0.08172417481434124
+        ],
+        "selected_mean_iou": [
+          -0.030506377675652785,
+          0.014105590245835478
+        ]
+      },
+      "all_case_selected_iou": {
+        "vista": 0.5719461668656283,
+        "silhouette_rank": 0.5797893256361654,
+        "three_signal": 0.5775794555870857,
+        "production_gen014_actual_final": 0.557315842596884,
+        "same_pool_oracle": 0.6180354573007562
+      },
+      "all_case_details": [
+        {
+          "id": "0d298778-8585-6dd1-c0ad-58f799b64dbc",
+          "count": 5,
+          "oracle": 0.8016670236531909,
+          "production": 0.7432364632067668,
+          "selected_iou": 0.6917173622937105,
+          "legacy_rank_iou": 0.7432364632067668,
+          "three_signal_iou": 0.7432364632067668
+        },
+        {
+          "id": "eb0764f5-ff08-f1d4-ac8e-169a55536c15",
+          "count": 3,
+          "oracle": 0.8690461657921508,
+          "production": 0.8690461657921508,
+          "selected_iou": 0.8690461657921508,
+          "legacy_rank_iou": 0.8690461657921508,
+          "three_signal_iou": 0.8690461657921508
+        },
+        {
+          "id": "43535de9-38ee-95b8-0cdd-5d7a82102c65",
+          "count": 2,
+          "oracle": 0.6663887962654222,
+          "production": 0.6663887962654222,
+          "selected_iou": 0.5878805706721578,
+          "legacy_rank_iou": 0.6663887962654222,
+          "three_signal_iou": 0.6663887962654222
+        },
+        {
+          "id": "f96eddf5-9bc1-578d-1c9a-6d64415c8265",
+          "count": 5,
+          "oracle": 0.8332749724884807,
+          "production": 0.7009188882061074,
+          "selected_iou": 0.8332749724884807,
+          "legacy_rank_iou": 0.8332749724884807,
+          "three_signal_iou": 0.8332749724884807
+        },
+        {
+          "id": "6023b9a3-c8b8-c657-7fc3-7e1cb9c73092",
+          "count": 4,
+          "oracle": 0.7755674978127286,
+          "production": 0.5371490347366732,
+          "selected_iou": 0.7755674978127286,
+          "legacy_rank_iou": 0.7755674978127286,
+          "three_signal_iou": 0.7755674978127286
+        },
+        {
+          "id": "003c7577-7981-d7a8-9b25-b5c1e965882d",
+          "count": 5,
+          "oracle": 0.2138509339590255,
+          "production": 0.19745882922234198,
+          "selected_iou": 0.19028702716146878,
+          "legacy_rank_iou": 0.19820518995795075,
+          "three_signal_iou": 0.19819699339087574
+        },
+        {
+          "id": "7f29fff5-e754-0367-fb8d-ab7086de9e07",
+          "count": 3,
+          "oracle": 0.5400986646426605,
+          "production": 0.5400986646426605,
+          "selected_iou": 0.4263704842774517,
+          "legacy_rank_iou": 0.5400986646426605,
+          "three_signal_iou": 0.5400986646426605
+        },
+        {
+          "id": "41e37257-0466-4793-0bdc-c9e162e28e96",
+          "count": 5,
+          "oracle": 0.5491016286435846,
+          "production": 0.5486979108513169,
+          "selected_iou": 0.5486979108513169,
+          "legacy_rank_iou": 0.5491016286435846,
+          "three_signal_iou": 0.5486979108513169
+        },
+        {
+          "id": "6010ddb9-2939-e565-ec6f-3bd1c24ec90a",
+          "count": 4,
+          "oracle": 0.8945343820296143,
+          "production": 0.8882839893448604,
+          "selected_iou": 0.5999582167002911,
+          "legacy_rank_iou": 0.5999582167002911,
+          "three_signal_iou": 0.5999582167002911
+        },
+        {
+          "id": "e5497199-2b72-a2aa-7fd5-5e89fbb2e4f6",
+          "count": 3,
+          "oracle": 0.8667690568712264,
+          "production": 0.7348718641592286,
+          "selected_iou": 0.8120193041709064,
+          "legacy_rank_iou": 0.8667690568712264,
+          "three_signal_iou": 0.8667690568712264
+        },
+        {
+          "id": "0307ad02-3559-198a-5f4a-730a8277c253",
+          "count": 4,
+          "oracle": 0.8266426424706976,
+          "production": 0.6292765181527908,
+          "selected_iou": 0.8266426424706976,
+          "legacy_rank_iou": 0.8266426424706976,
+          "three_signal_iou": 0.8266426424706976
+        },
+        {
+          "id": "b94fc694-6034-2abf-7b29-048fad065419",
+          "count": 5,
+          "oracle": 0.6272457807874321,
+          "production": 0.02513667801346715,
+          "selected_iou": 0.02513667801346715,
+          "legacy_rank_iou": 0.6272457807874321,
+          "three_signal_iou": 0.02513667801346715
+        },
+        {
+          "id": "f1be8634-4ea0-7f03-65bf-abe14b7b85e7",
+          "count": 5,
+          "oracle": 0.3424171033870054,
+          "production": 0.3424171033870054,
+          "selected_iou": 0.2794360826291092,
+          "legacy_rank_iou": 0.27970645564274954,
+          "three_signal_iou": 0.27970645564274954
+        },
+        {
+          "id": "e6cc5e9d-418a-6cac-c17a-6d9f8a3f1f1c",
+          "count": 4,
+          "oracle": 0.1131269739521407,
+          "production": 0.11124754167460557,
+          "selected_iou": 0.11164173881523862,
+          "legacy_rank_iou": 0.1131269739521407,
+          "three_signal_iou": 0.1131269739521407
+        },
+        {
+          "id": "2d2d28b6-7da5-3465-3c11-6951a82cbab7",
+          "count": 2,
+          "oracle": 0.808208644904972,
+          "production": 0.808208644904972,
+          "selected_iou": 0.808208644904972,
+          "legacy_rank_iou": 0.808208644904972,
+          "three_signal_iou": 0.808208644904972
+        },
+        {
+          "id": "72be4377-edac-3324-ecfb-40315d566245",
+          "count": 3,
+          "oracle": 0.3906702829821345,
+          "production": 0.3906702829821345,
+          "selected_iou": 0.3906702829821345,
+          "legacy_rank_iou": 0.3906702829821345,
+          "three_signal_iou": 0.3906702829821345
+        },
+        {
+          "id": "9cfbd1d3-0311-d111-07b8-5998f89b9a23",
+          "count": 4,
+          "oracle": 0.8039442584959746,
+          "production": 0.7713531780893207,
+          "selected_iou": 0.7713531780893207,
+          "legacy_rank_iou": 0.7713531780893207,
+          "three_signal_iou": 0.7713531780893207
+        },
+        {
+          "id": "fc448386-8d86-db4f-3d0b-f8a899bde43a",
+          "count": 5,
+          "oracle": 0.8167704967306777,
+          "production": 0.8167704967306777,
+          "selected_iou": 0.8167704967306777,
+          "legacy_rank_iou": 0.7563625856112571,
+          "three_signal_iou": 0.7563625856112571
+        },
+        {
+          "id": "0b01cb52-c223-66a0-0708-3bda71f30f93",
+          "count": 3,
+          "oracle": 0.5177170095896259,
+          "production": 0.46331562511131086,
+          "selected_iou": 0.46331562511131086,
+          "legacy_rank_iou": 0.46331562511131086,
+          "three_signal_iou": 0.46331562511131086
+        },
+        {
+          "id": "9602b97a-c913-5ff1-ebe7-97383c3da3d9",
+          "count": 3,
+          "oracle": 0.6996327627284467,
+          "production": 0.6996327627284467,
+          "selected_iou": 0.6756311234318599,
+          "legacy_rank_iou": 0.6756311234318599,
+          "three_signal_iou": 0.6756311234318599
+        },
+        {
+          "id": "6f898262-3b87-9c7c-c48c-67e476293b04",
+          "count": 4,
+          "oracle": 0.12359585309324843,
+          "production": 0.12233199169694195,
+          "selected_iou": 0.12359585309324843,
+          "legacy_rank_iou": 0.12233199169694195,
+          "three_signal_iou": 0.12359585309324843
+        },
+        {
+          "id": "6d68c566-a5b6-abf6-e9fb-1a8c427515f0",
+          "count": 4,
+          "oracle": 0.4969608661670723,
+          "production": 0.49566633416020905,
+          "selected_iou": 0.49566633416020905,
+          "legacy_rank_iou": 0.4822399216867864,
+          "three_signal_iou": 0.49566633416020905
+        },
+        {
+          "id": "27c2b6c2-8ddd-cd8a-fbd3-4493d9ea34be",
+          "count": 2,
+          "oracle": 0.17887614123694548,
+          "production": 0.1589684578352907,
+          "selected_iou": 0.17887614123694548,
+          "legacy_rank_iou": 0.17887614123694548,
+          "three_signal_iou": 0.17887614123694548
+        },
+        {
+          "id": "f70041e3-57e6-36ed-ecaa-2589e05a7ea7",
+          "count": 5,
+          "oracle": 0.5520263447026441,
+          "production": 0.5520263447026441,
+          "selected_iou": 0.5520263447026441,
+          "legacy_rank_iou": 0.5520263447026441,
+          "three_signal_iou": 0.5520263447026441
+        },
+        {
+          "id": "2e0df2c0-6d8f-625c-fc35-d0659543dba2",
+          "count": 2,
+          "oracle": 0.5489201914983165,
+          "production": 0.4406426387009651,
+          "selected_iou": 0.4406426387009651,
+          "legacy_rank_iou": 0.4406426387009651,
+          "three_signal_iou": 0.4406426387009651
+        },
+        {
+          "id": "baff697f-e84a-9a79-b8dc-33788424a6bf",
+          "count": 3,
+          "oracle": 0.5843914968176279,
+          "production": 0.542281023206199,
+          "selected_iou": 0.5843914968176279,
+          "legacy_rank_iou": 0.5810736436849517,
+          "three_signal_iou": 0.5843914968176279
+        },
+        {
+          "id": "793330ef-454a-49a3-91da-832893abee0c",
+          "count": 5,
+          "oracle": 0.7268455369539724,
+          "production": 0.7268455369539724,
+          "selected_iou": 0.5714751536843053,
+          "legacy_rank_iou": 0.6939549074543243,
+          "three_signal_iou": 0.7268455369539724
+        },
+        {
+          "id": "206bfe1d-72bc-5650-66f5-d92884b99669",
+          "count": 3,
+          "oracle": 0.522249119191785,
+          "production": 0.3844422861884498,
+          "selected_iou": 0.522249119191785,
+          "legacy_rank_iou": 0.522249119191785,
+          "three_signal_iou": 0.522249119191785
+        },
+        {
+          "id": "58e2b70a-c47f-89c2-5d20-ac1061eac529",
+          "count": 4,
+          "oracle": 0.7532401516916676,
+          "production": 0.6754019142994829,
+          "selected_iou": 0.6586700474748133,
+          "legacy_rank_iou": 0.7532401516916676,
+          "three_signal_iou": 0.6586700474748133
+        },
+        {
+          "id": "ce99d9aa-2fab-444c-b8a5-80d7ebdb00d6",
+          "count": 3,
+          "oracle": 0.6001200729314731,
+          "production": 0.5993388255957736,
+          "selected_iou": 0.5993388255957736,
+          "legacy_rank_iou": 0.5856843115808392,
+          "three_signal_iou": 0.6001200729314731
+        },
+        {
+          "id": "990aceb0-c9a5-9964-3b6f-dbc655c3f1f5",
+          "count": 3,
+          "oracle": 0.5902741359671406,
+          "production": 0.45251002609268437,
+          "selected_iou": 0.5500346565137233,
+          "legacy_rank_iou": 0.45251002609268437,
+          "three_signal_iou": 0.45251002609268437
+        },
+        {
+          "id": "4304f715-f83c-786e-f751-8b894fccff3b",
+          "count": 4,
+          "oracle": 0.8333109697307027,
+          "production": 0.7723761798257505,
+          "selected_iou": 0.8333109697307027,
+          "legacy_rank_iou": 0.8333109697307027,
+          "three_signal_iou": 0.8333109697307027
+        },
+        {
+          "id": "e4cb1300-871f-a135-1b4a-4aaa5331f969",
+          "count": 3,
+          "oracle": 0.4911844806788364,
+          "production": 0.4715210415508808,
+          "selected_iou": 0.4715210415508808,
+          "legacy_rank_iou": 0.4715210415508808,
+          "three_signal_iou": 0.4715210415508808
+        },
+        {
+          "id": "6e7f82ef-9d22-2364-1a2a-4633fedc2477",
+          "count": 3,
+          "oracle": 0.2338861061880115,
+          "production": 0.2217126400746889,
+          "selected_iou": 0.22933937927075476,
+          "legacy_rank_iou": 0.2338861061880115,
+          "three_signal_iou": 0.22933937927075476
+        },
+        {
+          "id": "d2249061-9887-ab29-28ab-00c138d6cc8a",
+          "count": 3,
+          "oracle": 0.8915050647759166,
+          "production": 0.8915050647759166,
+          "selected_iou": 0.8915050647759166,
+          "legacy_rank_iou": 0.8915050647759166,
+          "three_signal_iou": 0.8915050647759166
+        },
+        {
+          "id": "f4a0416c-b723-3810-6d35-04cc54703348",
+          "count": 2,
+          "oracle": 1.0,
+          "production": 0.822983914003673,
+          "selected_iou": 1.0,
+          "legacy_rank_iou": 1.0,
+          "three_signal_iou": 1.0
+        },
+        {
+          "id": "2a22bd84-2f51-b8f6-fc72-bf8e8078ce10",
+          "count": 4,
+          "oracle": 0.7287874342746544,
+          "production": 0.7037208101183655,
+          "selected_iou": 0.7287874342746544,
+          "legacy_rank_iou": 0.7037208101183655,
+          "three_signal_iou": 0.7037208101183655
+        },
+        {
+          "id": "3955d555-4572-d08b-d307-c68a4ad6c1d3",
+          "count": 5,
+          "oracle": 0.7784257072910328,
+          "production": 0.5664179015138864,
+          "selected_iou": 0.7784257072910328,
+          "legacy_rank_iou": 0.7784257072910328,
+          "three_signal_iou": 0.7784257072910328
+        },
+        {
+          "id": "5a44bd04-57c4-cbff-232e-48edb26c5d69",
+          "count": 5,
+          "oracle": 0.6969008024531013,
+          "production": 0.6526964289114373,
+          "selected_iou": 0.6829816735716236,
+          "legacy_rank_iou": 0.6870254445445375,
+          "three_signal_iou": 0.6870254445445375
+        },
+        {
+          "id": "49a1d715-ffaa-b173-c6f1-49cf5e3157b1",
+          "count": 5,
+          "oracle": 0.7789195561582903,
+          "production": 0.7789195561582903,
+          "selected_iou": 0.6606087672967583,
+          "legacy_rank_iou": 0.6606087672967583,
+          "three_signal_iou": 0.6606087672967583
+        },
+        {
+          "id": "41b8f5ef-31ad-3cce-887e-6fbf3e556cf4",
+          "count": 3,
+          "oracle": 0.7862287021223038,
+          "production": 0.5595840415342881,
+          "selected_iou": 0.7862287021223038,
+          "legacy_rank_iou": 0.7862287021223038,
+          "three_signal_iou": 0.7862287021223038
+        },
+        {
+          "id": "e3dbe1ab-be31-6326-bd3d-a2724ab01d03",
+          "count": 5,
+          "oracle": 0.7093912145821718,
+          "production": 0.7093912145821718,
+          "selected_iou": 0.6060823681593832,
+          "legacy_rank_iou": 0.6060823681593832,
+          "three_signal_iou": 0.6060823681593832
+        },
+        {
+          "id": "269137b7-6dd7-757a-201f-bc14795a018d",
+          "count": 3,
+          "oracle": 0.6075787428411101,
+          "production": 0.6075787428411101,
+          "selected_iou": 0.6075787428411101,
+          "legacy_rank_iou": 0.6075787428411101,
+          "three_signal_iou": 0.6075787428411101
+        },
+        {
+          "id": "4689f42e-7e47-537f-d30d-db26c13abe15",
+          "count": 4,
+          "oracle": 0.82326258333644,
+          "production": 0.821533185716472,
+          "selected_iou": 0.821533185716472,
+          "legacy_rank_iou": 0.821533185716472,
+          "three_signal_iou": 0.821533185716472
+        },
+        {
+          "id": "23d3c7e8-b287-ac21-69ee-9ea41c3fd587",
+          "count": 5,
+          "oracle": 0.2818338353858273,
+          "production": 0.2638828838535028,
+          "selected_iou": 0.25381376242765713,
+          "legacy_rank_iou": 0.25381376242765713,
+          "three_signal_iou": 0.25381376242765713
+        },
+        {
+          "id": "1b1b77d9-374d-5dda-2edd-85ddb57e006b",
+          "count": 3,
+          "oracle": 0.17828617642399036,
+          "production": 0.17828617642399036,
+          "selected_iou": 0.17828617642399036,
+          "legacy_rank_iou": 0.17828617642399036,
+          "three_signal_iou": 0.17828617642399036
+        },
+        {
+          "id": "5c24f937-36cf-9fb8-0f8c-9e6ef2a79f10",
+          "count": 5,
+          "oracle": 0.782963865432916,
+          "production": 0.7767800588664647,
+          "selected_iou": 0.6822489081647175,
+          "legacy_rank_iou": 0.7829638654329156,
+          "three_signal_iou": 0.7829638654329156
+        },
+        {
+          "id": "dd1022c6-bcf6-9871-188c-dd0cc7c5bcf5",
+          "count": 2,
+          "oracle": 0.742612327830893,
+          "production": 0.742612327830893,
+          "selected_iou": 0.742612327830893,
+          "legacy_rank_iou": 0.742612327830893,
+          "three_signal_iou": 0.742612327830893
+        },
+        {
+          "id": "fc4f0483-8cd3-9a5a-9ff6-3e7236519555",
+          "count": 4,
+          "oracle": 0.6144287316305823,
+          "production": 0.6144287316305823,
+          "selected_iou": 0.49286565640787694,
+          "legacy_rank_iou": 0.6144287316305823,
+          "three_signal_iou": 0.6144287316305823
+        },
+        {
+          "id": "9573470b-ade0-29e2-2137-3ffdf38573d8",
+          "count": 5,
+          "oracle": 0.8015758847657634,
+          "production": 0.6429853004019346,
+          "selected_iou": 0.8015758847657634,
+          "legacy_rank_iou": 0.8015758847657634,
+          "three_signal_iou": 0.8015758847657634
+        },
+        {
+          "id": "c47d97ab-aaeb-8503-a68c-cca6a37dc07d",
+          "count": 5,
+          "oracle": 0.511601858612507,
+          "production": 0.30585201682143076,
+          "selected_iou": 0.35866483226456464,
+          "legacy_rank_iou": 0.30585201682143076,
+          "three_signal_iou": 0.30585201682143076
+        },
+        {
+          "id": "0c435160-01f0-0f8a-aa36-3cfa4d3e1e4a",
+          "count": 4,
+          "oracle": 0.7684934354985872,
+          "production": 0.7214888154626307,
+          "selected_iou": 0.7214888154626307,
+          "legacy_rank_iou": 0.7562846427663946,
+          "three_signal_iou": 0.7214888154626307
+        },
+        {
+          "id": "5aa11543-1837-16b1-f933-cfbf4fef3933",
+          "count": 5,
+          "oracle": 0.5703498724070031,
+          "production": 0.5605087735398901,
+          "selected_iou": 0.49143768571184815,
+          "legacy_rank_iou": 0.5605087735398901,
+          "three_signal_iou": 0.49143768571184815
+        },
+        {
+          "id": "6e1eb74f-6c69-3ed6-6ecc-126a321a40fc",
+          "count": 5,
+          "oracle": 0.7923981121943017,
+          "production": 0.6484191612273484,
+          "selected_iou": 0.7923981121943017,
+          "legacy_rank_iou": 0.7923981121943017,
+          "three_signal_iou": 0.7923981121943017
+        },
+        {
+          "id": "6caf23ff-91b2-7777-5c5a-960ee9c7cf42",
+          "count": 5,
+          "oracle": 0.8334705541388193,
+          "production": 0.7297729863860455,
+          "selected_iou": 0.8334705541388193,
+          "legacy_rank_iou": 0.3410144289725185,
+          "three_signal_iou": 0.8334705541388193
+        },
+        {
+          "id": "1339ce36-b28c-3168-18eb-ec444b07ef33",
+          "count": 5,
+          "oracle": 0.721809104329544,
+          "production": 0.6209688002814353,
+          "selected_iou": 0.721809104329544,
+          "legacy_rank_iou": 0.721809104329544,
+          "three_signal_iou": 0.721809104329544
+        },
+        {
+          "id": "bed4f083-b55d-15cf-7e48-6e867b234399",
+          "count": 5,
+          "oracle": 0.5816441988786547,
+          "production": 0.5816441988786547,
+          "selected_iou": 0.38163530517248456,
+          "legacy_rank_iou": 0.38163530517248456,
+          "three_signal_iou": 0.38163530517248456
+        },
+        {
+          "id": "08a2cb7b-8432-6d20-0cd7-3ddcf4a7d182",
+          "count": 5,
+          "oracle": 0.7313551405051433,
+          "production": 0.7313551405051433,
+          "selected_iou": 0.3577328063054285,
+          "legacy_rank_iou": 0.3577328063054285,
+          "three_signal_iou": 0.3577328063054285
+        },
+        {
+          "id": "3ee1bb83-fda2-8532-32b9-6c00794dfc2a",
+          "count": 3,
+          "oracle": 0.6716332378223498,
+          "production": 0.4142334186669824,
+          "selected_iou": 0.6716332378223498,
+          "legacy_rank_iou": 0.41510861194560383,
+          "three_signal_iou": 0.41510861194560383
+        },
+        {
+          "id": "dc79b00f-b515-8492-95f1-baf9c90586cc",
+          "count": 5,
+          "oracle": 0.09590048892593185,
+          "production": 0.07263202454389577,
+          "selected_iou": 0.07263202454389577,
+          "legacy_rank_iou": 0.07264335004747775,
+          "three_signal_iou": 0.07263202454389577
+        },
+        {
+          "id": "234ffc07-48e5-123b-6942-900196f6fb4c",
+          "count": 3,
+          "oracle": 0.5567142583463196,
+          "production": 0.5285668332133628,
+          "selected_iou": 0.5298538415369155,
+          "legacy_rank_iou": 0.5285668332133628,
+          "three_signal_iou": 0.5567142583463196
+        },
+        {
+          "id": "8221982c-f40d-5a74-bf8d-ed7188e82e94",
+          "count": 4,
+          "oracle": 0.6510764063307252,
+          "production": 0.6510764063307252,
+          "selected_iou": 0.6510764063307252,
+          "legacy_rank_iou": 0.6510764063307252,
+          "three_signal_iou": 0.6510764063307252
+        },
+        {
+          "id": "5cbcac0d-c23a-18ca-c388-19915ce1504a",
+          "count": 5,
+          "oracle": 0.7352273708719357,
+          "production": 0.7190935915248066,
+          "selected_iou": 0.6962653320778639,
+          "legacy_rank_iou": 0.7352273708719357,
+          "three_signal_iou": 0.6962653320778639
+        },
+        {
+          "id": "8ca7f671-df6f-4e46-6569-98ea16891b40",
+          "count": 5,
+          "oracle": 0.7805391868850003,
+          "production": 0.6753377775148618,
+          "selected_iou": 0.7805391868850003,
+          "legacy_rank_iou": 0.7805391868850003,
+          "three_signal_iou": 0.7805391868850003
+        },
+        {
+          "id": "0d0bfb94-d56b-e7b1-f8a8-68ba9e1e2c28",
+          "count": 5,
+          "oracle": 0.6301138514989614,
+          "production": 0.6065551046567046,
+          "selected_iou": 0.5885886498245791,
+          "legacy_rank_iou": 0.5885886498245791,
+          "three_signal_iou": 0.6065551046567046
+        },
+        {
+          "id": "9dbf73de-e3a9-bad4-8a0d-53c600cfe566",
+          "count": 5,
+          "oracle": 0.3981286438813547,
+          "production": 0.3981286438813547,
+          "selected_iou": 0.3964086191991172,
+          "legacy_rank_iou": 0.3963639421333054,
+          "three_signal_iou": 0.3981286438813547
+        },
+        {
+          "id": "65b3a198-ee02-344f-4274-495daea157fb",
+          "count": 5,
+          "oracle": 0.5518185465940164,
+          "production": 0.5021181693371741,
+          "selected_iou": 0.5021181693371741,
+          "legacy_rank_iou": 0.5035385428688807,
+          "three_signal_iou": 0.5035385428688807
+        },
+        {
+          "id": "635eee8d-ff67-5c11-d269-6cdb72c10d66",
+          "count": 5,
+          "oracle": 0.5769682059834617,
+          "production": 0.5306200931545567,
+          "selected_iou": 0.5331682148610605,
+          "legacy_rank_iou": 0.5752402235459666,
+          "three_signal_iou": 0.5752402235459666
+        },
+        {
+          "id": "62d97a11-2035-30bc-237d-905c079fc88b",
+          "count": 4,
+          "oracle": 0.47738688569915894,
+          "production": 0.47719857791715753,
+          "selected_iou": 0.47719857791715753,
+          "legacy_rank_iou": 0.47719857791715753,
+          "three_signal_iou": 0.47719857791715753
+        },
+        {
+          "id": "1a342a13-6faf-8e53-a825-13e99ba3b087",
+          "count": 5,
+          "oracle": 0.1860451095003961,
+          "production": 0.18585177234959158,
+          "selected_iou": 0.1801542958900586,
+          "legacy_rank_iou": 0.18344290366870672,
+          "three_signal_iou": 0.1801542958900586
+        },
+        {
+          "id": "c16abdbe-a5d3-bfb7-f976-aac07cd427e0",
+          "count": 3,
+          "oracle": 0.6871637982019683,
+          "production": 0.6871637982019683,
+          "selected_iou": 0.6871637982019683,
+          "legacy_rank_iou": 0.6871637982019683,
+          "three_signal_iou": 0.6871637982019683
+        },
+        {
+          "id": "11bfe33f-be19-03bd-2f46-1a7af367c696",
+          "count": 4,
+          "oracle": 0.26796600100872636,
+          "production": 0.24511640281158853,
+          "selected_iou": 0.26796600100872636,
+          "legacy_rank_iou": 0.26796600100872636,
+          "three_signal_iou": 0.26796600100872636
+        },
+        {
+          "id": "17a35be5-f41b-8416-8579-1a83f921c848",
+          "count": 5,
+          "oracle": 0.9366586711449066,
+          "production": 0.9366586711449066,
+          "selected_iou": 0.9366586711449066,
+          "legacy_rank_iou": 0.9366586711449066,
+          "three_signal_iou": 0.9366586711449066
+        },
+        {
+          "id": "02b39066-d8b4-7fc3-dcb2-c41ed512c85a",
+          "count": 5,
+          "oracle": 0.15502019975200765,
+          "production": 0.15502019975200765,
+          "selected_iou": 0.15502019975200765,
+          "legacy_rank_iou": 0.1537608720598566,
+          "three_signal_iou": 0.15502019975200765
+        },
+        {
+          "id": "9a8d86c0-803f-d41f-3e65-abb5f4601a1b",
+          "count": 4,
+          "oracle": 0.7217799651612011,
+          "production": 0.7217799651612011,
+          "selected_iou": 0.5589463325000347,
+          "legacy_rank_iou": 0.7217799651612011,
+          "three_signal_iou": 0.7217799651612011
+        },
+        {
+          "id": "cf24ee7c-8652-3a91-9978-e71d996024f1",
+          "count": 5,
+          "oracle": 0.6470438607957361,
+          "production": 0.5129309402493302,
+          "selected_iou": 0.6470438607957361,
+          "legacy_rank_iou": 0.6470438607957361,
+          "three_signal_iou": 0.6470438607957361
+        },
+        {
+          "id": "ca1659a2-237c-6400-c9e9-9a66bb1a46d7",
+          "count": 5,
+          "oracle": 0.5972701315930637,
+          "production": 0.5921041265960191,
+          "selected_iou": 0.5947353012235453,
+          "legacy_rank_iou": 0.5947353012235453,
+          "three_signal_iou": 0.5947353012235453
+        },
+        {
+          "id": "5243f063-53ab-c0f8-08f4-4ae810cb2419",
+          "count": 5,
+          "oracle": 0.634307216670487,
+          "production": 0.13384015243742364,
+          "selected_iou": 0.634307216670487,
+          "legacy_rank_iou": 0.634307216670487,
+          "three_signal_iou": 0.634307216670487
+        },
+        {
+          "id": "8ca10d67-d68b-4ad1-c34c-a1da5000a0db",
+          "count": 5,
+          "oracle": 0.9016495768518794,
+          "production": 0.8296343073186447,
+          "selected_iou": 0.8296343073186447,
+          "legacy_rank_iou": 0.7650682537044448,
+          "three_signal_iou": 0.8296343073186447
+        },
+        {
+          "id": "de538332-3af1-128a-9b96-65a1a3e0d4da",
+          "count": 4,
+          "oracle": 0.6760455196347188,
+          "production": 0.6760455196347188,
+          "selected_iou": 0.6760455196347188,
+          "legacy_rank_iou": 0.6760455196347188,
+          "three_signal_iou": 0.6755280451453956
+        }
+      ]
+    },
+    "dev_evolve": {
+      "total": 60,
+      "eligible": 60,
+      "eligible_ids": [
+        "017147fe-fbd1-d03b-8fb1-a44f97184c6f",
+        "031d9741-36a0-2b60-e33a-a3b69f99e8a9",
+        "07f0814c-b6f8-fe79-d8b6-f11ce173276a",
+        "127320d8-fb71-778c-78ca-3945b038d360",
+        "198dd5c0-5b52-b4b4-c239-1d41d67239ce",
+        "1c4083c1-24ee-f5b4-f579-da5d81de6b6d",
+        "203a1f35-e02a-5ae1-c524-1a7589d3481c",
+        "20c61110-6c73-8db3-f445-74b431f2440b",
+        "2249a9d5-5fb1-7ee5-2bb0-40d8eac5a1e1",
+        "22984441-bb06-d9d4-5cb0-5848348309a7",
+        "2556b0f0-9b81-2e13-a7d3-3b7c8c06142e",
+        "25f2db52-bffb-67cd-f0ed-5a15be48fd43",
+        "2b7f46cf-dbba-2699-dc22-8fe111ad62bd",
+        "2be0a1b2-bcf5-cb3d-be02-5517ac4ea835",
+        "304ef21c-8947-d970-767c-6b41837f964a",
+        "3a5c9d93-b79b-bc0a-cf0c-357433fba1e9",
+        "3b7ce6a0-d66d-3cb7-0a2b-15497866a814",
+        "3f7d09b8-6880-3ee3-bddc-4960646db328",
+        "44bb80b3-a129-4019-c4ae-d876da3a4799",
+        "52e6c762-b55c-e9f5-b357-ed3639e761d3",
+        "5f304d58-ea0a-01a8-97ae-db2460401112",
+        "6122a671-7d04-e041-b489-fec5ce83f3a2",
+        "628da2be-4810-f3c2-2e74-d5da90accf70",
+        "63500587-a0b6-55db-c0e1-002d54bde215",
+        "6cd2e338-2ef4-a191-ace1-52a4bde9ed96",
+        "6e75283c-f9bb-7522-4858-a8665fa37b63",
+        "715ff406-e0ac-afd0-e63b-e7e25d24c3cf",
+        "731f879a-c6c1-c43f-d8a8-4ebbbab4b394",
+        "745ad3fc-dd7d-49d5-867f-c1d927c5328c",
+        "78b84d3f-597c-6dcd-5ae1-be90d13c8e5e",
+        "8011c0fe-de56-1b38-d5b0-099b5222ca58",
+        "8903649c-c28b-9008-c558-78b29b238b60",
+        "897c92f1-5d8a-c623-c490-24d34bde5b5a",
+        "8a597c4a-96a9-2806-8c7f-93ee75914858",
+        "8d27d2a2-d912-7861-6ffa-c5408dd68f66",
+        "8d3decf5-ca02-802f-1950-40b0406be6c1",
+        "910a03dd-821c-0cb3-bd4c-3af9e0ae8cd4",
+        "99419dfb-9824-6d72-92ff-e2713d653042",
+        "9d92e846-330c-217f-ad54-abd21ca6a1ed",
+        "a0b711b5-640a-a9a6-2d57-904f8357d6a1",
+        "a3774146-7751-8b0d-280f-8556b4a8f5fc",
+        "a49f3c0d-e63e-051f-a9f1-cb468d95ec7c",
+        "ad64bf8f-f631-56fc-fa18-18db61a64528",
+        "b1bdf6be-03d9-7209-6e2e-8cea7f0e833e",
+        "b3401b24-cb51-41be-0c3e-bfd9b022807f",
+        "b92f33f3-9198-5a33-c6c4-bda193622ac0",
+        "c50416de-b8dd-6605-8b80-cc8df48e529b",
+        "c7cc19bb-be78-5a27-b99b-65ce5aafbf55",
+        "d381b17f-9056-f76f-b4d3-d47330749336",
+        "d5b4b173-3b6f-4db9-f031-bf20ce18d435",
+        "d66c5ef3-c857-b4ee-9442-ffa3a1dfdfd1",
+        "d6968646-cbbf-2340-667b-2517e0db7a9a",
+        "e1ae817c-2f8f-b9e5-a9dc-a9bb2d91dd3a",
+        "e2551146-3f63-a1df-9112-03f9cc30b5d1",
+        "e4e75996-2e6b-88e7-2990-c83d44cb3439",
+        "e66ce745-4d17-d51b-7d50-9b0b87327bc8",
+        "ece63f2b-836d-dcb0-0dd6-0ae37ee83975",
+        "f2312a5e-8b52-f978-f722-8f058da097b6",
+        "fb4319c2-3216-683a-77bb-bedbc842a7dc",
+        "fcdd283b-00fb-416e-ac2a-c575988653fe"
+      ],
+      "excluded_single_or_tied_truth": 0,
+      "metrics": {
+        "vista": {
+          "top1": 0.5,
+          "mean_case_spearman": 0.35479785121594315,
+          "selected_mean_iou": 0.5385971989890183
+        },
+        "gen014_silhouette": {
+          "top1": 0.43333333333333335,
+          "mean_case_spearman": 0.2382065317545738,
+          "selected_mean_iou": 0.5261935374523836
+        },
+        "prior_three_signal": {
+          "top1": 0.5,
+          "mean_case_spearman": 0.3293592547247151,
+          "selected_mean_iou": 0.537173481026383
+        }
+      },
+      "delta_vista_minus_silhouette": {
+        "top1": 0.06666666666666667,
+        "mean_case_spearman": 0.11659131946136932,
+        "selected_mean_iou": 0.012403661536634627
+      },
+      "paired_bootstrap_95": {
+        "top1": [
+          -0.08333333333333333,
+          0.21666666666666667
+        ],
+        "mean_case_spearman": [
+          -0.002739279119437961,
+          0.2453792070234312
+        ],
+        "selected_mean_iou": [
+          -0.006115852014827638,
+          0.03341281064982082
+        ]
+      },
+      "all_case_selected_iou": {
+        "vista": 0.5385971989890183,
+        "silhouette_rank": 0.5261935374523836,
+        "three_signal": 0.537173481026383,
+        "production_gen014_actual_final": 0.5051055200570543,
+        "same_pool_oracle": 0.5854815488509492
+      },
+      "all_case_details": [
+        {
+          "id": "017147fe-fbd1-d03b-8fb1-a44f97184c6f",
+          "count": 5,
+          "oracle": 0.768514320965383,
+          "production": 0.743615970368986,
+          "selected_iou": 0.745835169876487,
+          "legacy_rank_iou": 0.768514320965383,
+          "three_signal_iou": 0.745835169876487
+        },
+        {
+          "id": "031d9741-36a0-2b60-e33a-a3b69f99e8a9",
+          "count": 5,
+          "oracle": 0.7523492628053543,
+          "production": 0.6577939952315649,
+          "selected_iou": 0.7394491908533721,
+          "legacy_rank_iou": 0.6577939952315649,
+          "three_signal_iou": 0.7394491908533721
+        },
+        {
+          "id": "07f0814c-b6f8-fe79-d8b6-f11ce173276a",
+          "count": 5,
+          "oracle": 0.7186931932015852,
+          "production": 0.6637093010591671,
+          "selected_iou": 0.6637093010591671,
+          "legacy_rank_iou": 0.6755085366839216,
+          "three_signal_iou": 0.6637093010591671
+        },
+        {
+          "id": "127320d8-fb71-778c-78ca-3945b038d360",
+          "count": 4,
+          "oracle": 0.4439155635353826,
+          "production": 0.4439155635353826,
+          "selected_iou": 0.17743865846384393,
+          "legacy_rank_iou": 0.17743865846384393,
+          "three_signal_iou": 0.17743865846384393
+        },
+        {
+          "id": "198dd5c0-5b52-b4b4-c239-1d41d67239ce",
+          "count": 4,
+          "oracle": 0.3342200925754335,
+          "production": 0.3342200925754335,
+          "selected_iou": 0.23275879593860893,
+          "legacy_rank_iou": 0.23275879593860893,
+          "three_signal_iou": 0.23275879593860893
+        },
+        {
+          "id": "1c4083c1-24ee-f5b4-f579-da5d81de6b6d",
+          "count": 5,
+          "oracle": 0.6932172399517276,
+          "production": 0.6647848806631605,
+          "selected_iou": 0.5027750710769805,
+          "legacy_rank_iou": 0.5027750710769805,
+          "three_signal_iou": 0.5027750710769805
+        },
+        {
+          "id": "203a1f35-e02a-5ae1-c524-1a7589d3481c",
+          "count": 5,
+          "oracle": 0.6835242529053169,
+          "production": 0.5647077504633168,
+          "selected_iou": 0.5311066934293414,
+          "legacy_rank_iou": 0.5647077504633168,
+          "three_signal_iou": 0.5311066934293414
+        },
+        {
+          "id": "20c61110-6c73-8db3-f445-74b431f2440b",
+          "count": 2,
+          "oracle": 0.6186065083907967,
+          "production": 0.36586907618578124,
+          "selected_iou": 0.6186065083907967,
+          "legacy_rank_iou": 0.6186065083907967,
+          "three_signal_iou": 0.6186065083907967
+        },
+        {
+          "id": "2249a9d5-5fb1-7ee5-2bb0-40d8eac5a1e1",
+          "count": 3,
+          "oracle": 0.26511958094517485,
+          "production": 0.17286414361817581,
+          "selected_iou": 0.17286414361817581,
+          "legacy_rank_iou": 0.17286414361817581,
+          "three_signal_iou": 0.17286414361817581
+        },
+        {
+          "id": "22984441-bb06-d9d4-5cb0-5848348309a7",
+          "count": 5,
+          "oracle": 0.5808813488720196,
+          "production": 0.5793693243352915,
+          "selected_iou": 0.5808813488720196,
+          "legacy_rank_iou": 0.5808813488720196,
+          "three_signal_iou": 0.5808813488720196
+        },
+        {
+          "id": "2556b0f0-9b81-2e13-a7d3-3b7c8c06142e",
+          "count": 3,
+          "oracle": 0.35888956807379485,
+          "production": 0.35888956807379485,
+          "selected_iou": 0.35888956807379485,
+          "legacy_rank_iou": 0.17742113013912514,
+          "three_signal_iou": 0.17742113013912514
+        },
+        {
+          "id": "25f2db52-bffb-67cd-f0ed-5a15be48fd43",
+          "count": 3,
+          "oracle": 0.49090497872687944,
+          "production": 0.49090497872687944,
+          "selected_iou": 0.49090497872687944,
+          "legacy_rank_iou": 0.49090497872687944,
+          "three_signal_iou": 0.49090497872687944
+        },
+        {
+          "id": "2b7f46cf-dbba-2699-dc22-8fe111ad62bd",
+          "count": 5,
+          "oracle": 0.15238578456933818,
+          "production": 0.15238578456933818,
+          "selected_iou": 0.15234446581316982,
+          "legacy_rank_iou": 0.15234446581316982,
+          "three_signal_iou": 0.15234446581316982
+        },
+        {
+          "id": "2be0a1b2-bcf5-cb3d-be02-5517ac4ea835",
+          "count": 5,
+          "oracle": 0.12782788987272733,
+          "production": 0.09469377349544444,
+          "selected_iou": 0.09469377349544444,
+          "legacy_rank_iou": 0.09469377349544444,
+          "three_signal_iou": 0.09469377349544444
+        },
+        {
+          "id": "304ef21c-8947-d970-767c-6b41837f964a",
+          "count": 4,
+          "oracle": 0.3269496043531875,
+          "production": 0.32694960435314874,
+          "selected_iou": 0.32694960435314874,
+          "legacy_rank_iou": 0.21904412814356877,
+          "three_signal_iou": 0.3269496043531875
+        },
+        {
+          "id": "3a5c9d93-b79b-bc0a-cf0c-357433fba1e9",
+          "count": 4,
+          "oracle": 0.4295851683127534,
+          "production": 0.20602491733344352,
+          "selected_iou": 0.20602491733344352,
+          "legacy_rank_iou": 0.20602491733344352,
+          "three_signal_iou": 0.20602491733344352
+        },
+        {
+          "id": "3b7ce6a0-d66d-3cb7-0a2b-15497866a814",
+          "count": 3,
+          "oracle": 0.7548249939051659,
+          "production": 0.7548249939051659,
+          "selected_iou": 0.7548249939051659,
+          "legacy_rank_iou": 0.7548249939051659,
+          "three_signal_iou": 0.7548249939051659
+        },
+        {
+          "id": "3f7d09b8-6880-3ee3-bddc-4960646db328",
+          "count": 2,
+          "oracle": 0.6846439302592453,
+          "production": 0.675525327448131,
+          "selected_iou": 0.675525327448131,
+          "legacy_rank_iou": 0.675525327448131,
+          "three_signal_iou": 0.675525327448131
+        },
+        {
+          "id": "44bb80b3-a129-4019-c4ae-d876da3a4799",
+          "count": 3,
+          "oracle": 0.8951471752989882,
+          "production": 0.8297995607966228,
+          "selected_iou": 0.8951471752989882,
+          "legacy_rank_iou": 0.8951471752989882,
+          "three_signal_iou": 0.8951471752989882
+        },
+        {
+          "id": "52e6c762-b55c-e9f5-b357-ed3639e761d3",
+          "count": 5,
+          "oracle": 0.8647615125821124,
+          "production": 0.8644586790569262,
+          "selected_iou": 0.8644586790569262,
+          "legacy_rank_iou": 0.8647615125821124,
+          "three_signal_iou": 0.8647615125821124
+        },
+        {
+          "id": "5f304d58-ea0a-01a8-97ae-db2460401112",
+          "count": 3,
+          "oracle": 0.6318061480963383,
+          "production": 0.6318061480963383,
+          "selected_iou": 0.6318061480963383,
+          "legacy_rank_iou": 0.6318061480963383,
+          "three_signal_iou": 0.6318061480963383
+        },
+        {
+          "id": "6122a671-7d04-e041-b489-fec5ce83f3a2",
+          "count": 5,
+          "oracle": 0.7559450911666081,
+          "production": 0.7238150585407833,
+          "selected_iou": 0.7559450911666081,
+          "legacy_rank_iou": 0.7086964916392342,
+          "three_signal_iou": 0.7086964916392342
+        },
+        {
+          "id": "628da2be-4810-f3c2-2e74-d5da90accf70",
+          "count": 4,
+          "oracle": 0.4970499631093708,
+          "production": 0.38207179894129173,
+          "selected_iou": 0.38207179894129173,
+          "legacy_rank_iou": 0.3885636925467628,
+          "three_signal_iou": 0.3885636925467628
+        },
+        {
+          "id": "63500587-a0b6-55db-c0e1-002d54bde215",
+          "count": 5,
+          "oracle": 0.8147367715929008,
+          "production": 0.8108812627794132,
+          "selected_iou": 0.8117098311111245,
+          "legacy_rank_iou": 0.8117098311111245,
+          "three_signal_iou": 0.8117098311111245
+        },
+        {
+          "id": "6cd2e338-2ef4-a191-ace1-52a4bde9ed96",
+          "count": 4,
+          "oracle": 0.3600450711479074,
+          "production": 0.05206179158113118,
+          "selected_iou": 0.3600450711479074,
+          "legacy_rank_iou": 0.3600450711479074,
+          "three_signal_iou": 0.3600450711479074
+        },
+        {
+          "id": "6e75283c-f9bb-7522-4858-a8665fa37b63",
+          "count": 3,
+          "oracle": 0.6871707653962995,
+          "production": 0.6871707653962995,
+          "selected_iou": 0.6628893902530107,
+          "legacy_rank_iou": 0.6871707653962995,
+          "three_signal_iou": 0.6871707653962995
+        },
+        {
+          "id": "715ff406-e0ac-afd0-e63b-e7e25d24c3cf",
+          "count": 4,
+          "oracle": 0.7102733750511937,
+          "production": 0.45104950631537716,
+          "selected_iou": 0.7102733750511937,
+          "legacy_rank_iou": 0.7102733750511937,
+          "three_signal_iou": 0.7102733750511937
+        },
+        {
+          "id": "731f879a-c6c1-c43f-d8a8-4ebbbab4b394",
+          "count": 5,
+          "oracle": 0.16239527001821258,
+          "production": 0.16239527001821258,
+          "selected_iou": 0.149671056494415,
+          "legacy_rank_iou": 0.149671056494415,
+          "three_signal_iou": 0.149671056494415
+        },
+        {
+          "id": "745ad3fc-dd7d-49d5-867f-c1d927c5328c",
+          "count": 5,
+          "oracle": 0.906990967784915,
+          "production": 0.906990967784915,
+          "selected_iou": 0.906990967784915,
+          "legacy_rank_iou": 0.88314861252606,
+          "three_signal_iou": 0.906990967784915
+        },
+        {
+          "id": "78b84d3f-597c-6dcd-5ae1-be90d13c8e5e",
+          "count": 4,
+          "oracle": 0.1722420876818012,
+          "production": 0.1676173297274158,
+          "selected_iou": 0.1722420876818012,
+          "legacy_rank_iou": 0.1722420876818012,
+          "three_signal_iou": 0.1722420876818012
+        },
+        {
+          "id": "8011c0fe-de56-1b38-d5b0-099b5222ca58",
+          "count": 3,
+          "oracle": 0.8857673244461094,
+          "production": 0.720067100311718,
+          "selected_iou": 0.7385400387015802,
+          "legacy_rank_iou": 0.720067100311718,
+          "three_signal_iou": 0.720067100311718
+        },
+        {
+          "id": "8903649c-c28b-9008-c558-78b29b238b60",
+          "count": 5,
+          "oracle": 0.6517642042611386,
+          "production": 0.5326246990547849,
+          "selected_iou": 0.5326246990547849,
+          "legacy_rank_iou": 0.5326246990547849,
+          "three_signal_iou": 0.5826250968877253
+        },
+        {
+          "id": "897c92f1-5d8a-c623-c490-24d34bde5b5a",
+          "count": 5,
+          "oracle": 0.9393620855408822,
+          "production": 0.7261467088099552,
+          "selected_iou": 0.9393620855408822,
+          "legacy_rank_iou": 0.9367095176983559,
+          "three_signal_iou": 0.9393620855408822
+        },
+        {
+          "id": "8a597c4a-96a9-2806-8c7f-93ee75914858",
+          "count": 5,
+          "oracle": 0.756724173754463,
+          "production": 0.5700644711199373,
+          "selected_iou": 0.6116159953184503,
+          "legacy_rank_iou": 0.756724173754463,
+          "three_signal_iou": 0.756724173754463
+        },
+        {
+          "id": "8d27d2a2-d912-7861-6ffa-c5408dd68f66",
+          "count": 5,
+          "oracle": 0.47859731924650895,
+          "production": 0.4514172558180803,
+          "selected_iou": 0.4514172558180803,
+          "legacy_rank_iou": 0.4514172558180803,
+          "three_signal_iou": 0.4514172558180803
+        },
+        {
+          "id": "8d3decf5-ca02-802f-1950-40b0406be6c1",
+          "count": 4,
+          "oracle": 0.6377319709085735,
+          "production": 0.6377319709085735,
+          "selected_iou": 0.6377319709085735,
+          "legacy_rank_iou": 0.6377319709085735,
+          "three_signal_iou": 0.6377319709085735
+        },
+        {
+          "id": "910a03dd-821c-0cb3-bd4c-3af9e0ae8cd4",
+          "count": 4,
+          "oracle": 0.189707069285306,
+          "production": 0.10451689248176313,
+          "selected_iou": 0.189707069285306,
+          "legacy_rank_iou": 0.189707069285306,
+          "three_signal_iou": 0.189707069285306
+        },
+        {
+          "id": "99419dfb-9824-6d72-92ff-e2713d653042",
+          "count": 2,
+          "oracle": 0.4437745353050162,
+          "production": 0.4437745353050162,
+          "selected_iou": 0.4291075945807334,
+          "legacy_rank_iou": 0.4291075945807334,
+          "three_signal_iou": 0.4291075945807334
+        },
+        {
+          "id": "9d92e846-330c-217f-ad54-abd21ca6a1ed",
+          "count": 3,
+          "oracle": 0.6023823262885385,
+          "production": 0.5495325586775492,
+          "selected_iou": 0.6023823262885385,
+          "legacy_rank_iou": 0.5495325586775492,
+          "three_signal_iou": 0.6023823262885385
+        },
+        {
+          "id": "a0b711b5-640a-a9a6-2d57-904f8357d6a1",
+          "count": 4,
+          "oracle": 0.6477428147069906,
+          "production": 0.34853090345217685,
+          "selected_iou": 0.31666268883251625,
+          "legacy_rank_iou": 0.31666268883251625,
+          "three_signal_iou": 0.31666268883251625
+        },
+        {
+          "id": "a3774146-7751-8b0d-280f-8556b4a8f5fc",
+          "count": 5,
+          "oracle": 0.564996261729724,
+          "production": 0.23532179674488304,
+          "selected_iou": 0.564996261729724,
+          "legacy_rank_iou": 0.2107246119942322,
+          "three_signal_iou": 0.564996261729724
+        },
+        {
+          "id": "a49f3c0d-e63e-051f-a9f1-cb468d95ec7c",
+          "count": 4,
+          "oracle": 0.22186350187614237,
+          "production": 0.17860009051047368,
+          "selected_iou": 0.22186350187614237,
+          "legacy_rank_iou": 0.22017249505519798,
+          "three_signal_iou": 0.22186350187614237
+        },
+        {
+          "id": "ad64bf8f-f631-56fc-fa18-18db61a64528",
+          "count": 3,
+          "oracle": 0.7478868839196889,
+          "production": 0.7478868839196889,
+          "selected_iou": 0.7478868839196889,
+          "legacy_rank_iou": 0.7478868839196889,
+          "three_signal_iou": 0.7478868839196889
+        },
+        {
+          "id": "b1bdf6be-03d9-7209-6e2e-8cea7f0e833e",
+          "count": 5,
+          "oracle": 0.6378281652440868,
+          "production": 0.6378281652440868,
+          "selected_iou": 0.6069177139193372,
+          "legacy_rank_iou": 0.6069177139193372,
+          "three_signal_iou": 0.6069177139193372
+        },
+        {
+          "id": "b3401b24-cb51-41be-0c3e-bfd9b022807f",
+          "count": 5,
+          "oracle": 0.8595342065162406,
+          "production": 0.7954485642649308,
+          "selected_iou": 0.8595342065162406,
+          "legacy_rank_iou": 0.8595342065162406,
+          "three_signal_iou": 0.8595342065162406
+        },
+        {
+          "id": "b92f33f3-9198-5a33-c6c4-bda193622ac0",
+          "count": 4,
+          "oracle": 0.32137064516103153,
+          "production": 0.2936527933380383,
+          "selected_iou": 0.32137064516103153,
+          "legacy_rank_iou": 0.32137064516103153,
+          "three_signal_iou": 0.32137064516103153
+        },
+        {
+          "id": "c50416de-b8dd-6605-8b80-cc8df48e529b",
+          "count": 4,
+          "oracle": 0.5484108692906264,
+          "production": 0.5198351611188045,
+          "selected_iou": 0.5198351611188045,
+          "legacy_rank_iou": 0.5484108692906264,
+          "three_signal_iou": 0.5198351611188045
+        },
+        {
+          "id": "c7cc19bb-be78-5a27-b99b-65ce5aafbf55",
+          "count": 4,
+          "oracle": 0.6166934728482639,
+          "production": 0.40447348129456795,
+          "selected_iou": 0.6166934728482639,
+          "legacy_rank_iou": 0.6166934728482639,
+          "three_signal_iou": 0.6166934728482639
+        },
+        {
+          "id": "d381b17f-9056-f76f-b4d3-d47330749336",
+          "count": 5,
+          "oracle": 0.6497235108266579,
+          "production": 0.635333195117453,
+          "selected_iou": 0.6497235108266579,
+          "legacy_rank_iou": 0.5919557057770451,
+          "three_signal_iou": 0.6497235108266579
+        },
+        {
+          "id": "d5b4b173-3b6f-4db9-f031-bf20ce18d435",
+          "count": 3,
+          "oracle": 0.10248027445926126,
+          "production": 0.06774891749480613,
+          "selected_iou": 0.10136700510646744,
+          "legacy_rank_iou": 0.10248027445926126,
+          "three_signal_iou": 0.10136700510646744
+        },
+        {
+          "id": "d66c5ef3-c857-b4ee-9442-ffa3a1dfdfd1",
+          "count": 5,
+          "oracle": 0.6791376477697111,
+          "production": 0.5164638795440432,
+          "selected_iou": 0.4638207960361785,
+          "legacy_rank_iou": 0.6791376477697111,
+          "three_signal_iou": 0.6791376477697111
+        },
+        {
+          "id": "d6968646-cbbf-2340-667b-2517e0db7a9a",
+          "count": 5,
+          "oracle": 0.806652509345903,
+          "production": 0.5391569737672034,
+          "selected_iou": 0.806652509345903,
+          "legacy_rank_iou": 0.806652509345903,
+          "three_signal_iou": 0.806652509345903
+        },
+        {
+          "id": "e1ae817c-2f8f-b9e5-a9dc-a9bb2d91dd3a",
+          "count": 4,
+          "oracle": 0.659521502027004,
+          "production": 0.5469739990316522,
+          "selected_iou": 0.5469739990316522,
+          "legacy_rank_iou": 0.659521502027004,
+          "three_signal_iou": 0.659521502027004
+        },
+        {
+          "id": "e2551146-3f63-a1df-9112-03f9cc30b5d1",
+          "count": 4,
+          "oracle": 0.9690269798952948,
+          "production": 0.8140718162817145,
+          "selected_iou": 0.9690269798952948,
+          "legacy_rank_iou": 0.9690269798952948,
+          "three_signal_iou": 0.9690269798952948
+        },
+        {
+          "id": "e4e75996-2e6b-88e7-2990-c83d44cb3439",
+          "count": 5,
+          "oracle": 0.8025402592153755,
+          "production": 0.7956446663221723,
+          "selected_iou": 0.7956446663221723,
+          "legacy_rank_iou": 0.771715852592751,
+          "three_signal_iou": 0.7956446663221723
+        },
+        {
+          "id": "e66ce745-4d17-d51b-7d50-9b0b87327bc8",
+          "count": 4,
+          "oracle": 0.6448656671444537,
+          "production": 0.3221617687547867,
+          "selected_iou": 0.6448656671444537,
+          "legacy_rank_iou": 0.3221617687547867,
+          "three_signal_iou": 0.3221617687547867
+        },
+        {
+          "id": "ece63f2b-836d-dcb0-0dd6-0ae37ee83975",
+          "count": 3,
+          "oracle": 0.8567742865771358,
+          "production": 0.8562170244963122,
+          "selected_iou": 0.5382590690822369,
+          "legacy_rank_iou": 0.5382590690822369,
+          "three_signal_iou": 0.5382590690822369
+        },
+        {
+          "id": "f2312a5e-8b52-f978-f722-8f058da097b6",
+          "count": 4,
+          "oracle": 0.2096352943058558,
+          "production": 0.20067432854888864,
+          "selected_iou": 0.2096352943058558,
+          "legacy_rank_iou": 0.20067432854888864,
+          "three_signal_iou": 0.20067432854888864
+        },
+        {
+          "id": "fb4319c2-3216-683a-77bb-bedbc842a7dc",
+          "count": 3,
+          "oracle": 0.7406714030075081,
+          "production": 0.7406714030075081,
+          "selected_iou": 0.7406714030075081,
+          "legacy_rank_iou": 0.6800541319761139,
+          "three_signal_iou": 0.6800541319761139
+        },
+        {
+          "id": "fcdd283b-00fb-416e-ac2a-c575988653fe",
+          "count": 4,
+          "oracle": 0.6121082850055464,
+          "production": 0.4525920137053606,
+          "selected_iou": 0.6121082850055464,
+          "legacy_rank_iou": 0.6121082850055464,
+          "three_signal_iou": 0.6121082850055464
+        }
+      ]
+    }
+  },
+  "note": "Dev-Mine 120 calibration / 80 prespecified holdout. All 60 Dev-Evolve reported descriptively; none used in weight fit. Prior engineering used this development collection. No Val-Gate scores, sealed test access, or online revisions. Targets from raw image envelopes; lack of common camera zoom would make cross-view size ambiguous. Reference scores are used only in calibration/evaluation. Duplicate code hashes removed per case. Archive production chose by a sequential -0.03 revert policy and its realized final is reported separately from pure legacy score argmax.",
+  "split_intersections": {
+    "dev_evolve__dev_mine": 0,
+    "dev_evolve__pool": 0,
+    "dev_evolve__test500": 0,
+    "dev_evolve__val_gate": 0,
+    "dev_mine__pool": 0,
+    "dev_mine__test500": 0,
+    "dev_mine__val_gate": 0,
+    "pool__test500": 0,
+    "pool__val_gate": 0,
+    "val_gate__test500": 0
+  }
+}

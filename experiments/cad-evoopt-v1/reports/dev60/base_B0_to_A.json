@@ -1,0 +1,141 @@
+{
+  "evidence": {
+    "B0": "4cfa8a27ba14285ff642714d125b155e0c9167d983099bd77937db74ec028e4a",
+    "A": "285fcdebb050c9793e57489712e1827fc13ddca29660c3820850a01cc259dd03"
+  },
+  "same_initial": 120,
+  "groups": {
+    "dev": {
+      "all": {
+        "n": 60,
+        "before": 0.460849563795441,
+        "after": 0.5374671035815312,
+        "mean_delta": 0.07661753978609015,
+        "contribution": 0.07661753978609015,
+        "ci95": [
+          0.03359273297201647,
+          0.12497741599843801
+        ],
+        "gain": 40,
+        "loss": 13,
+        "flat": 7,
+        "codes_unchanged": 7,
+        "ascended060": 9,
+        "descended060": 2,
+        "raw_delta": -0.01380298946572453,
+        "scale_delta": 0.0917329460037068
+      },
+      "was_valid": {
+        "n": 51,
+        "before": 0.533283182775062,
+        "after": 0.5701936427138502,
+        "mean_delta": 0.03691045993878819,
+        "contribution": 0.03137389094796996,
+        "ci95": [
+          0.001078679764386057,
+          0.07061223153333171
+        ],
+        "gain": 31,
+        "loss": 13,
+        "flat": 7,
+        "codes_unchanged": 7,
+        "ascended060": 7,
+        "descended060": 2,
+        "raw_delta": -0.03402574753646581,
+        "scale_delta": 0.057794857661353505
+      },
+      "was_not_single": {
+        "n": 9,
+        "before": 0.05039238957758884,
+        "after": 0.3520167151650567,
+        "mean_delta": 0.3016243255874679,
+        "contribution": 0.04524364883812018,
+        "ci95": [
+          0.14906343256194024,
+          0.48671218266513283
+        ],
+        "gain": 9,
+        "loss": 0,
+        "flat": 0,
+        "codes_unchanged": 0,
+        "ascended060": 2,
+        "descended060": 0,
+        "raw_delta": 0.10079263960180937,
+        "scale_delta": 0.2840487799437087
+      },
+      "before_valid_count": 51,
+      "after_valid_count": 60,
+      "before_not_single_valid_any": 2,
+      "before_not_single_truncated": 3,
+      "before_above060": 20,
+      "after_above060": 27
+    },
+    "val": {
+      "all": {
+        "n": 60,
+        "before": 0.4748947997857617,
+        "after": 0.6001653182534937,
+        "mean_delta": 0.12527051846773202,
+        "contribution": 0.12527051846773202,
+        "ci95": [
+          0.07686928765138026,
+          0.1744924701229081
+        ],
+        "gain": 43,
+        "loss": 6,
+        "flat": 11,
+        "codes_unchanged": 11,
+        "ascended060": 12,
+        "descended060": 2,
+        "raw_delta": 0.036222587421837815,
+        "scale_delta": 0.11499331082927683
+      },
+      "was_valid": {
+        "n": 49,
+        "before": 0.5507695460120791,
+        "after": 0.6325701184851433,
+        "mean_delta": 0.08180057247306434,
+        "contribution": 0.06680380085300254,
+        "ci95": [
+          0.044518112255085604,
+          0.11974382866656588
+        ],
+        "gain": 33,
+        "loss": 5,
+        "flat": 11,
+        "codes_unchanged": 11,
+        "ascended060": 9,
+        "descended060": 2,
+        "raw_delta": 0.013834535826054317,
+        "scale_delta": 0.08445581044389089
+      },
+      "was_not_single": {
+        "n": 11,
+        "before": 0.13690729386853007,
+        "after": 0.4558166626761455,
+        "mean_delta": 0.31890936880761545,
+        "contribution": 0.058466717614729505,
+        "ci95": [
+          0.1576832892589124,
+          0.47013551764643813
+        ],
+        "gain": 10,
+        "loss": 1,
+        "flat": 0,
+        "codes_unchanged": 0,
+        "ascended060": 3,
+        "descended060": 0,
+        "raw_delta": 0.13595118089396452,
+        "scale_delta": 0.25102399436417777
+      },
+      "before_valid_count": 49,
+      "after_valid_count": 60,
+      "before_not_single_valid_any": 4,
+      "before_not_single_truncated": 4,
+      "before_above060": 20,
+      "after_above060": 30
+    }
+  },
+  "interpretation": "Group by valid_single on B0, reusing identical raw first responses. Contributions use all 60 in each split as denominator. This does not isolate repair from a different candidate winning.",
+  "dev_mean_repaired_k0": 0.5002538589261051
+}

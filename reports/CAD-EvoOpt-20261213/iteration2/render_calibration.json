@@ -1,0 +1,58 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/render_calibration/report.json",
+  "sha256": "426fb9f02ae521a8d68b8372c724d21d0787df520afbaa0a834377aa5bc3be65",
+  "data": {
+    "n": 32,
+    "fit": 32,
+    "failed": 0,
+    "methods": {
+      "original": {
+        "sim": 0.6684152647911886,
+        "mask": 0.716025924275469,
+        "edge": 0.4334927312198903,
+        "paint_mae": 19.554078594442334,
+        "foreground_mae": 26.552473528632895,
+        "median": 0.5991401310361548,
+        "p10": 0.33993506128864304
+      },
+      "registered": {
+        "sim": 0.9813591641715516,
+        "mask": 0.9985340855082305,
+        "edge": 0.9144711721701128,
+        "paint_mae": 17.71488624914278,
+        "foreground_mae": 20.410663373556552,
+        "median": 0.9854164267900274,
+        "p10": 0.9682260795036994
+      },
+      "palette": {
+        "sim": 0.979555479214989,
+        "mask": 0.9985340855082305,
+        "edge": 0.8804941387874903,
+        "paint_mae": 3.390313826662463,
+        "foreground_mae": 7.465723962416755,
+        "median": 0.9867769880547002,
+        "p10": 0.9627404354027134
+      },
+      "diagonal": {
+        "sim": 0.920782808981057,
+        "mask": 0.9543497415158623,
+        "edge": 0.7448090759046835,
+        "paint_mae": 4.029569790362951,
+        "foreground_mae": 9.556634796961927,
+        "median": 0.9751097922101872,
+        "p10": 0.7948365122624248
+      }
+    },
+    "paint_error_drop": 0.8086178043154796,
+    "passed": true,
+    "gate": {
+      "min_n": 28,
+      "min_median": 0.95,
+      "min_p10": 0.9,
+      "min_drop": 0.2
+    },
+    "protocol": "93228ee41c382d117140141250beff1136e3c81e50f5d9e993b91a76e318c2ee",
+    "calibration": "bef2d54cb958b796264c86064b235b99b6f0d40ff092abf2c93b5c8839fa1e96",
+    "measurements": "5b76288cb0df35ca9baf6d5f66ae8138c0275825a1c4cdd8a68c050422f2c189"
+  }
+}

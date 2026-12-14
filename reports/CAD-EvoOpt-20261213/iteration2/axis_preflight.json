@@ -1,0 +1,21 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/axis_preflight/report.json",
+  "sha256": "3c11d872607d19edb26248a358d87d88587184af6c39173fd6f51085776aeee7",
+  "data": {
+    "n": 72,
+    "passed": true,
+    "protocol": "b1056e47db5356aa7d2b37da5e5e5df2794bee47a94113103e9eda75066ed073",
+    "status": "completed",
+    "synthetic": {
+      "directions": 2304,
+      "max_error": 7.105427357601002e-15,
+      "turns": 24,
+      "voxel_positions": 786432
+    },
+    "training_replay": {
+      "cut": 16,
+      "proposed": 16,
+      "small": 16
+    }
+  }
+}

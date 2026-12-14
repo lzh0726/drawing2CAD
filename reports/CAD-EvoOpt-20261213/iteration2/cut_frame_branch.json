@@ -1,0 +1,142 @@
+{
+  "parent": "0ad6cb2683ab68b546a0bcd7c4c8b1fc97b8258fc8f0aa3675f764feecfb2a77",
+  "indices": "zero-based training trial position",
+  "cases": {
+    "30": {
+      "both": {
+        "iou_paper_normalized": 0.2635115660070086,
+        "iou_raw": 0.06633706872718831,
+        "iou_scale_aligned": 0.26078803631081543,
+        "iou_translation_aligned": 0.2635115660070086,
+        "timeout": false,
+        "valid_single": true
+      },
+      "center": {
+        "iou_paper_normalized": 0.2676480152642048,
+        "iou_raw": 0.0625985565590387,
+        "iou_scale_aligned": 0.2607880363108145,
+        "iou_translation_aligned": 0.2676480152642048,
+        "timeout": false,
+        "valid_single": true
+      },
+      "length": {
+        "iou_paper_normalized": 0.26351156600700865,
+        "iou_raw": 0.06070695671277753,
+        "iou_scale_aligned": 0.2607880363108161,
+        "iou_translation_aligned": 0.26351156600700865,
+        "timeout": false,
+        "valid_single": true
+      },
+      "same": {
+        "iou_paper_normalized": 0.2676480152642048,
+        "iou_raw": 0.05716284811774315,
+        "iou_scale_aligned": 0.26078803631081593,
+        "iou_translation_aligned": 0.2676480152642048,
+        "timeout": false,
+        "valid_single": true
+      }
+    },
+    "36": {
+      "both": {
+        "iou_paper_normalized": 0.8531263250497615,
+        "iou_raw": 0.8531263250497615,
+        "iou_scale_aligned": 0.8321468297892838,
+        "iou_translation_aligned": 0.5864766834299995,
+        "timeout": false,
+        "valid_single": true
+      },
+      "center": {
+        "iou_paper_normalized": 0.8321468297892828,
+        "iou_raw": 0.8320707924131787,
+        "iou_scale_aligned": 0.8321468297892828,
+        "iou_translation_aligned": 0.5780985746912134,
+        "timeout": false,
+        "valid_single": true
+      },
+      "length": {
+        "iou_paper_normalized": 0.8321468297892828,
+        "iou_raw": 0.8103399040127319,
+        "iou_scale_aligned": 0.8321468297892828,
+        "iou_translation_aligned": 0.5864766834299995,
+        "timeout": false,
+        "valid_single": true
+      },
+      "same": {
+        "iou_paper_normalized": 0.8321468297892824,
+        "iou_raw": 0.82706392453441,
+        "iou_scale_aligned": 0.8321468297892824,
+        "iou_translation_aligned": 0.5780985746912134,
+        "timeout": false,
+        "valid_single": true
+      }
+    },
+    "49": {
+      "both": {
+        "iou_paper_normalized": 0.7416002064067555,
+        "iou_raw": 0.45964956100016907,
+        "iou_scale_aligned": 0.7415605795886672,
+        "iou_translation_aligned": 0.5468332437585967,
+        "timeout": false,
+        "valid_single": true
+      },
+      "center": {
+        "iou_paper_normalized": 0.7416002064067555,
+        "iou_raw": 0.45964956100016907,
+        "iou_scale_aligned": 0.7415605795886672,
+        "iou_translation_aligned": 0.5468332437585967,
+        "timeout": false,
+        "valid_single": true
+      },
+      "length": {
+        "iou_paper_normalized": 0.8873725094553236,
+        "iou_raw": 0.8873725094553236,
+        "iou_scale_aligned": 0.7415605795886667,
+        "iou_translation_aligned": 0.5468332437585967,
+        "timeout": false,
+        "valid_single": true
+      },
+      "same": {
+        "iou_paper_normalized": 0.8873725094553236,
+        "iou_raw": 0.8873725094553236,
+        "iou_scale_aligned": 0.7415605795886667,
+        "iou_translation_aligned": 0.5468332437585967,
+        "timeout": false,
+        "valid_single": true
+      }
+    },
+    "57": {
+      "both": {
+        "iou_paper_normalized": 0.6416407507123867,
+        "iou_raw": 0.5604314342742851,
+        "iou_scale_aligned": 0.570415429429823,
+        "iou_translation_aligned": 0.2794596998200422,
+        "timeout": false,
+        "valid_single": true
+      },
+      "center": {
+        "iou_paper_normalized": 0.6416407507123867,
+        "iou_raw": 0.5604314342742851,
+        "iou_scale_aligned": 0.570415429429823,
+        "iou_translation_aligned": 0.2794596998200422,
+        "timeout": false,
+        "valid_single": true
+      },
+      "length": {
+        "iou_paper_normalized": 0.6473303318602259,
+        "iou_raw": 0.6473303318602259,
+        "iou_scale_aligned": 0.5704154294298235,
+        "iou_translation_aligned": 0.2794596998200419,
+        "timeout": false,
+        "valid_single": true
+      },
+      "same": {
+        "iou_paper_normalized": 0.6473303318602259,
+        "iou_raw": 0.6473303318602259,
+        "iou_scale_aligned": 0.5704154294298235,
+        "iou_translation_aligned": 0.2794596998200419,
+        "timeout": false,
+        "valid_single": true
+      }
+    }
+  }
+}

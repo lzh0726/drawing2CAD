@@ -1,0 +1,78 @@
+{
+  "scope": "First 144 screened training inputs and current base model headers only. These are not evaluation results or a GPU smoke test.",
+  "stage_d": {
+    "tokens": {
+      "min": 1197,
+      "median": 3022.5,
+      "max": 7975
+    },
+    "supervised_tokens": {
+      "min": 436,
+      "median": 2261.5,
+      "max": 7214
+    },
+    "native_reasoning_tokens": {
+      "min": 245,
+      "median": 1988,
+      "max": 6972
+    },
+    "norm": {
+      "min": 0.702259272608272,
+      "median": 0.8343578410515045,
+      "max": 0.9945485201881368
+    },
+    "distinct_code": 78,
+    "total": 78,
+    "anchors": 29,
+    "core": 49,
+    "sources": {
+      "B": 10,
+      "B0": 5,
+      "C": 48,
+      "A": 6,
+      "a3": 1,
+      "a1": 2,
+      "a5": 2,
+      "a2": 2,
+      "a0": 1,
+      "a4": 1
+    },
+    "verified_slots": 624
+  },
+  "model": {
+    "n_files": 33,
+    "layers": {
+      "linear_attn": 150,
+      "shared_expert": 120,
+      "self_attn": 40
+    },
+    "lora": 21166080,
+    "router_experts": 256,
+    "ple_shards": 128,
+    "ple_gib": 38.1478271484375,
+    "mtp_excluded": 31,
+    "types": {
+      "BF16": 1463,
+      "I64": 3
+    },
+    "elements": {
+      "BF16": 56823261808,
+      "I64": 35
+    },
+    "batch": 16,
+    "lr": 8e-06
+  },
+  "verified": {
+    "training_prompt_prefix": true,
+    "verified_reply_hash": true,
+    "assistant_mask": true,
+    "all_views": true,
+    "sequence_cap": 8192
+  },
+  "pending": [
+    "GPU peak and finite loss on first five steps",
+    "vLLM adapter load and prediction",
+    "two epochs",
+    "paired dev/val evaluation"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/official_1m_split/report.json",
+  "sha256": "6ce245a27e3a441a014e2b6e05b9d1e4d64abd1ef62893acfbac1b9c98d444c9",
+  "data": {
+    "revision": "09dbd1805a5e73a2757f380b93042b8089cd4f3f",
+    "dataset": "ADSKAILab/Zero-To-CAD-1m",
+    "split": "test",
+    "public_n": 10000,
+    "file_count": 24,
+    "index_hash": "dcc61a4260a7493c234b805e4f632e222afbc4edd93912c9676c4f0cee251c09",
+    "source": "c0c3a4020fa7a2a6464403609867d4f3ffdfb0d492dfdf4108952a99b764b936",
+    "fixed_n": 500,
+    "test_member_count": 6,
+    "not_in_public_test": 494,
+    "downloaded_bytes": 1611480,
+    "column": "uuid",
+    "script": "9f79fd24f30ed6b8d68cae8733ee0b10a288ac6d7e0d27915b5064e5a0a0446c",
+    "method": "public metadata and UUID column ranges only. Local intersection, no project data sent."
+  }
+}

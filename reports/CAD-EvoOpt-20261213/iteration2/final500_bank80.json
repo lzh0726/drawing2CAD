@@ -1,0 +1,88 @@
+{
+  "data": {
+    "status": "completed",
+    "n": 500,
+    "all": {
+      "abc": {
+        "valid_any": 0.998,
+        "valid_single": 0.998,
+        "iou_raw": 0.21920754849066237,
+        "iou_translation_aligned": 0.2615136448736985,
+        "iou_scale_aligned": 0.5687315192821814,
+        "iou_paper_normalized": 0.5992394328691066,
+        "n": 500,
+        "valid_single_count": 499,
+        "scoring_timeout_count": 1,
+        "gate_score": 0.548303,
+        "iou_paper_normalized_ci95": [
+          0.5764967035028171,
+          0.6215727380101949
+        ],
+        "reached_0p70": false,
+        "at_least_0p70_count": 209
+      },
+      "retrieval": {
+        "valid_any": 1,
+        "valid_single": 1,
+        "iou_raw": 0.38778400886023284,
+        "iou_translation_aligned": 0.4797767780924852,
+        "iou_scale_aligned": 0.6371862104410825,
+        "iou_paper_normalized": 0.6935629826791098,
+        "n": 500,
+        "valid_single_count": 500,
+        "scoring_timeout_count": 0,
+        "gate_score": 0.642827,
+        "iou_paper_normalized_ci95": [
+          0.6706341052900295,
+          0.7162279247937839
+        ],
+        "reached_0p70": false,
+        "at_least_0p70_count": 289
+      },
+      "delta": {
+        "valid_any": 0.0020000000000000018,
+        "valid_single": 0.0020000000000000018,
+        "iou_raw": 0.16857646036957047,
+        "iou_translation_aligned": 0.2182631332187867,
+        "iou_scale_aligned": 0.06845469115890113,
+        "iou_paper_normalized": 0.09432354981000313,
+        "gate_score": 0.09452400000000005,
+        "iou_paper_normalized_ci95": [
+          0.07351112701156988,
+          0.1145954672185139
+        ],
+        "gain": 296,
+        "tie": 90,
+        "hurt": 114
+      },
+      "GUARD": {
+        "pinned_mastered": 141,
+        "soft_hurt": 24
+      }
+    },
+    "target": 0.7,
+    "reached_0p70": false,
+    "selection_counts": {
+      "joint": 51,
+      "neighbor0": 221,
+      "neighbor1": 74,
+      "base": 90,
+      "neighbor2": 64
+    },
+    "copied_scores": 90,
+    "paired_metric": "iou_paper_normalized",
+    "difference": "retrieval minus abc",
+    "tie_tolerance": 0.000001,
+    "ci": "paired percentile bootstrap over sorted IDs",
+    "seed": 42,
+    "resamples": 10000,
+    "scoring_implementation": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+    "source_summary_sha256": "def9dafb6a7262be771047e580e9a9604824991dc981e71efa40c4cdef17dbf2",
+    "old_seal_sha256": "f29caaaa7f3fdf59b632cfd4f6b1dd20683dcdf6bfc3ceafb719bd99e97afe7a",
+    "refs_sha256": "41b0c4ad74e922c5e0e078eeb6f62b4933ea6684bc64ffe1dad310c0d022cc89",
+    "protocol_sha256": "88a8fab033f86d18db2c15da2b055a1a3fa1d2e67f31d61d95e046628b3e1ac1",
+    "sealed_sha256": "7062bdd36adf4cc9b8b729d8b35a973ee76a000d514de643842558fcfed34564"
+  },
+  "sha256": "a9b47e0396b957d153a5b252839a8b4efc2b14f68b4aa4aa53a331843f2f1fe2",
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/final500_bank80/summary.json"
+}

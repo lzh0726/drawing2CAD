@@ -1,0 +1,84 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/field_dev/report.json",
+  "sha256": "72c014997976a5ca80ddfa8fa7d0055280b28224dc5eb37fb6d2864cd2f63d7d",
+  "data": {
+    "n": 60,
+    "metrics": {
+      "iou_paper_normalized": {
+        "before": 0.6333492467404193,
+        "after": 0.6339517314664297,
+        "delta": 0.000602484726010447,
+        "gain": 12,
+        "hurt": 8,
+        "ci95": [
+          -0.006475274009428379,
+          0.007677283774138275
+        ]
+      },
+      "iou_scale_aligned": {
+        "before": 0.5530591182409087,
+        "after": 0.5608236671329485,
+        "delta": 0.007764548892039673,
+        "gain": 15,
+        "hurt": 4,
+        "ci95": [
+          0.0019274782163220512,
+          0.015002877977489625
+        ]
+      },
+      "iou_raw": {
+        "before": 0.3643237023154951,
+        "after": 0.3623746634986115,
+        "delta": -0.0019490388168836414,
+        "gain": 8,
+        "hurt": 11,
+        "ci95": [
+          -0.008389207212828365,
+          0.005236184092813129
+        ]
+      },
+      "iou_translation_aligned": {
+        "before": 0.4106485029026599,
+        "after": 0.41033946579978253,
+        "delta": -0.0003090371028772495,
+        "gain": 9,
+        "hurt": 9,
+        "ci95": [
+          -0.007250348019685623,
+          0.007286097373383422
+        ]
+      },
+      "valid_single": {
+        "before": 1,
+        "after": 1,
+        "delta": 0,
+        "gain": 0,
+        "hurt": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    },
+    "previous": {
+      "before": 0.6413675512787052,
+      "after": 0.6339517314664297,
+      "delta": -0.007415819812275583,
+      "gain": 7,
+      "hurt": 14,
+      "ci95": [
+        -0.015105175900087281,
+        -0.0008023772492427033
+      ]
+    },
+    "changed": 20,
+    "executable": 60,
+    "attempts": 539,
+    "timeouts": 0,
+    "passed": false,
+    "scoring": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+    "protocol": "137fa5a231f03609d727e6eb5067ae95439b08ce177817b53c0867f9928fcaf6",
+    "seal": "49dbbac3a91f60d9f2ed4f45456ea0db6c6d5eec2b426bc892bbef908c699ae3",
+    "paired": "2f6eac6dc4d93f946713c04fb8fb6b9a8184afb36268dfebcd5d12b20293863b"
+  }
+}

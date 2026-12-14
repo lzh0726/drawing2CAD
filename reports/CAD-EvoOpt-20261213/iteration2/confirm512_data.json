@@ -1,0 +1,37 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/confirm512/data/report.json",
+  "sha256": "2c30fd4dd4f9b2656af7bed21c1053246b11a95bf87b2f19c08f4318ef9050fb",
+  "data": {
+    "assets": "37d5a465f5f32486b0f6dbeca5ff18b2c4a5f2e7f5972fa605a76e1b6f93f0a9",
+    "available": 9634,
+    "draw": 640,
+    "excluded": {
+      "dev_evolve": 0,
+      "dev_mine": 0,
+      "pool": 0,
+      "test500": 40,
+      "val_gate": 60
+    },
+    "images": "d9849197113eb663584080c6eef9969dbf36cd11adeba6cc67288d97e72c5e5c",
+    "n": 512,
+    "official": 9734,
+    "ordered_views": 4096,
+    "overlaps": {
+      "dev_evolve": 0,
+      "dev_mine": 0,
+      "pool": 0,
+      "test500": 0,
+      "val_gate": 0
+    },
+    "probe_retries": 0,
+    "protocol": "a2c47936bb4714d9bdcc4c578e3c8ddda8dd36b6e18414744752ac321e53868f",
+    "references": "a2e5d6c4ec9d540e5d9f15c46a0bfb105aae55b7205a35f15fb3f699bc22d35e",
+    "sampled": "8ce264cdf380a046bfb4c266242cc0008948fb27d91eef6942a0ff4e1da8f9fc",
+    "screen": {
+      "no_valid_solid": 7
+    },
+    "status": "passed",
+    "unique_ids": "b69964d17ab52b1cb458f9088e4b8fef695054961f903b06f30b9eac0ff873e7",
+    "usable": 633
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/dev8_prior_audit/report.json",
+  "sha256": "b95a07a76267c8058cf0266b15b1818134058f5b7bcc3e6de30afc41dc8621bf",
+  "data": {
+    "blind_seal": "9c3770017c0705127e84e7f5195258a18c4a33f66a5cae975ae10681b7740064",
+    "by_source": {},
+    "counts": {
+      "bank": 142,
+      "base": 58,
+      "joint": 62,
+      "transfer": 37
+    },
+    "paired": "c5ce92d5b5d77cee726d4501b5f4c96dcc776ee8bfde2c19e961dd7415950ffd",
+    "prior_queries": 60,
+    "prior_valid": 299,
+    "scorer": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+    "timeouts": 0
+  }
+}

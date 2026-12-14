@@ -1,0 +1,33 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/kernel_diagnostic/report.json",
+  "sha256": "fb043bf183efb4a5787637dcc896ff980ce7b84be3017c7f45a0518315ba0053",
+  "data": {
+    "ci95": [
+      0.0014501381316883999,
+      0.05408866481990327
+    ],
+    "error_decrease": 0.027391996917509907,
+    "factor_two_after": 169,
+    "factor_two_before": 164,
+    "known": 199,
+    "mae_after": 0.3434471219513881,
+    "mae_before": 0.370839118868898,
+    "previous_200": {
+      "ci95": [
+        -0.0059551301679437625,
+        0.008622680206633423
+      ],
+      "delta": 0.0022855297555077377,
+      "gains": 10,
+      "large_losses": 1,
+      "losses": 3,
+      "n": 200,
+      "new": 0.7109362474955886,
+      "old": 0.7086507177400807,
+      "sum_losses": -0.6590782230975958
+    },
+    "scope": "Post hoc on Dev-Mine after selector rejection",
+    "scoring": "b1f6120e0f33213e65cc29bfcf68ef1225dee6c8d6cdc4b15434a6390136e6ca",
+    "shape": "2fcc36ff7ab6bbda554be22696523e813c06574e5113f745d3661dee3d10b26a"
+  }
+}

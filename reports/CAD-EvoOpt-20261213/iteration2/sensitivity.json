@@ -1,0 +1,66 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/sensitivity/report.json",
+  "sha256": "69be019c2c1df41eb7af9a07a516deb9eb47dc57cf81d45db34ce6a48ca9c8b7",
+  "data": {
+    "n": 60,
+    "threshold": 0.95,
+    "methods": {
+      "base": {
+        "norm": 0.5497874526667587,
+        "raw": 0.1945108781875099,
+        "delta": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "gain": 0,
+        "hurt": 0,
+        "used_train": 0
+      },
+      "no_library": {
+        "norm": 0.57452501954328,
+        "raw": 0.19725884093578114,
+        "delta": 0.024737566876521268,
+        "ci95": [
+          0.010766196919364628,
+          0.040527043303610503
+        ],
+        "gain": 22,
+        "hurt": 8,
+        "used_train": 0
+      },
+      "no_near": {
+        "norm": 0.5936857052294445,
+        "raw": 0.31714914671295175,
+        "delta": 0.04389825256268561,
+        "ci95": [
+          -0.009062508281447642,
+          0.09296130172189687
+        ],
+        "gain": 38,
+        "hurt": 11,
+        "used_train": 33
+      },
+      "selected": {
+        "norm": 0.6333492467404191,
+        "raw": 0.36432370231549516,
+        "delta": 0.08356179407366059,
+        "ci95": [
+          0.019682387362570972,
+          0.14529362998085948
+        ],
+        "gain": 44,
+        "hurt": 10,
+        "used_train": 43
+      }
+    },
+    "check": {
+      "eligible": 180,
+      "high_similarity_cases": 17,
+      "identical_steps": 0,
+      "max_abs_error": 5.70750463557701e-8,
+      "pairs_replayed": 37,
+      "sealed": "b0b1bfe5c8e33cb6913dad4db7b10f3845836e022f32197484d29411bc8ec6c2"
+    }
+  }
+}

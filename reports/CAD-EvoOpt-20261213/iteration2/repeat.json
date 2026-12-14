@@ -1,0 +1,11 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/repeat/report.json",
+  "sha256": "e589ab28591c74246dfdfe269f7ff7b1f08ac7b6ff26e76841455641b5e896c1",
+  "data": {
+    "changed": 1,
+    "changed_winners": 1,
+    "distinct": 297,
+    "fingerprint": "144a8385202dc0b6b239365e7f8748869db292c5ffee942dd1ffc0b49827bf4e",
+    "new_runs": 417
+  }
+}

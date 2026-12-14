@@ -1,0 +1,21 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/upright/report.json",
+  "sha256": "a184404cc7b5350918313ab0ff31218b91f45afc24d1eb0ab6e82fccf5ce7539",
+  "data": {
+    "n": 60,
+    "pool": 80698,
+    "excluded": 0,
+    "old": 0.895630560318629,
+    "new": 0.9070825219154358,
+    "best_rotations": [
+      42,
+      7,
+      6,
+      5
+    ],
+    "gain_ge_02": 7,
+    "gain_ge_05": 3,
+    "advance": false,
+    "seal": "c7b6a4ba9f1fb4198c4af08eea1d6a144973837797f1165635527cb4f9237791"
+  }
+}

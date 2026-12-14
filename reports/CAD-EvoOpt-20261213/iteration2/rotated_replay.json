@@ -1,0 +1,24 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/rotated_replay/report.json",
+  "sha256": "a84a4f529a52043e1a5228ffe7d23bf34e3aca5d4e8fc550a7738bfcb6b63ff7",
+  "data": {
+    "identical_no_change": 24,
+    "maxima": {
+      "drift": 2.85714314429697e-9,
+      "endpoint": 1.4285716482780638e-9,
+      "fit_diff": 0.021404692143028647,
+      "volume_error": 0.0000013373439684549737
+    },
+    "n": 24,
+    "pairs": "1b27d4f8a6ca7a2e635391d630cdf5734dccb0527ddc9f86a103fe6caaf5397f",
+    "passed": true,
+    "proposals": {
+      "proposed": 24
+    },
+    "protocol": "b72b92881d502915e4d1a063acdea0f1bf847f6f715683d05cd636ec1f07766f",
+    "states": {
+      "ok": 24
+    },
+    "status": "completed"
+  }
+}

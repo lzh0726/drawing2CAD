@@ -1,0 +1,58 @@
+{
+  "count": 500,
+  "single_timeouts": 1,
+  "mean_norm": 0.5992394328691066,
+  "summary_sha256": "def9dafb6a7262be771047e580e9a9604824991dc981e71efa40c4cdef17dbf2",
+  "available_cpus": 96,
+  "load_1m": 1.0791015625,
+  "stage": "C",
+  "frozen_generation": true,
+  "unchanged_scorer": true,
+  "attempt_count": 1,
+  "official_score_modified": false,
+  "metric_source_sha256": {
+    "cad_worker_a6000.py": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d",
+    "cad_worker_bridge.py": "5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac551617681",
+    "p0_vllm_holdout.py": "04cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809"
+  },
+  "scorer_sha256": "a407b52f1926039a8a3782a98aba45bc94a28557aa36c8425c49687c6a15da8c",
+  "paired_verifier_sha256": "e1370e213eaa203440f9b055e77ac696670d6a7f0c5c1102b759e2b6fd44e357",
+  "baseline_csv_sha256": "dd630b5d1f72f38f49da4d9cc2de9cb5324265f4cf5f197f45aea47b7b91bb25",
+  "official_metrics_sha256": "89ebebf20ef63f657547625ce4c5186c4760c3e00bdc0e0ea76efb982a18e097",
+  "prediction_seal_sha256": "f29caaaa7f3fdf59b632cfd4f6b1dd20683dcdf6bfc3ceafb719bd99e97afe7a",
+  "refs_sha256": "41b0c4ad74e922c5e0e078eeb6f62b4933ea6684bc64ffe1dad310c0d022cc89",
+  "scoring_path": "score_final500.score (publish replaced in memory by no-op)",
+  "started_utc": "2026-12-13T11:49:21+00:00",
+  "old": {
+    "valid_any": false,
+    "valid_single": false,
+    "iou_raw": 0,
+    "iou_translation_aligned": 0,
+    "iou_scale_aligned": 0,
+    "iou_paper_normalized": 0,
+    "scoring_timeout": true
+  },
+  "duration_seconds": 840.55,
+  "end_utc": "2026-12-13T12:03:22+00:00",
+  "verified_unchanged_files": 508,
+  "replay": {
+    "valid_any": false,
+    "valid_single": false,
+    "iou_raw": 0,
+    "iou_translation_aligned": 0,
+    "iou_scale_aligned": 0,
+    "iou_paper_normalized": 0,
+    "scoring_timeout": true
+  },
+  "status": "same_timeout",
+  "replay_driver_affinity_cpus": 8,
+  "worker_affinity_cpus_observed": 1,
+  "frozen_schedule_seconds": [
+    60,
+    180,
+    600
+  ],
+  "min_replayed_norm_for_arithmetic_0p60": 0.38028356544667075,
+  "hypothetical_ceiling_with_one_perfect_replay": 0.6012394328691066,
+  "note": "No change to the official 500-item score. One isolated replay under the original timeout schedule, not a new generation or selection. Sensitivity estimates are diagnostic only."
+}

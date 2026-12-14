@@ -1,0 +1,15 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/order_physical/extra.json",
+  "sha256": "a70af5a0889f3679a7ffae640ff02edcb7ef18e500be335d1ffba155a810a717",
+  "data": {
+    "n": 4,
+    "pairs": "3d3196cacd9d0502f71790d28e2013dab0e8fe7f38b00e1e7de83e0c34003312",
+    "protocol": "b3db176564bd41d81bdfbd54ced5df230b0a9bcb7856b3c4e3915fbb5973d384",
+    "scoring": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+    "seal": "ab9905d83dc04fae2e45638a369cda8e3b6dd0f292bedd6d2fd16950771ce434",
+    "status": {
+      "adjusted": 4
+    },
+    "timeouts": 0
+  }
+}

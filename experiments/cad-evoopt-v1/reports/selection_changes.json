@@ -1,0 +1,29 @@
+{
+  "calibration": {
+    "n": 120,
+    "real_iou_gains": 32,
+    "real_iou_losses": 23,
+    "same_iou": 65,
+    "total_gains": 2.0541990633952114,
+    "total_losses": -1.5209825495582832,
+    "mean_vs_actual_gen014": 0.034568003972520245
+  },
+  "heldout": {
+    "n": 80,
+    "real_iou_gains": 14,
+    "real_iou_losses": 23,
+    "same_iou": 43,
+    "total_gains": 1.0836124398959845,
+    "total_losses": -1.711065141538941,
+    "mean_vs_actual_gen014": 0.014630324268744221
+  },
+  "dev_evolve": {
+    "n": 60,
+    "real_iou_gains": 15,
+    "real_iou_losses": 11,
+    "same_iou": 34,
+    "total_gains": 1.3460367489091625,
+    "total_losses": -0.6018170567110848,
+    "mean_vs_actual_gen014": 0.03349167893196392
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/symmetric_points/report.json",
+  "sha256": "6fb3a1f0df0a6b512b76492af0679ef176efeab01a41007bea3db1dc02985988",
+  "data": {
+    "case": "127320d8",
+    "checks": [
+      {
+        "arm": "neighbor0",
+        "official": [
+          0,
+          0,
+          0.5100133381145903
+        ],
+        "points": {
+          "raw": {
+            "boolean": {
+              "common": 0,
+              "solids": 0,
+              "valid": true
+            },
+            "counts": [
+              10302,
+              87,
+              46,
+              1853
+            ],
+            "hits": 1853,
+            "iou": 0.9330312185297079,
+            "n": 1986,
+            "sample_volume": [
+              29997.196577846942,
+              29363.23520687182
+            ],
+            "solid_volume": [
+              30513.655731810362,
+              29679.441398316743
+            ],
+            "unknown": 0
+          },
+          "scale": {
+            "boolean": {
+              "common": 0,
+              "solids": 0,
+              "valid": true
+            },
+            "counts": [
+              9977,
+              264,
+              435,
+              1569
+            ],
+            "hits": 1569,
+            "iou": 0.6917989417989417,
+            "n": 2268,
+            "sample_volume": [
+              0.2666623008841443,
+              0.29153914401081565
+            ],
+            "solid_volume": [
+              0.2735757699512883,
+              0.27899007020908445
+            ],
+            "unknown": 43
+          }
+        },
+        "receipt": "9f8e121ee222c9d0f41d8ec06d2d3565ba3fa21c7e46cad8ff33cf79140d36c0"
+      },
+      {
+        "arm": "base",
+        "official": [
+          0.9516494354368611,
+          0,
+          0.9516494354368611
+        ],
+        "points": {
+          "raw": {
+            "boolean": {
+              "common": 29532.91911725891,
+              "solids": 1,
+              "valid": true
+            },
+            "counts": [
+              10302,
+              94,
+              47,
+              1845
+            ],
+            "hits": 1845,
+            "iou": 0.9290030211480362,
+            "n": 1986,
+            "sample_volume": [
+              30057.477445883356,
+              29328.905274683504
+            ],
+            "solid_volume": [
+              30886.87932412635,
+              29679.441398316743
+            ],
+            "unknown": 0
+          },
+          "scale": {
+            "boolean": {
+              "common": 0,
+              "solids": 0,
+              "valid": true
+            },
+            "counts": [
+              10135,
+              249,
+              344,
+              1560
+            ],
+            "hits": 1560,
+            "iou": 0.7245703669298653,
+            "n": 2153,
+            "sample_volume": [
+              0.26105226614688465,
+              0.27476147857582556
+            ],
+            "solid_volume": [
+              0.27122016437893576,
+              0.27899007020908445
+            ],
+            "unknown": 0
+          }
+        },
+        "receipt": "18e9a92ef5498b17115933341cf127db44356f8899d4752c76d1131c16dc8633"
+      }
+    ],
+    "n": 2,
+    "protocol": "1a970fd86f10948c389ddc1f9e1b9d5537b8d843a7cd6192d156adf6e5131ecd",
+    "status": "completed"
+  }
+}

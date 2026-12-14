@@ -1,0 +1,337 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/stretch_mine/report.json",
+  "sha256": "0c12e14e43e3915a5e97ea025015d1f84d508bfc73f02d81008d32f2566d4139",
+  "data": {
+    "arms": {
+      "base": {
+        "attempted": 4,
+        "changed": 4,
+        "guarded": 4,
+        "metrics": {
+          "cut": {
+            "iou_paper_normalized": {
+              "ci95": [
+                -0.010058618750163489,
+                0.0026997201811454763
+              ],
+              "delta": -0.002347836548308407,
+              "gains": 2,
+              "large_losses": 1,
+              "losses": 2,
+              "n": 200,
+              "new": 0.6678369355902152,
+              "old": 0.6701847721385235,
+              "sum_losses": -0.7182763228956084
+            },
+            "iou_raw": {
+              "ci95": [
+                -0.0033100871884392076,
+                0.0005625574791919428
+              ],
+              "delta": -0.0008640461184847923,
+              "gains": 2,
+              "large_losses": 1,
+              "losses": 1,
+              "n": 200,
+              "new": 0.4312384719960663,
+              "old": 0.4321025181145511,
+              "sum_losses": -0.2206724792292805
+            },
+            "iou_scale_aligned": {
+              "ci95": [
+                -0.00940144262922784,
+                0.0031608718750953655
+              ],
+              "delta": -0.0017817233119258667,
+              "gains": 3,
+              "large_losses": 1,
+              "losses": 1,
+              "n": 200,
+              "new": 0.6049802668716343,
+              "old": 0.6067619901835601,
+              "sum_losses": -0.6467237135685447
+            },
+            "iou_translation_aligned": {
+              "ci95": [
+                -0.002884071045732407,
+                0.0003982890430254904
+              ],
+              "delta": -0.0007976980166817925,
+              "gains": 2,
+              "large_losses": 1,
+              "losses": 1,
+              "n": 200,
+              "new": 0.5569305075847538,
+              "old": 0.5577282056014357,
+              "sum_losses": -0.19227140304882714
+            },
+            "valid_single": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 200,
+              "new": 1,
+              "old": 1,
+              "sum_losses": 0
+            }
+          },
+          "guarded": {
+            "iou_paper_normalized": {
+              "ci95": [
+                -0.010058618750163489,
+                0.0026997201811454763
+              ],
+              "delta": -0.002347836548308407,
+              "gains": 2,
+              "large_losses": 1,
+              "losses": 2,
+              "n": 200,
+              "new": 0.6678369355902152,
+              "old": 0.6701847721385235,
+              "sum_losses": -0.7182763228956084
+            },
+            "iou_raw": {
+              "ci95": [
+                -0.0033100871884392076,
+                0.0005625574791919428
+              ],
+              "delta": -0.0008640461184847923,
+              "gains": 2,
+              "large_losses": 1,
+              "losses": 1,
+              "n": 200,
+              "new": 0.4312384719960663,
+              "old": 0.4321025181145511,
+              "sum_losses": -0.2206724792292805
+            },
+            "iou_scale_aligned": {
+              "ci95": [
+                -0.00940144262922784,
+                0.0031608718750953655
+              ],
+              "delta": -0.0017817233119258667,
+              "gains": 3,
+              "large_losses": 1,
+              "losses": 1,
+              "n": 200,
+              "new": 0.6049802668716343,
+              "old": 0.6067619901835601,
+              "sum_losses": -0.6467237135685447
+            },
+            "iou_translation_aligned": {
+              "ci95": [
+                -0.002884071045732407,
+                0.0003982890430254904
+              ],
+              "delta": -0.0007976980166817925,
+              "gains": 2,
+              "large_losses": 1,
+              "losses": 1,
+              "n": 200,
+              "new": 0.5569305075847538,
+              "old": 0.5577282056014357,
+              "sum_losses": -0.19227140304882714
+            },
+            "valid_single": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 200,
+              "new": 1,
+              "old": 1,
+              "sum_losses": 0
+            }
+          }
+        },
+        "status": {
+          "accepted": 4,
+          "cut": 4,
+          "mesh": 1,
+          "no_grid": 1,
+          "small": 63,
+          "views": 108,
+          "vote": 19
+        },
+        "timeouts": 0
+      },
+      "current": {
+        "attempted": 5,
+        "changed": 5,
+        "guarded": 4,
+        "metrics": {
+          "cut": {
+            "iou_paper_normalized": {
+              "ci95": [
+                -0.00011355666233417827,
+                0.003948449460829975
+              ],
+              "delta": 0.0015509760081237603,
+              "gains": 4,
+              "large_losses": 0,
+              "losses": 1,
+              "n": 200,
+              "new": 0.7115447662524484,
+              "old": 0.7099937902443247,
+              "sum_losses": -0.042708699627581226
+            },
+            "iou_raw": {
+              "ci95": [
+                0,
+                0.0006897671040244601
+              ],
+              "delta": 0.0002471880739851409,
+              "gains": 3,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 200,
+              "new": 0.44448607059822154,
+              "old": 0.4442388825242364,
+              "sum_losses": 0
+            },
+            "iou_scale_aligned": {
+              "ci95": [
+                -0.00012161134818294645,
+                0.00401814003115716
+              ],
+              "delta": 0.0015700118397372006,
+              "gains": 4,
+              "large_losses": 0,
+              "losses": 1,
+              "n": 200,
+              "new": 0.6542520447142499,
+              "old": 0.6526820328745129,
+              "sum_losses": -0.04331957889778637
+            },
+            "iou_translation_aligned": {
+              "ci95": [
+                -0.00161183086080028,
+                0.00042918502724600347
+              ],
+              "delta": -0.00036733226011212346,
+              "gains": 3,
+              "large_losses": 1,
+              "losses": 1,
+              "n": 200,
+              "new": 0.5917895177280991,
+              "old": 0.5921568499882112,
+              "sum_losses": -0.10951512300138622
+            },
+            "valid_single": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 200,
+              "new": 1,
+              "old": 1,
+              "sum_losses": 0
+            }
+          },
+          "guarded": {
+            "iou_paper_normalized": {
+              "ci95": [
+                0.00021261420306232736,
+                0.0041488349175704715
+              ],
+              "delta": 0.0017645195062616665,
+              "gains": 4,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 200,
+              "new": 0.7117583097505863,
+              "old": 0.7099937902443247,
+              "sum_losses": 0
+            },
+            "iou_raw": {
+              "ci95": [
+                0,
+                0.0006661517150538677
+              ],
+              "delta": 0.00023931627766161006,
+              "gains": 2,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 200,
+              "new": 0.444478198801898,
+              "old": 0.4442388825242364,
+              "sum_losses": 0
+            },
+            "iou_scale_aligned": {
+              "ci95": [
+                0.0001760607784279497,
+                0.004194283950871655
+              ],
+              "delta": 0.0017866097342261326,
+              "gains": 4,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 200,
+              "new": 0.6544686426087389,
+              "old": 0.6526820328745129,
+              "sum_losses": 0
+            },
+            "iou_translation_aligned": {
+              "ci95": [
+                -0.00161183086080028,
+                0.00042918502724600347
+              ],
+              "delta": -0.00036733226011212346,
+              "gains": 3,
+              "large_losses": 1,
+              "losses": 1,
+              "n": 200,
+              "new": 0.5917895177280991,
+              "old": 0.5921568499882112,
+              "sum_losses": -0.10951512300138622
+            },
+            "valid_single": {
+              "ci95": [
+                0,
+                0
+              ],
+              "delta": 0,
+              "gains": 0,
+              "large_losses": 0,
+              "losses": 0,
+              "n": 200,
+              "new": 1,
+              "old": 1,
+              "sum_losses": 0
+            }
+          }
+        },
+        "status": {
+          "accepted": 5,
+          "cut": 4,
+          "no_grid": 1,
+          "replay": 1,
+          "small": 56,
+          "views": 112,
+          "vote": 21
+        },
+        "timeouts": 0
+      }
+    },
+    "n": 200,
+    "pairs": "00fb664444036dd55c9416ae0d4d1632b051ad351ce9d59074fe6980db60b89f",
+    "passed": false,
+    "protocol": "6d6f2a88c80c84ff73139fad2cb34d375ee5067eac98b8bc7787dbe99397d1c8",
+    "scoring": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+    "seal": "4abe63a877b6801c5b9724a805bebfdc0d5bc5230e34cadfadc2032099bd0161",
+    "status": "completed"
+  }
+}

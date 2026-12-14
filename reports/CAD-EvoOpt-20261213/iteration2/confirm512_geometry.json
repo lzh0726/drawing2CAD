@@ -1,0 +1,13 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/confirm512/geometry/report.json",
+  "sha256": "51bf3725dd0a691d6a14c89f6d40cf31ec961f8fa6eeb56e62c74feb4135d47a",
+  "data": {
+    "high": 178,
+    "n": 512,
+    "proposals": 126,
+    "protocol": "6cbaa50f5372233a7b4be6a3c137694e13b298ed2524c47f2d67d4eb28a8c76c",
+    "seal": "e3cacbd22a803b6a40df7a3fac84ab4cf518234b4beea1edf05aeee7d90140bb",
+    "status": "completed",
+    "unmeasured_programs": 19
+  }
+}

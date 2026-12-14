@@ -1,0 +1,24 @@
+{
+  "scope": "Independent prediction, prior to OCCT comparisons",
+  "n": 512,
+  "protocol": "a2c47936bb4714d9bdcc4c578e3c8ddda8dd36b6e18414744752ac321e53868f",
+  "generation": {
+    "A": {
+      "single": 512,
+      "winner_truncated": 0,
+      "total_calls": 3660,
+      "total_gen_tokens": 12325969,
+      "sha256": "86ccd5b93208405eb4a49964110f6aae565637ae2d4cfd02c3dfd7febf6191d2"
+    },
+    "B": {
+      "single": 512,
+      "winner_truncated": 0,
+      "total_calls": 5626,
+      "total_gen_tokens": 20071171,
+      "sha256": "6cb286c10479b234a8102a2f5dd30ed69437ac414198bfa685aff07ae23f6478"
+    }
+  },
+  "accepted_revisions": 240,
+  "seconds_between_seals": 7587,
+  "six_each": 512
+}

@@ -1,0 +1,31 @@
+{
+  "source": "62d82429a3b260d5e9882bccde3a52a0a092fef637e4539bc64ed801dd8c6641",
+  "auxiliary_only": true,
+  "worker": "818cf466c2fa0c9386074536f4d46678cfed5f9eb4b4cb4652cf411e81f49248",
+  "cases": [
+    {
+      "id": "127320d8-fb71-778c-78ca-3945b038d360",
+      "method": "joint",
+      "shared_centres": 3,
+      "points_examined": 16,
+      "delta": 0.0030444126095868613,
+      "probes_per_hit": 7
+    },
+    {
+      "id": "731f879a-c6c1-c43f-d8a8-4ebbbab4b394",
+      "method": "before",
+      "shared_centres": 3,
+      "points_examined": 70,
+      "delta": 0.00233333334986134,
+      "probes_per_hit": 7
+    },
+    {
+      "id": "731f879a-c6c1-c43f-d8a8-4ebbbab4b394",
+      "method": "coordinate",
+      "shared_centres": 3,
+      "points_examined": 70,
+      "delta": 0.00233333334986134,
+      "probes_per_hit": 7
+    }
+  ]
+}

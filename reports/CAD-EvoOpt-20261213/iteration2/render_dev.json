@@ -1,0 +1,12 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/render_dev/report.json",
+  "sha256": "acb6e769f78448c6f0f59ff3841ffa2d7fa483c082cc97e617c6d8bba2d7acd1",
+  "data": {
+    "n": 60,
+    "programs": 297,
+    "reproduced": 297,
+    "consistent": 60,
+    "unmodified_due_to_replay": 0,
+    "seal": "453408796aa0efe475458d5dc7f475a7f625079e940501dd68ccc07f2729b677"
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/axis_and_support_audit/report.json",
+  "sha256": "f1b607323b903009880bd58f1db0e09b3261539fa24fff8296ffd06ccf8f0e5d",
+  "data": {
+    "pose": {
+      "above70": {
+        "before_best": 40,
+        "new_best": 42,
+        "prior": 29,
+        "selected": 32
+      },
+      "bad_select": 11,
+      "best_still_below_50": 11,
+      "captured_above_old_ceiling": 9,
+      "missed_gain_010": 1,
+      "net_regret": 0.0850054143390701,
+      "new_potential_010": 5,
+      "previous_regret": 0.08439359891543295,
+      "source": "6715e512c11dc5c849a481068a708ee28123025bda76a91ae80bb9dad97c43b1",
+      "trials": {
+        "flip": {
+          "n": 24,
+          "novel": 24,
+          "selected": 4,
+          "valid": 24
+        },
+        "other_axis": {
+          "n": 9,
+          "novel": 9,
+          "selected": 1,
+          "valid": 8
+        },
+        "same_upright": {
+          "n": 48,
+          "novel": 29,
+          "selected": 6,
+          "valid": 47
+        }
+      }
+    },
+    "scope": "Exploratory only. Unmodified thresholds and all-sample primary results.",
+    "script": "3ba2c4f39939f54f14dc5cde92cd327e00164394adc18bd95652f4fa93ea9008",
+    "support": {
+      "groups": {
+        "all": {
+          "both_increased": 38,
+          "fitted": {
+            "ci95": [
+              -0.023727705560140745,
+              0.001325279275155999
+            ],
+            "delta": -0.011080229805365372,
+            "gains": 65,
+            "large_losses": 15,
+            "losses": 94,
+            "n": 160,
+            "new": 0.5664692796175933,
+            "old": 0.5775495094229586,
+            "sum_losses": -5.108742580723104
+          },
+          "known_box": {
+            "ci95": [
+              -0.007782315601894471,
+              0.01959300983578609
+            ],
+            "delta": 0.006074138315583708,
+            "gains": 60,
+            "large_losses": 12,
+            "losses": 60,
+            "n": 160,
+            "new": 0.5836236477385424,
+            "old": 0.5775495094229586,
+            "sum_losses": -3.6386393366260856
+          },
+          "missed": 4
+        },
+        "consistent_rays": {
+          "both_increased": 38,
+          "fitted": {
+            "ci95": [
+              -0.02380997138103215,
+              0.00200119837739803
+            ],
+            "delta": -0.011149916785273327,
+            "gains": 65,
+            "large_losses": 15,
+            "losses": 94,
+            "n": 159,
+            "new": 0.5700319794894021,
+            "old": 0.5811818962746753,
+            "sum_losses": -5.108742580723104
+          },
+          "known_box": {
+            "ci95": [
+              -0.007587689436022825,
+              0.02011771112988611
+            ],
+            "delta": 0.006112340443354675,
+            "gains": 60,
+            "large_losses": 12,
+            "losses": 60,
+            "n": 159,
+            "new": 0.58729423671803,
+            "old": 0.5811818962746753,
+            "sum_losses": -3.6386393366260856
+          },
+          "missed": 4
+        },
+        "large": {
+          "both_increased": 23,
+          "fitted": {
+            "ci95": [
+              -0.0253579862567933,
+              0.04495502963703118
+            ],
+            "delta": 0.008852690458648,
+            "gains": 27,
+            "large_losses": 8,
+            "losses": 22,
+            "n": 49,
+            "new": 0.4962987253112691,
+            "old": 0.4874460348526211,
+            "sum_losses": -2.1248694007616056
+          },
+          "known_box": {
+            "ci95": [
+              0.016211931886259655,
+              0.07806254282739804
+            ],
+            "delta": 0.046168819317323716,
+            "gains": 28,
+            "large_losses": 3,
+            "losses": 18,
+            "n": 49,
+            "new": 0.5336148541699448,
+            "old": 0.4874460348526211,
+            "sum_losses": -0.9470480028421062
+          },
+          "missed": 2
+        },
+        "small": {
+          "both_increased": 15,
+          "fitted": {
+            "ci95": [
+              -0.02944351129192568,
+              -0.010870462640932865
+            ],
+            "delta": -0.019879446858848744,
+            "gains": 38,
+            "large_losses": 7,
+            "losses": 72,
+            "n": 111,
+            "new": 0.5974454702573219,
+            "old": 0.6173249171161708,
+            "sum_losses": -2.983873179961498
+          },
+          "known_box": {
+            "ci95": [
+              -0.0253990842138634,
+              0.0014923057208220969
+            ],
+            "delta": -0.011625315459959176,
+            "gains": 32,
+            "large_losses": 9,
+            "losses": 42,
+            "n": 111,
+            "new": 0.6056996016562114,
+            "old": 0.6173249171161708,
+            "sum_losses": -2.691591333783979
+          },
+          "missed": 2
+        }
+      },
+      "source": "373a192f633ae99d85027ad08b6e6c5c8d5c058bd5dfbccb66652f1755c5607d"
+    }
+  }
+}

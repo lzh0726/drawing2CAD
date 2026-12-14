@@ -1,0 +1,78 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/structure_gap_mine/report.json",
+  "sha256": "3ae94a26ab8adc5ec1f959445725952198a6b61168e404ace82b0a102bf025b0",
+  "data": {
+    "bank_n": 80698,
+    "below": {
+      "exact_ast": {
+        "admitted": 0,
+        "bank": 0,
+        "original": 0,
+        "shortlist": 0
+      },
+      "n": 57,
+      "parsed": 57,
+      "sequence": {
+        "admitted": 0,
+        "bank": 0,
+        "original": 0,
+        "shortlist": 0
+      },
+      "structure": {
+        "admitted": 0,
+        "bank": 0,
+        "original": 0,
+        "shortlist": 0
+      }
+    },
+    "excluded": 0,
+    "n": 200,
+    "parsed_bank": 80698,
+    "protocol": "06d06961f903bf45fa3ee66a11dc8fe92f67fb24f8fa8707092014ebbc5bd67d",
+    "remaining": {
+      "exact_ast": {
+        "admitted": 0,
+        "bank": 0,
+        "original": 0,
+        "shortlist": 0
+      },
+      "n": 143,
+      "parsed": 143,
+      "sequence": {
+        "admitted": 0,
+        "bank": 10,
+        "original": 0,
+        "shortlist": 0
+      },
+      "structure": {
+        "admitted": 0,
+        "bank": 2,
+        "original": 0,
+        "shortlist": 0
+      }
+    },
+    "status": "completed",
+    "total": {
+      "exact_ast": {
+        "admitted": 0,
+        "bank": 0,
+        "original": 0,
+        "shortlist": 0
+      },
+      "n": 200,
+      "parsed": 200,
+      "sequence": {
+        "admitted": 0,
+        "bank": 10,
+        "original": 0,
+        "shortlist": 0
+      },
+      "structure": {
+        "admitted": 0,
+        "bank": 2,
+        "original": 0,
+        "shortlist": 0
+      }
+    }
+  }
+}

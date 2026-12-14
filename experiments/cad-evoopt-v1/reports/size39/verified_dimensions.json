@@ -1,0 +1,1993 @@
+{
+  "method": "Development only. Verify source code, final edit, valid single, score, constraints and 32-probe ceiling for each of two solvers. Selected from Stage A before any B revision.",
+  "summaries": {
+    "pilot": {
+      "n": 21,
+      "probes": 635,
+      "modified": 18,
+      "accepted_joint_steps": 17,
+      "visual_gain_but_iou_loss": 5,
+      "before": {
+        "valid_single": 1,
+        "iou_paper_normalized": 0.574313683133365,
+        "iou_scale_aligned": 0.5426931560217774,
+        "iou_raw": 0.18134306351668755
+      },
+      "after": {
+        "valid_single": 1,
+        "iou_paper_normalized": 0.6209243836519233,
+        "iou_scale_aligned": 0.5878865530802979,
+        "iou_raw": 0.19790171811387
+      }
+    },
+    "joint39": {
+      "n": 39,
+      "probes": 1203,
+      "modified": 37,
+      "accepted_joint_steps": 36,
+      "visual_gain_but_iou_loss": 19,
+      "before": {
+        "valid_single": 1,
+        "iou_paper_normalized": 0.5176266376690053,
+        "iou_scale_aligned": 0.4333178323664253,
+        "iou_raw": 0.17640516596576888
+      },
+      "after": {
+        "valid_single": 1,
+        "iou_paper_normalized": 0.5535653550805277,
+        "iou_scale_aligned": 0.5075058934561167,
+        "iou_raw": 0.15555095642067057
+      }
+    },
+    "coordinate39": {
+      "n": 39,
+      "probes": 1140,
+      "modified": 33,
+      "accepted_joint_steps": 0,
+      "visual_gain_but_iou_loss": 13,
+      "before": {
+        "valid_single": 1,
+        "iou_paper_normalized": 0.5176266376690053,
+        "iou_scale_aligned": 0.4333178323664253,
+        "iou_raw": 0.17640516596576888
+      },
+      "after": {
+        "valid_single": 1,
+        "iou_paper_normalized": 0.5338904359880379,
+        "iou_scale_aligned": 0.46574678357491106,
+        "iou_raw": 0.18701161696825452
+      }
+    },
+    "dispatch39": {
+      "n": 39,
+      "probes": 1211,
+      "modified": 38,
+      "accepted_joint_steps": 34,
+      "visual_gain_but_iou_loss": 20,
+      "before": {
+        "valid_single": 1,
+        "iou_paper_normalized": 0.5176266376690053,
+        "iou_scale_aligned": 0.4333178323664253,
+        "iou_raw": 0.17640516596576888
+      },
+      "after": {
+        "valid_single": 1,
+        "iou_paper_normalized": 0.5485489670944077,
+        "iou_scale_aligned": 0.503854528904821,
+        "iou_raw": 0.15617165910880965
+      }
+    },
+    "joint60": {
+      "n": 60,
+      "probes": 1838,
+      "modified": 55,
+      "accepted_joint_steps": 53,
+      "visual_gain_but_iou_loss": 24,
+      "before": {
+        "valid_single": 1,
+        "iou_paper_normalized": 0.5374671035815312,
+        "iou_scale_aligned": 0.4715991956457985,
+        "iou_raw": 0.17813343010859042
+      },
+      "after": {
+        "valid_single": 1,
+        "iou_paper_normalized": 0.5771410150805162,
+        "iou_scale_aligned": 0.5356391243245802,
+        "iou_raw": 0.17037372301329037
+      }
+    }
+  },
+  "sha": {
+    "joint_dimensions": "34ac06955f902d156dd1d80b5da3bcb2dd3a32878a3567bce0889b528e971d1a",
+    "joint_confirm": "b817cbf018dd048701b4ef08a0f59216f5ee5ea5d1e5ecf6c317cb0b9c448d74",
+    "coordinate_control": "12ef4a0d08c78ebb8bc311bfd048f41a243e978171b6885249c03afdb1e47450"
+  },
+  "precommit": "a5100ef8cc74c9cee145824ac8a39af159d2ffb713c13b31f9f7d43dc6928811",
+  "all_cases": {
+    "joint": {
+      "017147fe-fbd1-d03b-8fb1-a44f97184c6f": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.847774885629745,
+          "iou_scale_aligned": 0.8221851147077078,
+          "iou_raw": 0.29769729689931496
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7851375117770611,
+          "iou_scale_aligned": 0.782486812299509,
+          "iou_raw": 0.30338080072826323
+        },
+        "probes": 32,
+        "delta": -0.06263737385268386,
+        "delta_j": 0.01734233592682799,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "198dd5c0-5b52-b4b4-c239-1d41d67239ce": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.21464289630443772,
+          "iou_scale_aligned": 0.019497010932986232,
+          "iou_raw": 0.07982663168362483
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.3022555345330308,
+          "iou_scale_aligned": 0.018008760197435535,
+          "iou_raw": 0.05459795101414295
+        },
+        "probes": 32,
+        "delta": 0.08761263822859305,
+        "delta_j": 0.008068795511854354,
+        "changed": true,
+        "joint_steps": 2
+      },
+      "203a1f35-e02a-5ae1-c524-1a7589d3481c": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.6918811475966102,
+          "iou_scale_aligned": 0.4693076853974492,
+          "iou_raw": 0.0
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.6918811475966102,
+          "iou_scale_aligned": 0.4693076853974492,
+          "iou_raw": 0.0
+        },
+        "probes": 32,
+        "delta": 0.0,
+        "delta_j": 0.0,
+        "changed": false,
+        "joint_steps": 0
+      },
+      "2249a9d5-5fb1-7ee5-2bb0-40d8eac5a1e1": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.36560819401158445,
+          "iou_scale_aligned": 0.3646724021593797,
+          "iou_raw": 0.18712104669267438
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.3537297452684845,
+          "iou_scale_aligned": 0.3537297452684845,
+          "iou_raw": 0.18694447006240547
+        },
+        "probes": 32,
+        "delta": -0.011878448743099956,
+        "delta_j": 0.010309073272733449,
+        "changed": true,
+        "joint_steps": 1
+      },
+      "2556b0f0-9b81-2e13-a7d3-3b7c8c06142e": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.4954175310233963,
+          "iou_scale_aligned": 0.49541750634173554,
+          "iou_raw": 0.17318776893507812
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.554088342729853,
+          "iou_scale_aligned": 0.5540883233824078,
+          "iou_raw": 0.18102141633915478
+        },
+        "probes": 32,
+        "delta": 0.05867081170645666,
+        "delta_j": 0.027117357360140537,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "2be0a1b2-bcf5-cb3d-be02-5517ac4ea835": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.1287094153685742,
+          "iou_scale_aligned": 0.037035519665609244,
+          "iou_raw": 0.0294308100757625
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.1287094153685742,
+          "iou_scale_aligned": 0.037035519665609244,
+          "iou_raw": 0.0294308100757625
+        },
+        "probes": 28,
+        "delta": 0.0,
+        "delta_j": 0.0,
+        "changed": false,
+        "joint_steps": 0
+      },
+      "44bb80b3-a129-4019-c4ae-d876da3a4799": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.9533918826712311,
+          "iou_scale_aligned": 0.9455677829763875,
+          "iou_raw": 0.20672300527321993
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.9656335529455298,
+          "iou_scale_aligned": 0.9656335529455298,
+          "iou_raw": 0.22293178206087585
+        },
+        "probes": 32,
+        "delta": 0.012241670274298677,
+        "delta_j": 0.0180485513884443,
+        "changed": true,
+        "joint_steps": 1
+      },
+      "6e75283c-f9bb-7522-4858-a8665fa37b63": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.595860520020636,
+          "iou_scale_aligned": 0.595860520020636,
+          "iou_raw": 0.0
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.595860520020636,
+          "iou_scale_aligned": 0.595860520020636,
+          "iou_raw": 0.0
+        },
+        "probes": 28,
+        "delta": 0.0,
+        "delta_j": 0.0,
+        "changed": false,
+        "joint_steps": 0
+      },
+      "715ff406-e0ac-afd0-e63b-e7e25d24c3cf": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.717546975674464,
+          "iou_scale_aligned": 0.717546975674464,
+          "iou_raw": 0.07228589511080773
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7372877907585844,
+          "iou_scale_aligned": 0.7372877907585844,
+          "iou_raw": 0.06685388461505391
+        },
+        "probes": 32,
+        "delta": 0.0197408150841204,
+        "delta_j": 0.08831585948999854,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "8011c0fe-de56-1b38-d5b0-099b5222ca58": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7385400387015802,
+          "iou_scale_aligned": 0.7370183000019781,
+          "iou_raw": 0.5337670571782801
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.8998402442689858,
+          "iou_scale_aligned": 0.8961169101762692,
+          "iou_raw": 0.7030880035594553
+        },
+        "probes": 26,
+        "delta": 0.16130020556740554,
+        "delta_j": 0.011437375266482253,
+        "changed": true,
+        "joint_steps": 1
+      },
+      "8903649c-c28b-9008-c558-78b29b238b60": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7798552029804637,
+          "iou_scale_aligned": 0.7798552029804637,
+          "iou_raw": 0.4911532543863488
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7449489758745647,
+          "iou_scale_aligned": 0.7449489758745647,
+          "iou_raw": 0.5373866262299208
+        },
+        "probes": 32,
+        "delta": -0.03490622710589908,
+        "delta_j": 0.0035187483835084077,
+        "changed": true,
+        "joint_steps": 1
+      },
+      "8d3decf5-ca02-802f-1950-40b0406be6c1": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7589442069585289,
+          "iou_scale_aligned": 0.7589442069585289,
+          "iou_raw": 0.23553662067630926
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7399660368963811,
+          "iou_scale_aligned": 0.7399660368963811,
+          "iou_raw": 0.23183825269694128
+        },
+        "probes": 32,
+        "delta": -0.01897817006214786,
+        "delta_j": 0.02686267998584202,
+        "changed": true,
+        "joint_steps": 1
+      },
+      "9d92e846-330c-217f-ad54-abd21ca6a1ed": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7403875142998753,
+          "iou_scale_aligned": 0.740387514299875,
+          "iou_raw": 0.3896103896103895
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.909124243939677,
+          "iou_scale_aligned": 0.909124243939677,
+          "iou_raw": 0.524799703032948
+        },
+        "probes": 32,
+        "delta": 0.16873672963980169,
+        "delta_j": 0.03564268912481683,
+        "changed": true,
+        "joint_steps": 2
+      },
+      "a0b711b5-640a-a9a6-2d57-904f8357d6a1": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.39820600310620574,
+          "iou_scale_aligned": 0.2823188565184445,
+          "iou_raw": 0.2380098326836099
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.3282648158648404,
+          "iou_scale_aligned": 0.24197987393270876,
+          "iou_raw": 0.18974784571582776
+        },
+        "probes": 32,
+        "delta": -0.06994118724136533,
+        "delta_j": 0.037325950233023986,
+        "changed": true,
+        "joint_steps": 2
+      },
+      "a3774146-7751-8b0d-280f-8556b4a8f5fc": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.49659857924620454,
+          "iou_scale_aligned": 0.49659857924620454,
+          "iou_raw": 0.0
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.5437440807404821,
+          "iou_scale_aligned": 0.5437440807404821,
+          "iou_raw": 0.0
+        },
+        "probes": 32,
+        "delta": 0.04714550149427754,
+        "delta_j": 0.0050183978856170874,
+        "changed": true,
+        "joint_steps": 1
+      },
+      "a49f3c0d-e63e-051f-a9f1-cb468d95ec7c": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.21665640339651324,
+          "iou_scale_aligned": 0.21665640339651324,
+          "iou_raw": 0.03847557873920022
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.2389980669173654,
+          "iou_scale_aligned": 0.2389980669173654,
+          "iou_raw": 0.047968799890384564
+        },
+        "probes": 32,
+        "delta": 0.02234166352085215,
+        "delta_j": 0.024742342015236618,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "b3401b24-cb51-41be-0c3e-bfd9b022807f": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.8453614894002363,
+          "iou_scale_aligned": 0.8442340839164745,
+          "iou_raw": 0.3426051560380003
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.8983948148150338,
+          "iou_scale_aligned": 0.8983948148150338,
+          "iou_raw": 0.3123664369515914
+        },
+        "probes": 32,
+        "delta": 0.05303332541479755,
+        "delta_j": 0.03585845024936929,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "d5b4b173-3b6f-4db9-f031-bf20ce18d435": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.11124608662783386,
+          "iou_scale_aligned": 0.11090539551131551,
+          "iou_raw": 0.023383697160799945
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.12687897163058026,
+          "iou_scale_aligned": 0.12652522707846434,
+          "iou_raw": 0.023640071825163107
+        },
+        "probes": 32,
+        "delta": 0.0156328850027464,
+        "delta_j": 0.028442420388968825,
+        "changed": true,
+        "joint_steps": 1
+      },
+      "d6968646-cbbf-2340-667b-2517e0db7a9a": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.6204118909214033,
+          "iou_scale_aligned": 0.6190007338900313,
+          "iou_raw": 0.060922862781792195
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.8737291433526666,
+          "iou_scale_aligned": 0.8714415729882152,
+          "iou_raw": 0.08507653883335682
+        },
+        "probes": 9,
+        "delta": 0.25331725243126335,
+        "delta_j": 0.0259679875759814,
+        "changed": true,
+        "joint_steps": 2
+      },
+      "ece63f2b-836d-dcb0-0dd6-0ae37ee83975": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.5605413217427886,
+          "iou_scale_aligned": 0.5605413217427886,
+          "iou_raw": 0.0
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7402615114542931,
+          "iou_scale_aligned": 0.7402615114542931,
+          "iou_raw": 0.0
+        },
+        "probes": 32,
+        "delta": 0.1797201897115045,
+        "delta_j": 0.07108634478656073,
+        "changed": true,
+        "joint_steps": 2
+      },
+      "fb4319c2-3216-683a-77bb-bedbc842a7dc": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7830051601183513,
+          "iou_scale_aligned": 0.7830051601183513,
+          "iou_raw": 0.408467429925226
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.8806775899371551,
+          "iou_scale_aligned": 0.8806775899371551,
+          "iou_raw": 0.45486268676002234
+        },
+        "probes": 32,
+        "delta": 0.09767242981880375,
+        "delta_j": 0.07800906002607966,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "031d9741-36a0-2b60-e33a-a3b69f99e8a9": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7218626755834993,
+          "iou_scale_aligned": 0.721262096029703,
+          "iou_raw": 0.43417370262984273
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.8875559457489921,
+          "iou_scale_aligned": 0.8869705136913305,
+          "iou_raw": 0.3851773532442716
+        },
+        "probes": 32,
+        "delta": 0.16569327016549285,
+        "delta_j": 0.03927442835455763,
+        "changed": true,
+        "joint_steps": 1
+      },
+      "07f0814c-b6f8-fe79-d8b6-f11ce173276a": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.5289650112772984,
+          "iou_scale_aligned": 0.2591428201050598,
+          "iou_raw": 0.08296556638518865
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.4133153472322391,
+          "iou_scale_aligned": 0.29441684328945744,
+          "iou_raw": 0.08837933840451077
+        },
+        "probes": 32,
+        "delta": -0.11564966404505933,
+        "delta_j": 0.07435486552420373,
+        "changed": true,
+        "joint_steps": 2
+      },
+      "127320d8-fb71-778c-78ca-3945b038d360": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.8754291965691182,
+          "iou_scale_aligned": 0.0,
+          "iou_raw": 0.8754291965691182
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7880025441252906,
+          "iou_scale_aligned": 0.7880025441252906,
+          "iou_raw": 0.0
+        },
+        "probes": 32,
+        "delta": -0.08742665244382763,
+        "delta_j": 0.10769708682835066,
+        "changed": true,
+        "joint_steps": 2
+      },
+      "1c4083c1-24ee-f5b4-f579-da5d81de6b6d": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.44354899037996165,
+          "iou_scale_aligned": 0.04527813574308915,
+          "iou_raw": 0.007056680284509206
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.27781454464304495,
+          "iou_scale_aligned": 0.04289865934839864,
+          "iou_raw": 0.007815325302752892
+        },
+        "probes": 32,
+        "delta": -0.1657344457369167,
+        "delta_j": 0.005892802534702202,
+        "changed": true,
+        "joint_steps": 1
+      },
+      "20c61110-6c73-8db3-f445-74b431f2440b": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.6852151531843569,
+          "iou_scale_aligned": 0.6852150493156142,
+          "iou_raw": 0.20342439762824854
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.6852151531843569,
+          "iou_scale_aligned": 0.6852150493156142,
+          "iou_raw": 0.20342439762824854
+        },
+        "probes": 32,
+        "delta": 0.0,
+        "delta_j": 0.0,
+        "changed": false,
+        "joint_steps": 0
+      },
+      "22984441-bb06-d9d4-5cb0-5848348309a7": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.5839247645575539,
+          "iou_scale_aligned": 0.5839247645575539,
+          "iou_raw": 0.04427618301799668
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.6900476218866104,
+          "iou_scale_aligned": 0.6900476218866104,
+          "iou_raw": 0.05601102348835481
+        },
+        "probes": 32,
+        "delta": 0.10612285732905646,
+        "delta_j": 0.018031079618099577,
+        "changed": true,
+        "joint_steps": 2
+      },
+      "25f2db52-bffb-67cd-f0ed-5a15be48fd43": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.35023193079601656,
+          "iou_scale_aligned": 0.3473127750858794,
+          "iou_raw": 0.2668573681838352
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7259220364831412,
+          "iou_scale_aligned": 0.7259220364831412,
+          "iou_raw": 0.234902064317161
+        },
+        "probes": 32,
+        "delta": 0.3756901056871247,
+        "delta_j": 0.13588657514509994,
+        "changed": true,
+        "joint_steps": 1
+      },
+      "2b7f46cf-dbba-2699-dc22-8fe111ad62bd": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.1516591276980301,
+          "iou_scale_aligned": 0.1516591276980301,
+          "iou_raw": 0.0
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.1529478530017378,
+          "iou_scale_aligned": 0.1529478530017378,
+          "iou_raw": 0.0
+        },
+        "probes": 32,
+        "delta": 0.0012887253037076885,
+        "delta_j": 0.027703194444105184,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "304ef21c-8947-d970-767c-6b41837f964a": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.25900430516574097,
+          "iou_scale_aligned": 0.258932264133053,
+          "iou_raw": 0.042381156210927924
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.28097055022578654,
+          "iou_scale_aligned": 0.1404543310641704,
+          "iou_raw": 0.07395815683764084
+        },
+        "probes": 32,
+        "delta": 0.021966245060045575,
+        "delta_j": 0.03830443008097495,
+        "changed": true,
+        "joint_steps": 1
+      },
+      "3a5c9d93-b79b-bc0a-cf0c-357433fba1e9": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.21856407587974847,
+          "iou_scale_aligned": 0.09907121973068707,
+          "iou_raw": 0.01750724784380134
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.21856407587974847,
+          "iou_scale_aligned": 0.09907121973068707,
+          "iou_raw": 0.01750724784380134
+        },
+        "probes": 12,
+        "delta": 0.0,
+        "delta_j": 0.0,
+        "changed": false,
+        "joint_steps": 0
+      },
+      "3b7ce6a0-d66d-3cb7-0a2b-15497866a814": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7028128761532567,
+          "iou_scale_aligned": 0.7028128761532567,
+          "iou_raw": 0.05001593315520838
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.6800738893211263,
+          "iou_scale_aligned": 0.6800738893211263,
+          "iou_raw": 0.1682854707426123
+        },
+        "probes": 32,
+        "delta": -0.02273898683213038,
+        "delta_j": 0.015564982126237581,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "3f7d09b8-6880-3ee3-bddc-4960646db328": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.768241737594771,
+          "iou_scale_aligned": 0.768241737594771,
+          "iou_raw": 0.1717685257182482
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7544359491470245,
+          "iou_scale_aligned": 0.7544359491470245,
+          "iou_raw": 0.24837344781449472
+        },
+        "probes": 32,
+        "delta": -0.013805788447746492,
+        "delta_j": 0.056359284967934964,
+        "changed": true,
+        "joint_steps": 2
+      },
+      "52e6c762-b55c-e9f5-b357-ed3639e761d3": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.8717013237816804,
+          "iou_scale_aligned": 0.8682725127921456,
+          "iou_raw": 0.20609659180950507
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.873269524516472,
+          "iou_scale_aligned": 0.8693266800198562,
+          "iou_raw": 0.16309830612508874
+        },
+        "probes": 32,
+        "delta": 0.0015682007347915805,
+        "delta_j": 0.018933158795755634,
+        "changed": true,
+        "joint_steps": 1
+      },
+      "5f304d58-ea0a-01a8-97ae-db2460401112": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.6983848950363554,
+          "iou_scale_aligned": 0.6983848950363554,
+          "iou_raw": 0.4226919258703277
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.6779360929441515,
+          "iou_scale_aligned": 0.6779360929441515,
+          "iou_raw": 0.4022602462987587
+        },
+        "probes": 32,
+        "delta": -0.0204488020922039,
+        "delta_j": 0.00439751272152844,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "6122a671-7d04-e041-b489-fec5ce83f3a2": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7541047367176559,
+          "iou_scale_aligned": 0.7541047367176559,
+          "iou_raw": 0.2416448553094382
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7423950437950115,
+          "iou_scale_aligned": 0.7423950437950115,
+          "iou_raw": 0.2355635237348762
+        },
+        "probes": 32,
+        "delta": -0.011709692922644344,
+        "delta_j": 0.011258378209361375,
+        "changed": true,
+        "joint_steps": 1
+      },
+      "628da2be-4810-f3c2-2e74-d5da90accf70": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.3517897046312901,
+          "iou_scale_aligned": 0.28126116878614454,
+          "iou_raw": 0.07662793005358444
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.33783128557595904,
+          "iou_scale_aligned": 0.2803014261822332,
+          "iou_raw": 0.07139101592390683
+        },
+        "probes": 32,
+        "delta": -0.013958419055331073,
+        "delta_j": 0.019695072382666212,
+        "changed": true,
+        "joint_steps": 2
+      },
+      "63500587-a0b6-55db-c0e1-002d54bde215": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.9008350973428341,
+          "iou_scale_aligned": 0.9008350973428341,
+          "iou_raw": 0.14737108957177128
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.9097967120538865,
+          "iou_scale_aligned": 0.9097967120538865,
+          "iou_raw": 0.14664366629960035
+        },
+        "probes": 32,
+        "delta": 0.00896161471105239,
+        "delta_j": 0.00491897615757686,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "6cd2e338-2ef4-a191-ace1-52a4bde9ed96": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.16548325027666022,
+          "iou_scale_aligned": 0.16548325027666022,
+          "iou_raw": 0.009204047227755975
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.4445804004937896,
+          "iou_scale_aligned": 0.4445804004937896,
+          "iou_raw": 0.010581293887158059
+        },
+        "probes": 32,
+        "delta": 0.2790971502171294,
+        "delta_j": 0.12999026812468895,
+        "changed": true,
+        "joint_steps": 1
+      },
+      "731f879a-c6c1-c43f-d8a8-4ebbbab4b394": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.1471759601178237,
+          "iou_scale_aligned": 0.1471759601178237,
+          "iou_raw": 0.0
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.15681310795640882,
+          "iou_scale_aligned": 0.1420765067857727,
+          "iou_raw": 0.1376543403683812
+        },
+        "probes": 32,
+        "delta": 0.00963714783858513,
+        "delta_j": 0.0655207183580736,
+        "changed": true,
+        "joint_steps": 1
+      },
+      "745ad3fc-dd7d-49d5-867f-c1d927c5328c": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.8445833158282504,
+          "iou_scale_aligned": 0.22977502852758952,
+          "iou_raw": 0.09443326279463707
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7220442089146137,
+          "iou_scale_aligned": 0.2585944243920664,
+          "iou_raw": 0.12064614448431017
+        },
+        "probes": 32,
+        "delta": -0.12253910691363668,
+        "delta_j": 0.04637219972739326,
+        "changed": true,
+        "joint_steps": 2
+      },
+      "78b84d3f-597c-6dcd-5ae1-be90d13c8e5e": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.19623420893648397,
+          "iou_scale_aligned": 0.19577856996667495,
+          "iou_raw": 0.031145495158004237
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.18148581591314358,
+          "iou_scale_aligned": 0.16129845355552216,
+          "iou_raw": 0.02710315800964197
+        },
+        "probes": 32,
+        "delta": -0.014748393023340384,
+        "delta_j": 0.02674299957234605,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "897c92f1-5d8a-c623-c490-24d34bde5b5a": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.6390880299561121,
+          "iou_scale_aligned": 0.6340903037252172,
+          "iou_raw": 0.5958626564000257
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.8296416222790854,
+          "iou_scale_aligned": 0.8296416222790854,
+          "iou_raw": 0.5347947753185567
+        },
+        "probes": 32,
+        "delta": 0.1905535923229733,
+        "delta_j": 0.08556973442128712,
+        "changed": true,
+        "joint_steps": 1
+      },
+      "8a597c4a-96a9-2806-8c7f-93ee75914858": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.36072803752556754,
+          "iou_scale_aligned": 0.2926915364425646,
+          "iou_raw": 0.24283371989926886
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.3606431771258471,
+          "iou_scale_aligned": 0.24897579883769766,
+          "iou_raw": 0.23192657571916478
+        },
+        "probes": 32,
+        "delta": -8.486039972044335e-05,
+        "delta_j": 0.034285830566226916,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "8d27d2a2-d912-7861-6ffa-c5408dd68f66": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.5806913963414673,
+          "iou_scale_aligned": 0.5806913963414673,
+          "iou_raw": 0.0
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.709142627733842,
+          "iou_scale_aligned": 0.709142627733842,
+          "iou_raw": 0.0
+        },
+        "probes": 32,
+        "delta": 0.1284512313923747,
+        "delta_j": 0.015165471791956264,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "910a03dd-821c-0cb3-bd4c-3af9e0ae8cd4": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.15313687784877797,
+          "iou_scale_aligned": 0.06319046713467777,
+          "iou_raw": 0.025556028216028696
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.11495265569397822,
+          "iou_scale_aligned": 0.07775657665552038,
+          "iou_raw": 0.02760617409862461
+        },
+        "probes": 25,
+        "delta": -0.038184222154799746,
+        "delta_j": 0.03705958031497658,
+        "changed": true,
+        "joint_steps": 2
+      },
+      "99419dfb-9824-6d72-92ff-e2713d653042": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.4379793905166638,
+          "iou_scale_aligned": 0.4379793905166638,
+          "iou_raw": 0.21021941241090647
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.432159834248491,
+          "iou_scale_aligned": 0.432159834248491,
+          "iou_raw": 0.22291222992672535
+        },
+        "probes": 32,
+        "delta": -0.005819556268172765,
+        "delta_j": 0.011724868487794304,
+        "changed": true,
+        "joint_steps": 1
+      },
+      "ad64bf8f-f631-56fc-fa18-18db61a64528": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7950178898276878,
+          "iou_scale_aligned": 0.7931766538646583,
+          "iou_raw": 0.0888964239884232
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7833923653457536,
+          "iou_scale_aligned": 0.7783371222594004,
+          "iou_raw": 0.08528366240531791
+        },
+        "probes": 32,
+        "delta": -0.011625524481934213,
+        "delta_j": 0.021065007894388255,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "b1bdf6be-03d9-7209-6e2e-8cea7f0e833e": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.3611380188956883,
+          "iou_scale_aligned": 0.3611380188956883,
+          "iou_raw": 0.2166090770438262
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.471139680587556,
+          "iou_scale_aligned": 0.471139680587556,
+          "iou_raw": 0.22991240232645738
+        },
+        "probes": 32,
+        "delta": 0.1100016616918677,
+        "delta_j": 0.05475005522169685,
+        "changed": true,
+        "joint_steps": 1
+      },
+      "b92f33f3-9198-5a33-c6c4-bda193622ac0": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.422120692937385,
+          "iou_scale_aligned": 0.32283405817379945,
+          "iou_raw": 0.422120692937385
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.4960872978059999,
+          "iou_scale_aligned": 0.3554669071739521,
+          "iou_raw": 0.4960872978059999
+        },
+        "probes": 32,
+        "delta": 0.0739666048686149,
+        "delta_j": 0.10901701052981727,
+        "changed": true,
+        "joint_steps": 2
+      },
+      "c50416de-b8dd-6605-8b80-cc8df48e529b": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.2840174034491532,
+          "iou_scale_aligned": 0.13386349063795408,
+          "iou_raw": 0.12344381532892994
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.23708684123005422,
+          "iou_scale_aligned": 0.14983365734394113,
+          "iou_raw": 0.09821669827783058
+        },
+        "probes": 32,
+        "delta": -0.046930562219099,
+        "delta_j": 0.044155597915967904,
+        "changed": true,
+        "joint_steps": 2
+      },
+      "c7cc19bb-be78-5a27-b99b-65ce5aafbf55": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.5438930682989429,
+          "iou_scale_aligned": 0.5386280285281378,
+          "iou_raw": 0.0
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.8012187059828451,
+          "iou_scale_aligned": 0.8012187059828451,
+          "iou_raw": 0.0
+        },
+        "probes": 32,
+        "delta": 0.25732563768390215,
+        "delta_j": 0.0830531198629646,
+        "changed": true,
+        "joint_steps": 1
+      },
+      "d381b17f-9056-f76f-b4d3-d47330749336": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7044788185480081,
+          "iou_scale_aligned": 0.6934178416268832,
+          "iou_raw": 0.01176634375738497
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.8672138941029023,
+          "iou_scale_aligned": 0.8672138941029023,
+          "iou_raw": 0.01074809191927364
+        },
+        "probes": 32,
+        "delta": 0.1627350755548942,
+        "delta_j": 0.05051765116053486,
+        "changed": true,
+        "joint_steps": 1
+      },
+      "d66c5ef3-c857-b4ee-9442-ffa3a1dfdfd1": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.45457154937558025,
+          "iou_scale_aligned": 0.45452826140390296,
+          "iou_raw": 0.31752458048247817
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.43101619822319737,
+          "iou_scale_aligned": 0.4309736352610044,
+          "iou_raw": 0.28823282140126477
+        },
+        "probes": 32,
+        "delta": -0.023555351152382886,
+        "delta_j": 0.021232021452634253,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "e1ae817c-2f8f-b9e5-a9dc-a9bb2d91dd3a": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.6059488838208229,
+          "iou_scale_aligned": 0.5995702287042722,
+          "iou_raw": 0.14041726752166633
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.6888446085104145,
+          "iou_scale_aligned": 0.6840597607998629,
+          "iou_raw": 0.1500432055008242
+        },
+        "probes": 32,
+        "delta": 0.08289572468959161,
+        "delta_j": 0.027929096320607805,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "e2551146-3f63-a1df-9112-03f9cc30b5d1": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7827689369514652,
+          "iou_scale_aligned": 0.7765355547379819,
+          "iou_raw": 0.006666666666666906
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.8993117249757999,
+          "iou_scale_aligned": 0.8993117249757999,
+          "iou_raw": 0.007811816524943658
+        },
+        "probes": 19,
+        "delta": 0.11654278802433471,
+        "delta_j": 0.15221488222163537,
+        "changed": true,
+        "joint_steps": 2
+      },
+      "e4e75996-2e6b-88e7-2990-c83d44cb3439": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.6182399744187747,
+          "iou_scale_aligned": 0.6182399744187747,
+          "iou_raw": 0.15952103575186088
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.6093635834708716,
+          "iou_scale_aligned": 0.6093635834708716,
+          "iou_raw": 0.17870202571717891
+        },
+        "probes": 32,
+        "delta": -0.008876390947903046,
+        "delta_j": 0.0072805651212666245,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "e66ce745-4d17-d51b-7d50-9b0b87327bc8": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.42444883523898724,
+          "iou_scale_aligned": 0.4243462504890476,
+          "iou_raw": 0.2917259356182201
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.6478196766330825,
+          "iou_scale_aligned": 0.6478196766330825,
+          "iou_raw": 0.2911137230277494
+        },
+        "probes": 32,
+        "delta": 0.22337084139409524,
+        "delta_j": 0.1180697437269993,
+        "changed": true,
+        "joint_steps": 2
+      },
+      "f2312a5e-8b52-f978-f722-8f058da097b6": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.2572864665836774,
+          "iou_scale_aligned": 0.2571239935988423,
+          "iou_raw": 0.05943440017190872
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.25538344023983317,
+          "iou_scale_aligned": 0.2549322153868333,
+          "iou_raw": 0.060707068772175424
+        },
+        "probes": 32,
+        "delta": -0.0019030263438442052,
+        "delta_j": 0.0033992118834640372,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "fcdd283b-00fb-416e-ac2a-c575988653fe": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.5421322610480578,
+          "iou_scale_aligned": 0.05342592733947164,
+          "iou_raw": 0.5421322610480578
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.3536132109084945,
+          "iou_scale_aligned": 0.11862057042898601,
+          "iou_raw": 0.3536132109084945
+        },
+        "probes": 27,
+        "delta": -0.18851905013956327,
+        "delta_j": 0.023061403269017733,
+        "changed": true,
+        "joint_steps": 1
+      }
+    },
+    "coordinate": {
+      "031d9741-36a0-2b60-e33a-a3b69f99e8a9": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7218626755834993,
+          "iou_scale_aligned": 0.721262096029703,
+          "iou_raw": 0.43417370262984273
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7468269982012551,
+          "iou_scale_aligned": 0.7462217968170594,
+          "iou_raw": 0.5261560646704867
+        },
+        "probes": 32,
+        "delta": 0.02496432261775583,
+        "delta_j": 0.03224623548828931,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "07f0814c-b6f8-fe79-d8b6-f11ce173276a": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.5289650112772984,
+          "iou_scale_aligned": 0.2591428201050598,
+          "iou_raw": 0.08296556638518865
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.388810994971914,
+          "iou_scale_aligned": 0.20059229785267582,
+          "iou_raw": 0.06669403526928402
+        },
+        "probes": 32,
+        "delta": -0.14015401630538443,
+        "delta_j": 0.040309403566190005,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "127320d8-fb71-778c-78ca-3945b038d360": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.8754291965691182,
+          "iou_scale_aligned": 0.0,
+          "iou_raw": 0.8754291965691182
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.9516494354368611,
+          "iou_scale_aligned": 0.0,
+          "iou_raw": 0.9516494354368611
+        },
+        "probes": 32,
+        "delta": 0.07622023886774287,
+        "delta_j": 0.10253242424865039,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "1c4083c1-24ee-f5b4-f579-da5d81de6b6d": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.44354899037996165,
+          "iou_scale_aligned": 0.04527813574308915,
+          "iou_raw": 0.007056680284509206
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.3403810677734923,
+          "iou_scale_aligned": 0.04406442362075992,
+          "iou_raw": 0.0075929935478603675
+        },
+        "probes": 32,
+        "delta": -0.10316792260646934,
+        "delta_j": 0.005869610714792861,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "20c61110-6c73-8db3-f445-74b431f2440b": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.6852151531843569,
+          "iou_scale_aligned": 0.6852150493156142,
+          "iou_raw": 0.20342439762824854
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.6852151531843569,
+          "iou_scale_aligned": 0.6852150493156142,
+          "iou_raw": 0.20342439762824854
+        },
+        "probes": 20,
+        "delta": 0.0,
+        "delta_j": 0.0,
+        "changed": false,
+        "joint_steps": 0
+      },
+      "22984441-bb06-d9d4-5cb0-5848348309a7": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.5839247645575539,
+          "iou_scale_aligned": 0.5839247645575539,
+          "iou_raw": 0.04427618301799668
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.5839247645575539,
+          "iou_scale_aligned": 0.5839247645575539,
+          "iou_raw": 0.04427618301799668
+        },
+        "probes": 30,
+        "delta": 0.0,
+        "delta_j": 0.0,
+        "changed": false,
+        "joint_steps": 0
+      },
+      "25f2db52-bffb-67cd-f0ed-5a15be48fd43": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.35023193079601656,
+          "iou_scale_aligned": 0.3473127750858794,
+          "iou_raw": 0.2668573681838352
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7651010763000807,
+          "iou_scale_aligned": 0.7651010763000807,
+          "iou_raw": 0.21525873814196386
+        },
+        "probes": 32,
+        "delta": 0.4148691455040642,
+        "delta_j": 0.1417015395796376,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "2b7f46cf-dbba-2699-dc22-8fe111ad62bd": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.1516591276980301,
+          "iou_scale_aligned": 0.1516591276980301,
+          "iou_raw": 0.0
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.15474905888313834,
+          "iou_scale_aligned": 0.15474905888313834,
+          "iou_raw": 0.0
+        },
+        "probes": 32,
+        "delta": 0.0030899311851082245,
+        "delta_j": 0.02859284643243809,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "304ef21c-8947-d970-767c-6b41837f964a": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.25900430516574097,
+          "iou_scale_aligned": 0.258932264133053,
+          "iou_raw": 0.042381156210927924
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.29694527067639215,
+          "iou_scale_aligned": 0.29690478817827365,
+          "iou_raw": 0.03844557690192001
+        },
+        "probes": 10,
+        "delta": 0.03794096551065118,
+        "delta_j": 0.002528011297393995,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "3a5c9d93-b79b-bc0a-cf0c-357433fba1e9": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.21856407587974847,
+          "iou_scale_aligned": 0.09907121973068707,
+          "iou_raw": 0.01750724784380134
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.134034548618786,
+          "iou_scale_aligned": 0.07504079990200786,
+          "iou_raw": 0.006317031983549055
+        },
+        "probes": 20,
+        "delta": -0.08452952726096247,
+        "delta_j": 0.0272279675040763,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "3b7ce6a0-d66d-3cb7-0a2b-15497866a814": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7028128761532567,
+          "iou_scale_aligned": 0.7028128761532567,
+          "iou_raw": 0.05001593315520838
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7261618430592938,
+          "iou_scale_aligned": 0.7261618430592938,
+          "iou_raw": 0.04020042086233309
+        },
+        "probes": 32,
+        "delta": 0.02334896690603705,
+        "delta_j": 0.01835763351873343,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "3f7d09b8-6880-3ee3-bddc-4960646db328": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.768241737594771,
+          "iou_scale_aligned": 0.768241737594771,
+          "iou_raw": 0.1717685257182482
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7388691205007494,
+          "iou_scale_aligned": 0.7388691205007494,
+          "iou_raw": 0.25359197173997766
+        },
+        "probes": 32,
+        "delta": -0.029372617094021614,
+        "delta_j": 0.06267092106847716,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "52e6c762-b55c-e9f5-b357-ed3639e761d3": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.8717013237816804,
+          "iou_scale_aligned": 0.8682725127921456,
+          "iou_raw": 0.20609659180950507
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.8845944212315967,
+          "iou_scale_aligned": 0.8811520216113675,
+          "iou_raw": 0.19849592682276482
+        },
+        "probes": 32,
+        "delta": 0.012893097449916291,
+        "delta_j": 0.01367906595511481,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "5f304d58-ea0a-01a8-97ae-db2460401112": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.6983848950363554,
+          "iou_scale_aligned": 0.6983848950363554,
+          "iou_raw": 0.4226919258703277
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.6983848950363554,
+          "iou_scale_aligned": 0.6983848950363554,
+          "iou_raw": 0.4226919258703277
+        },
+        "probes": 32,
+        "delta": 0.0,
+        "delta_j": 0.0,
+        "changed": false,
+        "joint_steps": 0
+      },
+      "6122a671-7d04-e041-b489-fec5ce83f3a2": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7541047367176559,
+          "iou_scale_aligned": 0.7541047367176559,
+          "iou_raw": 0.2416448553094382
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7336276676791288,
+          "iou_scale_aligned": 0.7336276676791288,
+          "iou_raw": 0.2183617965153483
+        },
+        "probes": 32,
+        "delta": -0.020477069038527085,
+        "delta_j": 0.013938314214466008,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "628da2be-4810-f3c2-2e74-d5da90accf70": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.3517897046312901,
+          "iou_scale_aligned": 0.28126116878614454,
+          "iou_raw": 0.07662793005358444
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.3396749775006202,
+          "iou_scale_aligned": 0.27731731032470275,
+          "iou_raw": 0.06324045933501975
+        },
+        "probes": 32,
+        "delta": -0.012114727130669911,
+        "delta_j": 0.020591479689207715,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "63500587-a0b6-55db-c0e1-002d54bde215": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.9008350973428341,
+          "iou_scale_aligned": 0.9008350973428341,
+          "iou_raw": 0.14737108957177128
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.9016502052210492,
+          "iou_scale_aligned": 0.9016502052210492,
+          "iou_raw": 0.14661961918312888
+        },
+        "probes": 32,
+        "delta": 0.0008151078782151489,
+        "delta_j": 0.006272896585103438,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "6cd2e338-2ef4-a191-ace1-52a4bde9ed96": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.16548325027666022,
+          "iou_scale_aligned": 0.16548325027666022,
+          "iou_raw": 0.009204047227755975
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.18458186579450828,
+          "iou_scale_aligned": 0.18458186579450828,
+          "iou_raw": 0.00807636727602926
+        },
+        "probes": 30,
+        "delta": 0.019098615517848055,
+        "delta_j": 0.04369768490877135,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "731f879a-c6c1-c43f-d8a8-4ebbbab4b394": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.1471759601178237,
+          "iou_scale_aligned": 0.1471759601178237,
+          "iou_raw": 0.0
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.14622922578532332,
+          "iou_scale_aligned": 0.14617264518972833,
+          "iou_raw": 0.0
+        },
+        "probes": 32,
+        "delta": -0.0009467343325003652,
+        "delta_j": 0.04358010734677209,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "745ad3fc-dd7d-49d5-867f-c1d927c5328c": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.8445833158282504,
+          "iou_scale_aligned": 0.22977502852758952,
+          "iou_raw": 0.09443326279463707
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.5595010170078908,
+          "iou_scale_aligned": 0.2912696407573598,
+          "iou_raw": 0.04707429780150523
+        },
+        "probes": 32,
+        "delta": -0.2850822988203596,
+        "delta_j": 0.0825338886337823,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "78b84d3f-597c-6dcd-5ae1-be90d13c8e5e": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.19623420893648397,
+          "iou_scale_aligned": 0.19577856996667495,
+          "iou_raw": 0.031145495158004237
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.19623420893648397,
+          "iou_scale_aligned": 0.19577856996667495,
+          "iou_raw": 0.031145495158004237
+        },
+        "probes": 32,
+        "delta": 0.0,
+        "delta_j": 0.0,
+        "changed": false,
+        "joint_steps": 0
+      },
+      "897c92f1-5d8a-c623-c490-24d34bde5b5a": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.6390880299561121,
+          "iou_scale_aligned": 0.6340903037252172,
+          "iou_raw": 0.5958626564000257
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.755798444623508,
+          "iou_scale_aligned": 0.7425223198814754,
+          "iou_raw": 0.7466576740380259
+        },
+        "probes": 32,
+        "delta": 0.11671041466739585,
+        "delta_j": 0.0683691358770726,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "8a597c4a-96a9-2806-8c7f-93ee75914858": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.36072803752556754,
+          "iou_scale_aligned": 0.2926915364425646,
+          "iou_raw": 0.24283371989926886
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.40839673014956906,
+          "iou_scale_aligned": 0.3012005789718842,
+          "iou_raw": 0.26021473121288424
+        },
+        "probes": 32,
+        "delta": 0.04766869262400153,
+        "delta_j": 0.029004017105500046,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "8d27d2a2-d912-7861-6ffa-c5408dd68f66": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.5806913963414673,
+          "iou_scale_aligned": 0.5806913963414673,
+          "iou_raw": 0.0
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.5806913963414673,
+          "iou_scale_aligned": 0.5806913963414673,
+          "iou_raw": 0.0
+        },
+        "probes": 32,
+        "delta": 0.0,
+        "delta_j": 0.0,
+        "changed": false,
+        "joint_steps": 0
+      },
+      "910a03dd-821c-0cb3-bd4c-3af9e0ae8cd4": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.15313687784877797,
+          "iou_scale_aligned": 0.06319046713467777,
+          "iou_raw": 0.025556028216028696
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.16447696311834265,
+          "iou_scale_aligned": 0.06688051291674596,
+          "iou_raw": 0.026174707822744888
+        },
+        "probes": 20,
+        "delta": 0.011340085269564676,
+        "delta_j": 0.011492288089518965,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "99419dfb-9824-6d72-92ff-e2713d653042": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.4379793905166638,
+          "iou_scale_aligned": 0.4379793905166638,
+          "iou_raw": 0.21021941241090647
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.42737120247761023,
+          "iou_scale_aligned": 0.42737120247761023,
+          "iou_raw": 0.17324812771815465
+        },
+        "probes": 20,
+        "delta": -0.010608188039053557,
+        "delta_j": 0.012708626198297601,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "ad64bf8f-f631-56fc-fa18-18db61a64528": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7950178898276878,
+          "iou_scale_aligned": 0.7931766538646583,
+          "iou_raw": 0.0888964239884232
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7964008057549826,
+          "iou_scale_aligned": 0.7951110781998108,
+          "iou_raw": 0.08879454995085714
+        },
+        "probes": 32,
+        "delta": 0.001382915927294781,
+        "delta_j": 0.0042699088323816525,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "b1bdf6be-03d9-7209-6e2e-8cea7f0e833e": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.3611380188956883,
+          "iou_scale_aligned": 0.3611380188956883,
+          "iou_raw": 0.2166090770438262
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.5643685179550785,
+          "iou_scale_aligned": 0.5643685179550785,
+          "iou_raw": 0.28218821241571973
+        },
+        "probes": 32,
+        "delta": 0.20323049905939017,
+        "delta_j": 0.07433718871321948,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "b92f33f3-9198-5a33-c6c4-bda193622ac0": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.422120692937385,
+          "iou_scale_aligned": 0.32283405817379945,
+          "iou_raw": 0.422120692937385
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.49812395461328496,
+          "iou_scale_aligned": 0.3580886513550859,
+          "iou_raw": 0.49812395461328496
+        },
+        "probes": 32,
+        "delta": 0.07600326167589994,
+        "delta_j": 0.10767044965741313,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "c50416de-b8dd-6605-8b80-cc8df48e529b": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.2840174034491532,
+          "iou_scale_aligned": 0.13386349063795408,
+          "iou_raw": 0.12344381532892994
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.22306033087880875,
+          "iou_scale_aligned": 0.12144917768845682,
+          "iou_raw": 0.07851871555092546
+        },
+        "probes": 32,
+        "delta": -0.06095707257034447,
+        "delta_j": 0.028965383565521252,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "c7cc19bb-be78-5a27-b99b-65ce5aafbf55": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.5438930682989429,
+          "iou_scale_aligned": 0.5386280285281378,
+          "iou_raw": 0.0
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.67878420507,
+          "iou_scale_aligned": 0.671020566719477,
+          "iou_raw": 0.0
+        },
+        "probes": 32,
+        "delta": 0.13489113677105713,
+        "delta_j": 0.03888262756904304,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "d381b17f-9056-f76f-b4d3-d47330749336": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7044788185480081,
+          "iou_scale_aligned": 0.6934178416268832,
+          "iou_raw": 0.01176634375738497
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7044788185480081,
+          "iou_scale_aligned": 0.6934178416268832,
+          "iou_raw": 0.01176634375738497
+        },
+        "probes": 32,
+        "delta": 0.0,
+        "delta_j": 0.0,
+        "changed": false,
+        "joint_steps": 0
+      },
+      "d66c5ef3-c857-b4ee-9442-ffa3a1dfdfd1": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.45457154937558025,
+          "iou_scale_aligned": 0.45452826140390296,
+          "iou_raw": 0.31752458048247817
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.4609101461855056,
+          "iou_scale_aligned": 0.4608668739628387,
+          "iou_raw": 0.3153042603993201
+        },
+        "probes": 32,
+        "delta": 0.006338596809925323,
+        "delta_j": 0.00426179619273559,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "e1ae817c-2f8f-b9e5-a9dc-a9bb2d91dd3a": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.6059488838208229,
+          "iou_scale_aligned": 0.5995702287042722,
+          "iou_raw": 0.14041726752166633
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.8056556358544047,
+          "iou_scale_aligned": 0.8056556358544047,
+          "iou_raw": 0.1786886018302265
+        },
+        "probes": 32,
+        "delta": 0.1997067520335818,
+        "delta_j": 0.03361449495686064,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "e2551146-3f63-a1df-9112-03f9cc30b5d1": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.7827689369514652,
+          "iou_scale_aligned": 0.7765355547379819,
+          "iou_raw": 0.006666666666666906
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.773498059520035,
+          "iou_scale_aligned": 0.7672651351453845,
+          "iou_raw": 0.00677747843914696
+        },
+        "probes": 10,
+        "delta": -0.00927087743143018,
+        "delta_j": 0.004205502702160802,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "e4e75996-2e6b-88e7-2990-c83d44cb3439": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.6182399744187747,
+          "iou_scale_aligned": 0.6182399744187747,
+          "iou_raw": 0.15952103575186088
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.6460180229883455,
+          "iou_scale_aligned": 0.6460180229883455,
+          "iou_raw": 0.16053350428508056
+        },
+        "probes": 32,
+        "delta": 0.02777804856957089,
+        "delta_j": 0.0035342675159586445,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "e66ce745-4d17-d51b-7d50-9b0b87327bc8": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.42444883523898724,
+          "iou_scale_aligned": 0.4243462504890476,
+          "iou_raw": 0.2917259356182201
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.5100290948621158,
+          "iou_scale_aligned": 0.47603677659335897,
+          "iou_raw": 0.49479979499922366
+        },
+        "probes": 32,
+        "delta": 0.08558025962312854,
+        "delta_j": 0.08298254466626143,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "f2312a5e-8b52-f978-f722-8f058da097b6": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.2572864665836774,
+          "iou_scale_aligned": 0.2571239935988423,
+          "iou_raw": 0.05943440017190872
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.244895032709186,
+          "iou_scale_aligned": 0.24259985896662106,
+          "iou_raw": 0.06072784203994277
+        },
+        "probes": 32,
+        "delta": -0.012391433874491375,
+        "delta_j": 0.0021864615378883734,
+        "changed": true,
+        "joint_steps": 0
+      },
+      "fcdd283b-00fb-416e-ac2a-c575988653fe": {
+        "before": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.5421322610480578,
+          "iou_scale_aligned": 0.05342592733947164,
+          "iou_raw": 0.5421322610480578
+        },
+        "after": {
+          "valid_single": true,
+          "iou_paper_normalized": 0.42162182552639516,
+          "iou_scale_aligned": 0.1167805712085211,
+          "iou_raw": 0.42162182552639516
+        },
+        "probes": 20,
+        "delta": -0.12051043552166263,
+        "delta_j": 0.02481188633030984,
+        "changed": true,
+        "joint_steps": 0
+      }
+    }
+  }
+}

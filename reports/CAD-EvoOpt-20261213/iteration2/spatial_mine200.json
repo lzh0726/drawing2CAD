@@ -1,0 +1,90 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/spatial_mine200/report.json",
+  "sha256": "80c6d75cd0e1928a3fd2cccb8b39600336882a46b8fcf124f6446e338b23491e",
+  "data": {
+    "methods": {
+      "first": {
+        "ci95": [
+          -0.03255191499463075,
+          0.007592197523203875
+        ],
+        "delta": -0.011938620914370802,
+        "gain": 39,
+        "hurt": 40,
+        "mean": {
+          "iou_paper_normalized": 0.6582461512241526,
+          "iou_raw": 0.44454326093765567,
+          "iou_scale_aligned": 0.5868767648719128,
+          "iou_translation_aligned": 0.545175457662911,
+          "valid_single": 1
+        },
+        "switches": 80,
+        "timeouts": 0
+      },
+      "oracle": {
+        "ci95": [
+          0.06891942569432795,
+          0.11171898489423199
+        ],
+        "delta": 0.08944977179124265,
+        "gain": 110,
+        "hurt": 0,
+        "mean": {
+          "iou_paper_normalized": 0.759634543929766,
+          "iou_raw": 0.4991718686557205,
+          "iou_scale_aligned": 0.6923292313062768,
+          "iou_translation_aligned": 0.6094439469011593,
+          "valid_single": 1
+        },
+        "switches": 110,
+        "timeouts": 0
+      },
+      "spatial": {
+        "ci95": [
+          -0.015544052583934086,
+          0.023545633512722288
+        ],
+        "delta": 0.004509175838905802,
+        "gain": 49,
+        "hurt": 34,
+        "mean": {
+          "iou_paper_normalized": 0.6746939479774292,
+          "iou_raw": 0.4520192565727492,
+          "iou_scale_aligned": 0.6040775936305226,
+          "iou_translation_aligned": 0.5597022324130255,
+          "valid_single": 1
+        },
+        "switches": 84,
+        "timeouts": 0
+      },
+      "value": {
+        "ci95": [
+          0,
+          0
+        ],
+        "delta": 0,
+        "gain": 0,
+        "hurt": 0,
+        "mean": {
+          "iou_paper_normalized": 0.6701847721385235,
+          "iou_raw": 0.4321025181145511,
+          "iou_scale_aligned": 0.6067619901835601,
+          "iou_translation_aligned": 0.5577282056014357,
+          "valid_single": 1
+        },
+        "switches": 0,
+        "timeouts": 0
+      }
+    },
+    "n": 200,
+    "pass_gate": false,
+    "protocol": "cefa7b6ae8da8f5abcbca478da6b23beb181387264decf319aa55ce199f89b22",
+    "sample": "training neighbors only",
+    "scoring": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+    "seal": "c2305fe183226901c7515799062cb1268aacc776918f06d18c3cf1a7a100eb5f",
+    "split": "dev_mine",
+    "timeouts": 0,
+    "total_candidates": 600,
+    "usable": 593
+  }
+}

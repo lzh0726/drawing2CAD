@@ -1,0 +1,343 @@
+{
+  "status": "completed",
+  "split": "dev",
+  "scorer": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+  "seal_sha256": "2e08147f962652774f640ec39dfec63c9f0937e8eb483718fdbdab96981a920e",
+  "plan_sha256": "a4d0414e33a6ea200fe4841bbf0b5b351faa67b3613d873a2dfba09c0a4052cd",
+  "choices_sha256": "e309b982c2b4e1289f03133173a3548cca96dd66b6175a0bfd462b5d2edf15b1",
+  "cases": [
+    {
+      "id": "031d9741-36a0-2b60-e33a-a3b69f99e8a9",
+      "pilot": false,
+      "n_params": 6,
+      "trials": 32,
+      "balanced": 0.740263925234621,
+      "reused": 26,
+      "changed": false
+    },
+    {
+      "id": "07f0814c-b6f8-fe79-d8b6-f11ce173276a",
+      "pilot": false,
+      "n_params": 8,
+      "trials": 32,
+      "balanced": 0.3963614822932953,
+      "reused": 18,
+      "changed": true
+    },
+    {
+      "id": "127320d8-fb71-778c-78ca-3945b038d360",
+      "pilot": false,
+      "n_params": 6,
+      "trials": 32,
+      "balanced": 0.9516494354368611,
+      "reused": 26,
+      "changed": false
+    },
+    {
+      "id": "198dd5c0-5b52-b4b4-c239-1d41d67239ce",
+      "pilot": true,
+      "n_params": 8,
+      "trials": 32,
+      "balanced": 0.22992002383818036,
+      "reused": 19,
+      "changed": true
+    },
+    {
+      "id": "1c4083c1-24ee-f5b4-f579-da5d81de6b6d",
+      "pilot": false,
+      "n_params": 8,
+      "trials": 32,
+      "balanced": 0.27318473619529926,
+      "reused": 19,
+      "changed": true
+    },
+    {
+      "id": "203a1f35-e02a-5ae1-c524-1a7589d3481c",
+      "pilot": true,
+      "n_params": 8,
+      "trials": 32,
+      "balanced": 0.6918811475966102,
+      "reused": 32,
+      "changed": false
+    },
+    {
+      "id": "2b7f46cf-dbba-2699-dc22-8fe111ad62bd",
+      "pilot": false,
+      "n_params": 6,
+      "trials": 32,
+      "balanced": 0.15350251600592146,
+      "reused": 22,
+      "changed": true
+    },
+    {
+      "id": "2be0a1b2-bcf5-cb3d-be02-5517ac4ea835",
+      "pilot": true,
+      "n_params": 5,
+      "trials": 32,
+      "balanced": 0.11974527117073107,
+      "reused": 32,
+      "changed": true
+    },
+    {
+      "id": "3b7ce6a0-d66d-3cb7-0a2b-15497866a814",
+      "pilot": false,
+      "n_params": 5,
+      "trials": 32,
+      "balanced": 0.6856978799134765,
+      "reused": 26,
+      "changed": false
+    },
+    {
+      "id": "3f7d09b8-6880-3ee3-bddc-4960646db328",
+      "pilot": false,
+      "n_params": 6,
+      "trials": 32,
+      "balanced": 0.5688281718052768,
+      "reused": 18,
+      "changed": true
+    },
+    {
+      "id": "44bb80b3-a129-4019-c4ae-d876da3a4799",
+      "pilot": true,
+      "n_params": 8,
+      "trials": 32,
+      "balanced": 0.9901890477533895,
+      "reused": 23,
+      "changed": false
+    },
+    {
+      "id": "5f304d58-ea0a-01a8-97ae-db2460401112",
+      "pilot": false,
+      "n_params": 8,
+      "trials": 32,
+      "balanced": 0.6990421389486671,
+      "reused": 23,
+      "changed": false
+    },
+    {
+      "id": "6122a671-7d04-e041-b489-fec5ce83f3a2",
+      "pilot": false,
+      "n_params": 8,
+      "trials": 32,
+      "balanced": 0.7336276676791288,
+      "reused": 23,
+      "changed": false
+    },
+    {
+      "id": "628da2be-4810-f3c2-2e74-d5da90accf70",
+      "pilot": false,
+      "n_params": 8,
+      "trials": 32,
+      "balanced": 0.321254700352362,
+      "reused": 19,
+      "changed": true
+    },
+    {
+      "id": "63500587-a0b6-55db-c0e1-002d54bde215",
+      "pilot": false,
+      "n_params": 5,
+      "trials": 32,
+      "balanced": 0.8199620708896385,
+      "reused": 26,
+      "changed": false
+    },
+    {
+      "id": "715ff406-e0ac-afd0-e63b-e7e25d24c3cf",
+      "pilot": true,
+      "n_params": 8,
+      "trials": 32,
+      "balanced": 0.732457123482382,
+      "reused": 32,
+      "changed": true
+    },
+    {
+      "id": "731f879a-c6c1-c43f-d8a8-4ebbbab4b394",
+      "pilot": false,
+      "n_params": 8,
+      "trials": 32,
+      "balanced": 0.15271708650127863,
+      "reused": 19,
+      "changed": true
+    },
+    {
+      "id": "745ad3fc-dd7d-49d5-867f-c1d927c5328c",
+      "pilot": false,
+      "n_params": 8,
+      "trials": 32,
+      "balanced": 0.5130760858414352,
+      "reused": 23,
+      "changed": false
+    },
+    {
+      "id": "78b84d3f-597c-6dcd-5ae1-be90d13c8e5e",
+      "pilot": false,
+      "n_params": 8,
+      "trials": 32,
+      "balanced": 0.19623420893648397,
+      "reused": 23,
+      "changed": false
+    },
+    {
+      "id": "8903649c-c28b-9008-c558-78b29b238b60",
+      "pilot": true,
+      "n_params": 8,
+      "trials": 32,
+      "balanced": 0.7827630508672603,
+      "reused": 23,
+      "changed": false
+    },
+    {
+      "id": "897c92f1-5d8a-c623-c490-24d34bde5b5a",
+      "pilot": false,
+      "n_params": 8,
+      "trials": 32,
+      "balanced": 0.755798444623508,
+      "reused": 23,
+      "changed": false
+    },
+    {
+      "id": "8a597c4a-96a9-2806-8c7f-93ee75914858",
+      "pilot": false,
+      "n_params": 6,
+      "trials": 32,
+      "balanced": 0.40839673014956906,
+      "reused": 26,
+      "changed": false
+    },
+    {
+      "id": "8d27d2a2-d912-7861-6ffa-c5408dd68f66",
+      "pilot": false,
+      "n_params": 7,
+      "trials": 32,
+      "balanced": 0.7215628127387628,
+      "reused": 19,
+      "changed": true
+    },
+    {
+      "id": "a0b711b5-640a-a9a6-2d57-904f8357d6a1",
+      "pilot": true,
+      "n_params": 8,
+      "trials": 32,
+      "balanced": 0.30880648661985993,
+      "reused": 18,
+      "changed": true
+    },
+    {
+      "id": "a3774146-7751-8b0d-280f-8556b4a8f5fc",
+      "pilot": true,
+      "n_params": 8,
+      "trials": 32,
+      "balanced": 0.49659857924620454,
+      "reused": 32,
+      "changed": false
+    },
+    {
+      "id": "ad64bf8f-f631-56fc-fa18-18db61a64528",
+      "pilot": false,
+      "n_params": 7,
+      "trials": 32,
+      "balanced": 0.7984994658235132,
+      "reused": 25,
+      "changed": false
+    },
+    {
+      "id": "b1bdf6be-03d9-7209-6e2e-8cea7f0e833e",
+      "pilot": false,
+      "n_params": 6,
+      "trials": 32,
+      "balanced": 0.536547100163774,
+      "reused": 19,
+      "changed": true
+    },
+    {
+      "id": "c50416de-b8dd-6605-8b80-cc8df48e529b",
+      "pilot": false,
+      "n_params": 8,
+      "trials": 32,
+      "balanced": 0.24104521695295342,
+      "reused": 18,
+      "changed": true
+    },
+    {
+      "id": "d381b17f-9056-f76f-b4d3-d47330749336",
+      "pilot": false,
+      "n_params": 8,
+      "trials": 32,
+      "balanced": 0.7044788185480081,
+      "reused": 23,
+      "changed": false
+    },
+    {
+      "id": "d66c5ef3-c857-b4ee-9442-ffa3a1dfdfd1",
+      "pilot": false,
+      "n_params": 5,
+      "trials": 32,
+      "balanced": 0.46151115401610016,
+      "reused": 19,
+      "changed": true
+    },
+    {
+      "id": "d6968646-cbbf-2340-667b-2517e0db7a9a",
+      "pilot": true,
+      "n_params": 5,
+      "trials": 32,
+      "balanced": 0.9312174404396718,
+      "reused": 18,
+      "changed": true
+    },
+    {
+      "id": "e1ae817c-2f8f-b9e5-a9dc-a9bb2d91dd3a",
+      "pilot": false,
+      "n_params": 8,
+      "trials": 32,
+      "balanced": 0.8056556358544047,
+      "reused": 23,
+      "changed": false
+    },
+    {
+      "id": "e4e75996-2e6b-88e7-2990-c83d44cb3439",
+      "pilot": false,
+      "n_params": 6,
+      "trials": 32,
+      "balanced": 0.6460180229883455,
+      "reused": 26,
+      "changed": false
+    },
+    {
+      "id": "e66ce745-4d17-d51b-7d50-9b0b87327bc8",
+      "pilot": false,
+      "n_params": 8,
+      "trials": 32,
+      "balanced": 0.6471005240465487,
+      "reused": 18,
+      "changed": true
+    },
+    {
+      "id": "ece63f2b-836d-dcb0-0dd6-0ae37ee83975",
+      "pilot": true,
+      "n_params": 8,
+      "trials": 32,
+      "balanced": 0.5989923779836438,
+      "reused": 32,
+      "changed": false
+    },
+    {
+      "id": "f2312a5e-8b52-f978-f722-8f058da097b6",
+      "pilot": false,
+      "n_params": 8,
+      "trials": 32,
+      "balanced": 0.244895032709186,
+      "reused": 23,
+      "changed": false
+    },
+    {
+      "id": "fb4319c2-3216-683a-77bb-bedbc842a7dc",
+      "pilot": true,
+      "n_params": 8,
+      "trials": 32,
+      "balanced": 0.7786949455651628,
+      "reused": 32,
+      "changed": true
+    }
+  ]
+}

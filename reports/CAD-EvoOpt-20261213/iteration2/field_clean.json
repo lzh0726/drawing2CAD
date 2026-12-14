@@ -1,0 +1,74 @@
+{
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/field_clean/report.json",
+  "sha256": "1c20ad495ca1a3f7d4883ef5c4d002bd965054f8009d527ea85c5a42df293f61",
+  "data": {
+    "n": 24,
+    "metrics": {
+      "iou_paper_normalized": {
+        "before": 0.7917282498658716,
+        "after": 0.847257642487376,
+        "delta": 0.055529392621504324,
+        "gain": 13,
+        "hurt": 9,
+        "ci95": [
+          0.008530594743275326,
+          0.10737513903803178
+        ]
+      },
+      "iou_scale_aligned": {
+        "before": 0.7300121573557984,
+        "after": 0.8382049965118324,
+        "delta": 0.10819283915603413,
+        "gain": 17,
+        "hurt": 5,
+        "ci95": [
+          0.0551207463922378,
+          0.16865292972762222
+        ]
+      },
+      "iou_raw": {
+        "before": 0.7334228113113269,
+        "after": 0.7575202371662958,
+        "delta": 0.02409742585496877,
+        "gain": 11,
+        "hurt": 11,
+        "ci95": [
+          -0.06589713978417533,
+          0.1236721465516204
+        ]
+      },
+      "iou_translation_aligned": {
+        "before": 0.7250614601437025,
+        "after": 0.7561619034910695,
+        "delta": 0.031100443347366974,
+        "gain": 12,
+        "hurt": 10,
+        "ci95": [
+          -0.06006560138966675,
+          0.13383287625716359
+        ]
+      },
+      "valid_single": {
+        "before": 0.9583333333333334,
+        "after": 0.9583333333333334,
+        "delta": 0,
+        "gain": 0,
+        "hurt": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    },
+    "previous": null,
+    "changed": 22,
+    "executable": 23,
+    "attempts": 397,
+    "timeouts": 0,
+    "passed": true,
+    "scoring": "e01d4ba71fff9782e364c5ad81801a50ff45ec1df0d9e7e555335d6cb1a9fa8d5ca653c714fa408e82fc18fa7fbb3f9a8b75df7a72bd4c296c810ac55161768104cfd55d3ae6a8214ee980550c142ee8aed49ae1d84bbb36db1c170c02eda809",
+    "protocol": "baea6f9934570e95c4e3c28a41155372656172f7fcb2d2e53e8bc90c83a6e1b4",
+    "seal": "b64c1c99c9cddf6e952d3b64d863dbbab2c59e796be34f30d1eeaa3bc7aeb004",
+    "paired": "8f8add07ad8eda22bc638aef29014a4ca9078e142a40713172d13f34ea625c5a"
+  }
+}

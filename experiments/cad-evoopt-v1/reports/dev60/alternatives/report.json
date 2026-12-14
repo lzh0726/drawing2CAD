@@ -1,0 +1,29 @@
+{
+  "n": 60,
+  "v2": 0.5374671035815312,
+  "results": {
+    "free": {
+      "mean": 0.5435286210930735,
+      "delta": 0.006061517511542423,
+      "ci95": [
+        -0.007969399136353694,
+        0.02168399514773678
+      ],
+      "better": 12,
+      "worse": 13
+    },
+    "protected": {
+      "mean": 0.5401374224807372,
+      "delta": 0.0026703188992059394,
+      "ci95": [
+        -0.006546811373896672,
+        0.013510617140919194
+      ],
+      "better": 8,
+      "worse": 9
+    }
+  },
+  "policy_sha": "2c6be6a9db4a709a5c88721c050482413480d245c4ce49f440ee927c006c3b4f",
+  "source_sha": "425239e1e52fa8f3af0a5bfed92b97f34a7ccbc68fb789f1ecce4e5c6d369764",
+  "scope": "Dev-Evolve only. Exploratory. No changes to production or frozen models."
+}

@@ -1,0 +1,57 @@
+{
+  "data": {
+    "consensus_ceiling": 0.6796212546764532,
+    "diagnostic": "Post hoc on train only. No deployment of truth selection.",
+    "disagree": 586,
+    "high_disagree": 215,
+    "methods": {
+      "kernel": {
+        "exact": 1106,
+        "large_loss": 32.14085101790258,
+        "loss": 94.16811618260482,
+        "loss_gt_0p10": 323,
+        "loss_gt_0p30": 73,
+        "score": 0.6658041924383948
+      },
+      "permuted": {
+        "exact": 667,
+        "large_loss": 116.51768868564315,
+        "loss": 224.89776438173783,
+        "loss_gt_0p10": 716,
+        "loss_gt_0p30": 236,
+        "score": 0.6004393683388284
+      },
+      "squared": {
+        "exact": 1114,
+        "large_loss": 32.30117291467527,
+        "loss": 93.24165649458371,
+        "loss_gt_0p10": 319,
+        "loss_gt_0p30": 75,
+        "score": 0.6662674222824053
+      },
+      "uniform": {
+        "exact": 1130,
+        "large_loss": 37.40102949820099,
+        "loss": 96.06612984261093,
+        "loss_gt_0p10": 314,
+        "loss_gt_0p30": 84,
+        "score": 0.6648551856083917
+      },
+      "weighted": {
+        "exact": 1072,
+        "large_loss": 34.621152478342424,
+        "loss": 96.92643643876767,
+        "loss_gt_0p10": 321,
+        "loss_gt_0p30": 79,
+        "score": 0.6644250323103134
+      }
+    },
+    "n": 2000,
+    "oracle": 0.7128882505296972,
+    "price_of_unanimous_errors": 0.02987998941198496,
+    "seal": "a3168ea3fa2f53547fe72fb976d31042a7ed8630ef6b710fc7e93cb8374f4778",
+    "shared_deficit": 0.03326699585324394
+  },
+  "sha256": "e891a40b5b82f8015a83781b6c8e60740ccec172cd2ce8b6cdd7482cd9eed72c",
+  "source": "/data/lzh/runs/cad_evoopt_v1/iteration2/weighted_rank/gaps.json"
+}

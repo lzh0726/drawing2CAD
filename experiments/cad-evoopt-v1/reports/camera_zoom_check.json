@@ -1,0 +1,81 @@
+{
+  "n": 12,
+  "independent_of_judge_tuning": true,
+  "population": "first twelve frozen calibration-only IDs",
+  "median_of_median_absolute_log_errors": 0.0024433002206438823,
+  "cases_with_all_16_spans_within_5pct_of_common_scale": 12,
+  "cases": [
+    {
+      "id": "67a619a3-fea6-5ec3-ce93-f2d86407e9ed",
+      "median_abs_relative_log_zoom": 0.0026719637879617547,
+      "max_abs_relative_log_zoom": 0.0026873168953513832,
+      "max_to_min_scale": 1.0053736673172218
+    },
+    {
+      "id": "9a5a44bf-a816-cd7f-17fe-75d4466661dd",
+      "median_abs_relative_log_zoom": 0.0003380004659894803,
+      "max_abs_relative_log_zoom": 0.0003380575881458972,
+      "max_to_min_scale": 1.0006762294721039
+    },
+    {
+      "id": "12bb0767-92c4-491b-328a-634774a9cc85",
+      "median_abs_relative_log_zoom": 0.0012613868028742157,
+      "max_abs_relative_log_zoom": 0.0030846057275926444,
+      "max_to_min_scale": 1.0043599354899881
+    },
+    {
+      "id": "29a9265e-b672-6358-e4f8-16663aa9d045",
+      "median_abs_relative_log_zoom": 0.00221463665332601,
+      "max_abs_relative_log_zoom": 0.005290966099964238,
+      "max_to_min_scale": 1.0097610530307224
+    },
+    {
+      "id": "d12dbece-2ae6-8dc7-6ed4-80ff0e98f271",
+      "median_abs_relative_log_zoom": 0.0027250485385834433,
+      "max_abs_relative_log_zoom": 0.004094633701365669,
+      "max_to_min_scale": 1.0079185932988761
+    },
+    {
+      "id": "e8726220-5671-3005-5350-0589ca5e1632",
+      "median_abs_relative_log_zoom": 0.0011017942161706945,
+      "max_abs_relative_log_zoom": 0.0056752681026418506,
+      "max_to_min_scale": 1.007509875143707
+    },
+    {
+      "id": "8b2b9f0d-863f-4be5-01f0-d5ddb6055d53",
+      "median_abs_relative_log_zoom": 0.005398500347064066,
+      "max_abs_relative_log_zoom": 0.005426731169129934,
+      "max_to_min_scale": 1.0108693060100074
+    },
+    {
+      "id": "1c91a3c6-0025-eb42-4baf-085dfa2e5fd2",
+      "median_abs_relative_log_zoom": 0.002993402481557883,
+      "max_abs_relative_log_zoom": 0.002997882704075435,
+      "max_to_min_scale": 1.006004761696551
+    },
+    {
+      "id": "8bb8c57c-e7b5-6633-127c-225a94c3a70d",
+      "median_abs_relative_log_zoom": 0.0034360013429189287,
+      "max_abs_relative_log_zoom": 0.0034419043839178363,
+      "max_to_min_scale": 1.00689566907707
+    },
+    {
+      "id": "777d8e36-3767-dae3-ffce-cb32770fa431",
+      "median_abs_relative_log_zoom": 0.00059225284683699,
+      "max_abs_relative_log_zoom": 0.0005924282285440303,
+      "max_to_min_scale": 1.0011852074976126
+    },
+    {
+      "id": "333e744c-eaa1-146d-c68b-4968810cc08e",
+      "median_abs_relative_log_zoom": 0.0007809241139099072,
+      "max_abs_relative_log_zoom": 0.0007812290351147579,
+      "max_to_min_scale": 1.0015630685479988
+    },
+    {
+      "id": "5ad6e2ee-bb02-d3ef-7b30-96608ad8f540",
+      "median_abs_relative_log_zoom": 0.0036790627802868467,
+      "max_abs_relative_log_zoom": 0.0036858305164901165,
+      "max_to_min_scale": 1.007385263086063
+    }
+  ]
+}
